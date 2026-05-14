@@ -1,0 +1,1 @@
+77:0.542,66:1,55:1,44:1,AKs:1,AQs:1,KQs:1,AJs:1,AKo:1,ATs:1,KJs:1,AQo:1,A9s:1,A8s:1,QJs:1,KTs:1,AJo:1,A7s:1,A5s:1,ATo:0.25,A6s:1,QTs:0.252

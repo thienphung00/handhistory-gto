@@ -1,0 +1,41 @@
+{
+  "source_file": "data/handhistory/GG20260415-1015 - Bounty Hunters Big One 1.08.txt",
+  "generated_at": "2026-04-28T05:14:15.765296+00:00",
+  "stats": {
+    "hands_total": 31,
+    "hands_parsed": 31,
+    "hands_kept": 2
+  },
+  "hands": [
+    {
+      "id": "TM5832441687",
+      "hh": "9c9h",
+      "s": 33,
+      "pos": "UTGvsBB",
+      "hero_seat": "UTG",
+      "villain_seat": "BB",
+      "pf": "R2_C",
+      "pf-aggressor": "UTG",
+      "fl": {
+        "bd": "4sAcQc",
+        "p": 5,
+        "ln": "X_B33_F"
+      }
+    },
+    {
+      "id": "TM5832441612",
+      "hh": "Jc2h",
+      "s": 39,
+      "pos": "SBvsBB",
+      "hero_seat": "SB",
+      "villain_seat": "BB",
+      "pf": "R4_C",
+      "pf-aggressor": "SB",
+      "fl": {
+        "bd": "Th8c5h",
+        "p": 10,
+        "ln": "B33_C"
+      }
+    }
+  ]
+}

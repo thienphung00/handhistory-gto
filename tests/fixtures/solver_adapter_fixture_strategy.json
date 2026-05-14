@@ -1,0 +1,31 @@
+{
+  "node_type": "action_node",
+  "actions": ["CHECK", "BET 50.0"],
+  "childrens": {
+    "CHECK": {
+      "node_type": "action_node",
+      "actions": ["BET 33.0", "CHECK"],
+      "childrens": {
+        "BET 33.0": { "node_type": "action_node", "childrens": {} },
+        "CHECK": { "node_type": "action_node", "childrens": {} }
+      },
+      "strategy": {
+        "strategy": {
+          "9c9h": [0.25, 0.75]
+        },
+        "evs": {
+          "9c9h": [2.101, 2.145]
+        }
+      }
+    },
+    "BET 50.0": { "node_type": "action_node", "childrens": {} }
+  },
+  "strategy": {
+    "strategy": {
+      "9c9h": [0.4, 0.6]
+    },
+    "evs": {
+      "9c9h": [2.0, 2.2]
+    }
+  }
+}

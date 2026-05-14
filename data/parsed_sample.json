@@ -1,0 +1,674 @@
+{
+  "source_file": "data/handhistory/GG20260415-1015 - Bounty Hunters Big One 1.08.txt",
+  "generated_at": "2026-04-28T04:32:15.718643+00:00",
+  "filter": {
+    "hero_label": "Hero",
+    "exclude_hero_folded_preflop": true,
+    "require_flop": true,
+    "require_heads_up_at_flop": true
+  },
+  "stats": {
+    "hands_total": 31,
+    "hands_parsed": 31,
+    "hands_kept": 2
+  },
+  "hands": [
+    {
+      "hand_id": "TM5832441687",
+      "tournament_id": "276859613",
+      "tournament_name": "Bounty Hunters Big One $1.08 Hold'em No Limit - Level5(125/250(35)) - 2026/04/15 17:25:00",
+      "date": "2026/04/15 17:25:00",
+      "level": 5,
+      "sb": 125,
+      "bb": 250,
+      "ante": 35,
+      "table": "107",
+      "max_players": 8,
+      "button_seat": 8,
+      "seats": [
+        {
+          "seat": 1,
+          "player": "c664f9cb",
+          "starting_stack_chips": 13342
+        },
+        {
+          "seat": 2,
+          "player": "59e7f9d5",
+          "starting_stack_chips": 24641
+        },
+        {
+          "seat": 3,
+          "player": "Hero",
+          "starting_stack_chips": 8593
+        },
+        {
+          "seat": 4,
+          "player": "730e8837",
+          "starting_stack_chips": 39968
+        },
+        {
+          "seat": 5,
+          "player": "3c21db27",
+          "starting_stack_chips": 19278
+        },
+        {
+          "seat": 6,
+          "player": "11230ac4",
+          "starting_stack_chips": 7163
+        },
+        {
+          "seat": 7,
+          "player": "39e8a9ba",
+          "starting_stack_chips": 17278
+        },
+        {
+          "seat": 8,
+          "player": "61ae4666",
+          "starting_stack_chips": 51373
+        }
+      ],
+      "hero": {
+        "player": "Hero",
+        "cards": [
+          "9c",
+          "9h"
+        ]
+      },
+      "shown_cards": {},
+      "board": [
+        "4s",
+        "Ac",
+        "Qc"
+      ],
+      "actions": [
+        {
+          "street": "preflop",
+          "type": "post_ante",
+          "player": "Hero",
+          "amount": 35,
+          "raw": "Hero: posts the ante 35"
+        },
+        {
+          "street": "preflop",
+          "type": "post_ante",
+          "player": "c664f9cb",
+          "amount": 35,
+          "raw": "c664f9cb: posts the ante 35"
+        },
+        {
+          "street": "preflop",
+          "type": "post_ante",
+          "player": "61ae4666",
+          "amount": 35,
+          "raw": "61ae4666: posts the ante 35"
+        },
+        {
+          "street": "preflop",
+          "type": "post_ante",
+          "player": "11230ac4",
+          "amount": 35,
+          "raw": "11230ac4: posts the ante 35"
+        },
+        {
+          "street": "preflop",
+          "type": "post_ante",
+          "player": "59e7f9d5",
+          "amount": 35,
+          "raw": "59e7f9d5: posts the ante 35"
+        },
+        {
+          "street": "preflop",
+          "type": "post_ante",
+          "player": "730e8837",
+          "amount": 35,
+          "raw": "730e8837: posts the ante 35"
+        },
+        {
+          "street": "preflop",
+          "type": "post_ante",
+          "player": "39e8a9ba",
+          "amount": 35,
+          "raw": "39e8a9ba: posts the ante 35"
+        },
+        {
+          "street": "preflop",
+          "type": "post_ante",
+          "player": "3c21db27",
+          "amount": 35,
+          "raw": "3c21db27: posts the ante 35"
+        },
+        {
+          "street": "preflop",
+          "type": "post_sb",
+          "player": "c664f9cb",
+          "amount": 125,
+          "raw": "c664f9cb: posts small blind 125"
+        },
+        {
+          "street": "preflop",
+          "type": "post_bb",
+          "player": "59e7f9d5",
+          "amount": 250,
+          "raw": "59e7f9d5: posts big blind 250"
+        },
+        {
+          "street": "preflop",
+          "type": "street",
+          "name": "preflop",
+          "raw": "*** HOLE CARDS ***"
+        },
+        {
+          "street": "preflop",
+          "type": "raise",
+          "player": "Hero",
+          "raise_by": 250,
+          "to": 500,
+          "raw": "Hero: raises 250 to 500"
+        },
+        {
+          "street": "preflop",
+          "type": "fold",
+          "player": "730e8837",
+          "raw": "730e8837: folds"
+        },
+        {
+          "street": "preflop",
+          "type": "fold",
+          "player": "3c21db27",
+          "raw": "3c21db27: folds"
+        },
+        {
+          "street": "preflop",
+          "type": "fold",
+          "player": "11230ac4",
+          "raw": "11230ac4: folds"
+        },
+        {
+          "street": "preflop",
+          "type": "fold",
+          "player": "39e8a9ba",
+          "raw": "39e8a9ba: folds"
+        },
+        {
+          "street": "preflop",
+          "type": "fold",
+          "player": "61ae4666",
+          "raw": "61ae4666: folds"
+        },
+        {
+          "street": "preflop",
+          "type": "call",
+          "player": "c664f9cb",
+          "amount": 375,
+          "raw": "c664f9cb: calls 375"
+        },
+        {
+          "street": "preflop",
+          "type": "fold",
+          "player": "59e7f9d5",
+          "raw": "59e7f9d5: folds"
+        },
+        {
+          "street": "flop",
+          "type": "street",
+          "name": "flop",
+          "board": [
+            "4s",
+            "Ac",
+            "Qc"
+          ],
+          "raw": "*** FLOP *** [4s Ac Qc]"
+        },
+        {
+          "street": "flop",
+          "type": "check",
+          "player": "c664f9cb",
+          "raw": "c664f9cb: checks"
+        },
+        {
+          "street": "flop",
+          "type": "bet",
+          "player": "Hero",
+          "amount": 375,
+          "raw": "Hero: bets 375"
+        },
+        {
+          "street": "flop",
+          "type": "fold",
+          "player": "c664f9cb",
+          "raw": "c664f9cb: folds"
+        },
+        {
+          "street": "flop",
+          "type": "uncalled_return",
+          "player": "Hero",
+          "amount": 375,
+          "raw": "Uncalled bet (375) returned to Hero"
+        },
+        {
+          "street": "showdown",
+          "type": "street",
+          "name": "showdown",
+          "raw": "*** SHOWDOWN ***"
+        },
+        {
+          "street": "showdown",
+          "type": "collect",
+          "player": "Hero",
+          "amount": 1530,
+          "raw": "Hero collected 1,530 from pot"
+        },
+        {
+          "street": "summary",
+          "type": "street",
+          "name": "summary",
+          "raw": "*** SUMMARY ***"
+        },
+        {
+          "street": "summary",
+          "type": "total_pot",
+          "total_pot": 1530,
+          "rake": 0,
+          "raw": "Total pot 1,530 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0"
+        }
+      ],
+      "villain": {
+        "player": "c664f9cb"
+      },
+      "snapshots": [
+        {
+          "street": "start",
+          "hero_stack_chips": 8593,
+          "villain_stack_chips": 13342,
+          "pot_committed_chips": 0,
+          "hero_stack_bb_int": 34,
+          "villain_stack_bb_int": 53,
+          "pot_committed_bb_int": 0
+        },
+        {
+          "street": "flop",
+          "hero_stack_chips": 8308,
+          "villain_stack_chips": 12807,
+          "pot_committed_chips": 1280,
+          "hero_stack_bb_int": 33,
+          "villain_stack_bb_int": 51,
+          "pot_committed_bb_int": 5
+        },
+        {
+          "street": "end",
+          "hero_stack_chips": 9838,
+          "villain_stack_chips": 12807,
+          "pot_committed_chips": 1280,
+          "hero_stack_bb_int": 39,
+          "villain_stack_bb_int": 51,
+          "pot_committed_bb_int": 5
+        }
+      ]
+    },
+    {
+      "hand_id": "TM5832441612",
+      "tournament_id": "276859613",
+      "tournament_name": "Bounty Hunters Big One $1.08 Hold'em No Limit - Level5(125/250(35)) - 2026/04/15 17:19:17",
+      "date": "2026/04/15 17:19:17",
+      "level": 5,
+      "sb": 125,
+      "bb": 250,
+      "ante": 35,
+      "table": "107",
+      "max_players": 8,
+      "button_seat": 2,
+      "seats": [
+        {
+          "seat": 1,
+          "player": "c664f9cb",
+          "starting_stack_chips": 14681
+        },
+        {
+          "seat": 2,
+          "player": "59e7f9d5",
+          "starting_stack_chips": 24851
+        },
+        {
+          "seat": 3,
+          "player": "Hero",
+          "starting_stack_chips": 10848
+        },
+        {
+          "seat": 4,
+          "player": "730e8837",
+          "starting_stack_chips": 33380
+        },
+        {
+          "seat": 5,
+          "player": "3c21db27",
+          "starting_stack_chips": 19708
+        },
+        {
+          "seat": 6,
+          "player": "11230ac4",
+          "starting_stack_chips": 8877
+        },
+        {
+          "seat": 7,
+          "player": "39e8a9ba",
+          "starting_stack_chips": 16708
+        },
+        {
+          "seat": 8,
+          "player": "61ae4666",
+          "starting_stack_chips": 52583
+        }
+      ],
+      "hero": {
+        "player": "Hero",
+        "cards": [
+          "2h",
+          "Jc"
+        ]
+      },
+      "shown_cards": {},
+      "board": [
+        "Th",
+        "8c",
+        "5h",
+        "As",
+        "9h"
+      ],
+      "actions": [
+        {
+          "street": "preflop",
+          "type": "post_ante",
+          "player": "c664f9cb",
+          "amount": 35,
+          "raw": "c664f9cb: posts the ante 35"
+        },
+        {
+          "street": "preflop",
+          "type": "post_ante",
+          "player": "Hero",
+          "amount": 35,
+          "raw": "Hero: posts the ante 35"
+        },
+        {
+          "street": "preflop",
+          "type": "post_ante",
+          "player": "61ae4666",
+          "amount": 35,
+          "raw": "61ae4666: posts the ante 35"
+        },
+        {
+          "street": "preflop",
+          "type": "post_ante",
+          "player": "11230ac4",
+          "amount": 35,
+          "raw": "11230ac4: posts the ante 35"
+        },
+        {
+          "street": "preflop",
+          "type": "post_ante",
+          "player": "59e7f9d5",
+          "amount": 35,
+          "raw": "59e7f9d5: posts the ante 35"
+        },
+        {
+          "street": "preflop",
+          "type": "post_ante",
+          "player": "730e8837",
+          "amount": 35,
+          "raw": "730e8837: posts the ante 35"
+        },
+        {
+          "street": "preflop",
+          "type": "post_ante",
+          "player": "39e8a9ba",
+          "amount": 35,
+          "raw": "39e8a9ba: posts the ante 35"
+        },
+        {
+          "street": "preflop",
+          "type": "post_ante",
+          "player": "3c21db27",
+          "amount": 35,
+          "raw": "3c21db27: posts the ante 35"
+        },
+        {
+          "street": "preflop",
+          "type": "post_sb",
+          "player": "Hero",
+          "amount": 125,
+          "raw": "Hero: posts small blind 125"
+        },
+        {
+          "street": "preflop",
+          "type": "post_bb",
+          "player": "730e8837",
+          "amount": 250,
+          "raw": "730e8837: posts big blind 250"
+        },
+        {
+          "street": "preflop",
+          "type": "street",
+          "name": "preflop",
+          "raw": "*** HOLE CARDS ***"
+        },
+        {
+          "street": "preflop",
+          "type": "fold",
+          "player": "3c21db27",
+          "raw": "3c21db27: folds"
+        },
+        {
+          "street": "preflop",
+          "type": "fold",
+          "player": "11230ac4",
+          "raw": "11230ac4: folds"
+        },
+        {
+          "street": "preflop",
+          "type": "fold",
+          "player": "39e8a9ba",
+          "raw": "39e8a9ba: folds"
+        },
+        {
+          "street": "preflop",
+          "type": "fold",
+          "player": "61ae4666",
+          "raw": "61ae4666: folds"
+        },
+        {
+          "street": "preflop",
+          "type": "fold",
+          "player": "c664f9cb",
+          "raw": "c664f9cb: folds"
+        },
+        {
+          "street": "preflop",
+          "type": "fold",
+          "player": "59e7f9d5",
+          "raw": "59e7f9d5: folds"
+        },
+        {
+          "street": "preflop",
+          "type": "raise",
+          "player": "Hero",
+          "raise_by": 875,
+          "to": 1125,
+          "raw": "Hero: raises 875 to 1,125"
+        },
+        {
+          "street": "preflop",
+          "type": "call",
+          "player": "730e8837",
+          "amount": 875,
+          "raw": "730e8837: calls 875"
+        },
+        {
+          "street": "flop",
+          "type": "street",
+          "name": "flop",
+          "board": [
+            "Th",
+            "8c",
+            "5h"
+          ],
+          "raw": "*** FLOP *** [Th 8c 5h]"
+        },
+        {
+          "street": "flop",
+          "type": "bet",
+          "player": "Hero",
+          "amount": 825,
+          "raw": "Hero: bets 825"
+        },
+        {
+          "street": "flop",
+          "type": "call",
+          "player": "730e8837",
+          "amount": 825,
+          "raw": "730e8837: calls 825"
+        },
+        {
+          "street": "turn",
+          "type": "street",
+          "name": "turn",
+          "board": [
+            "Th",
+            "8c",
+            "5h",
+            "As"
+          ],
+          "raw": "*** TURN *** [Th 8c 5h] [As]"
+        },
+        {
+          "street": "turn",
+          "type": "bet",
+          "player": "Hero",
+          "amount": 2000,
+          "raw": "Hero: bets 2,000"
+        },
+        {
+          "street": "turn",
+          "type": "call",
+          "player": "730e8837",
+          "amount": 2000,
+          "raw": "730e8837: calls 2,000"
+        },
+        {
+          "street": "river",
+          "type": "street",
+          "name": "river",
+          "board": [
+            "Th",
+            "8c",
+            "5h",
+            "As",
+            "9h"
+          ],
+          "raw": "*** RIVER *** [Th 8c 5h As] [9h]"
+        },
+        {
+          "street": "river",
+          "type": "check",
+          "player": "Hero",
+          "raw": "Hero: checks"
+        },
+        {
+          "street": "river",
+          "type": "bet",
+          "player": "730e8837",
+          "amount": 8180,
+          "raw": "730e8837: bets 8,180"
+        },
+        {
+          "street": "river",
+          "type": "fold",
+          "player": "Hero",
+          "raw": "Hero: folds"
+        },
+        {
+          "street": "river",
+          "type": "uncalled_return",
+          "player": "730e8837",
+          "amount": 8180,
+          "raw": "Uncalled bet (8,180) returned to 730e8837"
+        },
+        {
+          "street": "showdown",
+          "type": "street",
+          "name": "showdown",
+          "raw": "*** SHOWDOWN ***"
+        },
+        {
+          "street": "showdown",
+          "type": "collect",
+          "player": "730e8837",
+          "amount": 8180,
+          "raw": "730e8837 collected 8,180 from pot"
+        },
+        {
+          "street": "summary",
+          "type": "street",
+          "name": "summary",
+          "raw": "*** SUMMARY ***"
+        },
+        {
+          "street": "summary",
+          "type": "total_pot",
+          "total_pot": 8180,
+          "rake": 0,
+          "raw": "Total pot 8,180 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0"
+        }
+      ],
+      "villain": {
+        "player": "730e8837"
+      },
+      "snapshots": [
+        {
+          "street": "start",
+          "hero_stack_chips": 10848,
+          "villain_stack_chips": 33380,
+          "pot_committed_chips": 0,
+          "hero_stack_bb_int": 43,
+          "villain_stack_bb_int": 134,
+          "pot_committed_bb_int": 0
+        },
+        {
+          "street": "flop",
+          "hero_stack_chips": 9813,
+          "villain_stack_chips": 32220,
+          "pot_committed_chips": 2405,
+          "hero_stack_bb_int": 39,
+          "villain_stack_bb_int": 129,
+          "pot_committed_bb_int": 10
+        },
+        {
+          "street": "turn",
+          "hero_stack_chips": 8988,
+          "villain_stack_chips": 31395,
+          "pot_committed_chips": 4055,
+          "hero_stack_bb_int": 36,
+          "villain_stack_bb_int": 126,
+          "pot_committed_bb_int": 16
+        },
+        {
+          "street": "river",
+          "hero_stack_chips": 6988,
+          "villain_stack_chips": 29395,
+          "pot_committed_chips": 8055,
+          "hero_stack_bb_int": 28,
+          "villain_stack_bb_int": 118,
+          "pot_committed_bb_int": 32
+        },
+        {
+          "street": "end",
+          "hero_stack_chips": 6988,
+          "villain_stack_chips": 37575,
+          "pot_committed_chips": 8055,
+          "hero_stack_bb_int": 28,
+          "villain_stack_bb_int": 150,
+          "pot_committed_bb_int": 32
+        }
+      ]
+    }
+  ]
+}

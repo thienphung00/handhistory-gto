@@ -1,0 +1,55 @@
+
+
+Poker Hand #TM5924103653: Tournament #281978689, Bounty Hunters Special $2.50 [7-Max] Hold'em No Limit - Level4(100/200(30)) - 2026/05/08 19:08:10
+Table '64' 7-max Seat #1 is the button
+Seat 1: 57bf7076 (31,903 in chips)
+Seat 2: ca7b6166 (13,578 in chips)
+Seat 3: dc45fa2c (20,469 in chips)
+Seat 4: 37b971ed (7,484 in chips)
+Seat 5: Hero (2,920 in chips)
+Seat 6: cfc6ae71 (16,849 in chips)
+Seat 7: c83ddf3f (9,188 in chips)
+Hero: posts the ante 30
+57bf7076: posts the ante 30
+cfc6ae71: posts the ante 30
+dc45fa2c: posts the ante 30
+37b971ed: posts the ante 30
+ca7b6166: posts the ante 30
+c83ddf3f: posts the ante 30
+ca7b6166: posts small blind 100
+dc45fa2c: posts big blind 200
+*** HOLE CARDS ***
+Dealt to 57bf7076 
+Dealt to ca7b6166 
+Dealt to dc45fa2c 
+Dealt to 37b971ed 
+Dealt to Hero [9s 9c]
+Dealt to cfc6ae71 
+Dealt to c83ddf3f 
+37b971ed: folds
+Hero: raises 200 to 400
+cfc6ae71: folds
+c83ddf3f: folds
+57bf7076: raises 433 to 833
+ca7b6166: folds
+dc45fa2c: folds
+Hero: raises 2,057 to 2,890 and is all-in
+57bf7076: calls 2,057
+Hero: shows [9s 9c]
+57bf7076: shows [2d 2c]
+*** FLOP *** [5s Qc 7h]
+*** TURN *** [5s Qc 7h] [Ts]
+*** RIVER *** [5s Qc 7h Ts] [8s]
+*** SHOWDOWN ***
+Hero collected 6,290 from pot
+*** SUMMARY ***
+Total pot 6,290 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [5s Qc 7h Ts 8s]
+Seat 1: 57bf7076 (button) showed [2d 2c] and lost with a pair of Twos
+Seat 2: ca7b6166 (small blind) folded before Flop
+Seat 3: dc45fa2c (big blind) folded before Flop
+Seat 4: 37b971ed folded before Flop
+Seat 5: Hero showed [9s 9c] and won (6,290) with a pair of Nines
+Seat 6: cfc6ae71 folded before Flop
+Seat 7: c83ddf3f folded before Flop
+

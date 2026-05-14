@@ -1,0 +1,42 @@
+{
+  "node_type": "action_node",
+  "actions": ["CHECK", "BET 33.0"],
+  "childrens": {
+    "CHECK": {
+      "node_type": "action_node",
+      "actions": ["CHECK", "BET 33.0"],
+      "strategy": {
+        "strategy": {
+          "9c9h": [0.5, 0.5]
+        }
+      },
+      "childrens": {
+        "CHECK": {
+          "node_type": "chance_node",
+          "dealcards": {
+            "Ah": {
+              "node_type": "action_node",
+              "actions": ["CHECK", "BET 50.0"],
+              "strategy": {
+                "strategy": {
+                  "9c9h": [0.25, 0.75]
+                }
+              },
+              "childrens": {
+                "CHECK": {},
+                "BET 50.0": {}
+              }
+            }
+          }
+        },
+        "BET 33.0": {}
+      }
+    },
+    "BET 33.0": {}
+  },
+  "strategy": {
+    "strategy": {
+      "9c9h": [0.4, 0.6]
+    }
+  }
+}

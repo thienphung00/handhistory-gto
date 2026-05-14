@@ -1,0 +1,69 @@
+{
+  "node_type": "action_node",
+  "actions": ["CHECK", "BET 33.0"],
+  "childrens": {
+    "CHECK": {
+      "node_type": "action_node",
+      "actions": ["CHECK", "BET 33.0"],
+      "strategy": {
+        "strategy": {
+          "9c9h": [0.11, 0.89],
+          "AhKd": [0.40, 0.60]
+        }
+      },
+      "childrens": {
+        "CHECK": {
+          "node_type": "chance_node",
+          "dealcards": {
+            "Ah": {
+              "node_type": "action_node",
+              "actions": ["CHECK", "BET 75.0"],
+              "strategy": {
+                "strategy": {
+                  "9c9h": [0.30, 0.70],
+                  "AhKd": [0.50, 0.50]
+                }
+              },
+              "childrens": {
+                "CHECK": {},
+                "BET 75.0": {}
+              }
+            }
+          }
+        },
+        "BET 33.0": {
+          "node_type": "action_node",
+          "actions": ["FOLD", "CALL"],
+          "strategy": {
+            "strategy": {
+              "9c9h": [0.15, 0.85],
+              "AhKd": [0.30, 0.70]
+            }
+          },
+          "childrens": {
+            "FOLD": {}
+          }
+        }
+      }
+    },
+    "BET 33.0": {
+      "node_type": "action_node",
+      "actions": ["FOLD", "CALL"],
+      "strategy": {
+        "strategy": {
+          "9c9h": [0.25, 0.75],
+          "AhKd": [0.10, 0.90]
+        }
+      },
+      "childrens": {
+        "FOLD": {}
+      }
+    }
+  },
+  "strategy": {
+    "strategy": {
+      "9c9h": [0.4, 0.6],
+      "AhKd": [0.5, 0.5]
+    }
+  }
+}

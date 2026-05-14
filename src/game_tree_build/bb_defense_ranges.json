@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "bb_base_range_total_weight": 129.0,
+    "excluded_hand_classes": [
+      "A2o",
+      "K4o",
+      "K3o",
+      "K2o",
+      "Q8o",
+      "Q7o",
+      "Q6o",
+      "Q5o",
+      "Q4o",
+      "Q3o",
+      "Q2o",
+      "J7o",
+      "J6o",
+      "J5o",
+      "J4o",
+      "J3o",
+      "J2o",
+      "T6o",
+      "T5o",
+      "T4o",
+      "T3o",
+      "T2o",
+      "96o",
+      "95o",
+      "94o",
+      "93o",
+      "92o",
+      "85o",
+      "84o",
+      "83o",
+      "82o",
+      "74o",
+      "73o",
+      "72o",
+      "63o",
+      "62o",
+      "52o",
+      "43o",
+      "42o",
+      "32o"
+    ],
+    "method": "monotonic_strength_top_raise_then_call_then_fold",
+    "anchor_fractions": {
+      "UTG_vs_BB": {
+        "call": 0.593,
+        "raise": 0.04,
+        "fold": 0.367
+      },
+      "UTG1_vs_BB": {
+        "call": 0.629,
+        "raise": 0.047,
+        "fold": 0.323
+      },
+      "LJ_vs_BB": {
+        "call": 0.645,
+        "raise": 0.06,
+        "fold": 0.295
+      },
+      "HJ_vs_BB": {
+        "call": 0.67,
+        "raise": 0.077,
+        "fold": 0.253
+      },
+      "CO_vs_BB": {
+        "call": 0.674,
+        "raise": 0.099,
+        "fold": 0.227
+      },
+      "BTN_vs_BB": {
+        "call": 0.628,
+        "raise": 0.144,
+        "fold": 0.228
+      },
+      "SB_vs_BB": {
+        "call": 0.568,
+        "raise": 0.132,
+        "fold": 0.3
+      },
+      "SB_call_vs_BB": {
+        "call": 0.587,
+        "raise": 0.413,
+        "fold": 0.0
+      }
+    },
+    "interpolation": {
+      "positions": [
+        "UTG",
+        "UTG1",
+        "LJ",
+        "HJ",
+        "CO",
+        "BTN"
+      ],
+      "type": "linear_by_index",
+      "note": "missing positions between UTG and BTN"
+    }
+  },
+  "bb_base_range": "AA:1,KK:1,QQ:1,JJ:1,TT:1,99:1,88:1,77:1,66:1,55:1,44:1,33:1,22:1,AKs:1,AQs:1,KQs:1,AJs:1,AKo:1,ATs:1,KJs:1,AQo:1,A9s:1,A8s:1,QJs:1,KTs:1,KQo:1,AJo:1,A7s:1,A5s:1,ATo:1,A6s:1,QTs:1,K9s:1,KJo:1,K8s:1,A9o:1,A4s:1,K7s:1,JTs:1,A8o:1,QJo:1,KTo:1,A3s:1,K6s:1,Q9s:1,A7o:1,A2s:1,A5o:1,K5s:1,Q8s:1,A6o:1,QTo:1,K9o:1,K4s:1,Q7s:1,J9s:1,K8o:1,K3s:1,Q6s:1,A4o:1,K7o:1,K2s:1,JTo:1,Q5s:1,A3o:1,T9s:1,K6o:1,J8s:1,Q9o:1,Q4s:1,K5o:1,J7s:1,Q3s:1,J6s:1,T8s:1,Q2s:1,J9o:1,J5s:1,J4s:1,T7s:1,98s:1,T9o:1,J8o:1,J3s:1,T6s:1,J2s:1,T5s:1,97s:1,T8o:1,T4s:1,T3s:1,96s:1,87s:1,T7o:1,98o:1,T2s:1,95s:1,94s:1,86s:1,97o:1,93s:1,92s:1,85s:1,76s:1,87o:1,84s:1,83s:1,75s:1,86o:1,82s:1,74s:1,65s:1,76o:1,73s:1,72s:1,64s:1,75o:1,63s:1,54s:1,65o:1,62s:1,53s:1,64o:1,52s:1,43s:1,54o:1,42s:1,53o:1,32s:1",
+  "by_opener": {
+    "UTG": {
+      "fractions": {
+        "call": 0.593,
+        "raise": 0.04,
+        "fold": 0.367
+      },
+      "call": "99:0.84,88:1,77:1,66:1,55:1,44:1,33:1,22:1,AKs:1,AQs:1,KQs:1,AJs:1,AKo:1,ATs:1,KJs:1,AQo:1,A9s:1,A8s:1,QJs:1,KTs:1,KQo:1,AJo:1,A7s:1,A5s:1,ATo:1,A6s:1,QTs:1,K9s:1,KJo:1,K8s:1,A9o:1,A4s:1,K7s:1,JTs:1,A8o:1,QJo:1,KTo:1,A3s:1,K6s:1,Q9s:1,A7o:1,A2s:1,A5o:1,K5s:1,Q8s:1,A6o:1,QTo:1,K9o:1,K4s:1,Q7s:1,J9s:1,K8o:1,K3s:1,Q6s:1,A4o:1,K7o:1,K2s:1,JTo:1,Q5s:1,A3o:1,T9s:1,K6o:1,J8s:1,Q9o:1,Q4s:1,K5o:1,J7s:1,Q3s:1,J6s:1,T8s:1,Q2s:1,J9o:1,J5s:1,J4s:1,T7s:1,98s:1,T9o:0.657",
+      "fold": "T9o:0.343,J8o:1,J3s:1,T6s:1,J2s:1,T5s:1,97s:1,T8o:1,T4s:1,T3s:1,96s:1,87s:1,T7o:1,98o:1,T2s:1,95s:1,94s:1,86s:1,97o:1,93s:1,92s:1,85s:1,76s:1,87o:1,84s:1,83s:1,75s:1,86o:1,82s:1,74s:1,65s:1,76o:1,73s:1,72s:1,64s:1,75o:1,63s:1,54s:1,65o:1,62s:1,53s:1,64o:1,52s:1,43s:1,54o:1,42s:1,53o:1,32s:1",
+      "raise": "AA:1,KK:1,QQ:1,JJ:1,TT:1,99:0.16"
+    },
+    "UTG1": {
+      "fractions": {
+        "call": 0.629,
+        "raise": 0.047,
+        "fold": 0.323
+      },
+      "call": "88:0.931,77:1,66:1,55:1,44:1,33:1,22:1,AKs:1,AQs:1,KQs:1,AJs:1,AKo:1,ATs:1,KJs:1,AQo:1,A9s:1,A8s:1,QJs:1,KTs:1,KQo:1,AJo:1,A7s:1,A5s:1,ATo:1,A6s:1,QTs:1,K9s:1,KJo:1,K8s:1,A9o:1,A4s:1,K7s:1,JTs:1,A8o:1,QJo:1,KTo:1,A3s:1,K6s:1,Q9s:1,A7o:1,A2s:1,A5o:1,K5s:1,Q8s:1,A6o:1,QTo:1,K9o:1,K4s:1,Q7s:1,J9s:1,K8o:1,K3s:1,Q6s:1,A4o:1,K7o:1,K2s:1,JTo:1,Q5s:1,A3o:1,T9s:1,K6o:1,J8s:1,Q9o:1,Q4s:1,K5o:1,J7s:1,Q3s:1,J6s:1,T8s:1,Q2s:1,J9o:1,J5s:1,J4s:1,T7s:1,98s:1,T9o:1,J8o:1,J3s:1,T6s:1,J2s:1,T5s:1,97s:0.291",
+      "fold": "97s:0.709,T8o:1,T4s:1,T3s:1,96s:1,87s:1,T7o:1,98o:1,T2s:1,95s:1,94s:1,86s:1,97o:1,93s:1,92s:1,85s:1,76s:1,87o:1,84s:1,83s:1,75s:1,86o:1,82s:1,74s:1,65s:1,76o:1,73s:1,72s:1,64s:1,75o:1,63s:1,54s:1,65o:1,62s:1,53s:1,64o:1,52s:1,43s:1,54o:1,42s:1,53o:1,32s:1",
+      "raise": "AA:1,KK:1,QQ:1,JJ:1,TT:1,99:1,88:0.069"
+    },
+    "LJ": {
+      "fractions": {
+        "call": 0.645,
+        "raise": 0.06,
+        "fold": 0.295
+      },
+      "call": "77:0.26,66:1,55:1,44:1,33:1,22:1,AKs:1,AQs:1,KQs:1,AJs:1,AKo:1,ATs:1,KJs:1,AQo:1,A9s:1,A8s:1,QJs:1,KTs:1,KQo:1,AJo:1,A7s:1,A5s:1,ATo:1,A6s:1,QTs:1,K9s:1,KJo:1,K8s:1,A9o:1,A4s:1,K7s:1,JTs:1,A8o:1,QJo:1,KTo:1,A3s:1,K6s:1,Q9s:1,A7o:1,A2s:1,A5o:1,K5s:1,Q8s:1,A6o:1,QTo:1,K9o:1,K4s:1,Q7s:1,J9s:1,K8o:1,K3s:1,Q6s:1,A4o:1,K7o:1,K2s:1,JTo:1,Q5s:1,A3o:1,T9s:1,K6o:1,J8s:1,Q9o:1,Q4s:1,K5o:1,J7s:1,Q3s:1,J6s:1,T8s:1,Q2s:1,J9o:1,J5s:1,J4s:1,T7s:1,98s:1,T9o:1,J8o:1,J3s:1,T6s:1,J2s:1,T5s:1,97s:1,T8o:1,T4s:1,T3s:0.945",
+      "fold": "T3s:0.055,96s:1,87s:1,T7o:1,98o:1,T2s:1,95s:1,94s:1,86s:1,97o:1,93s:1,92s:1,85s:1,76s:1,87o:1,84s:1,83s:1,75s:1,86o:1,82s:1,74s:1,65s:1,76o:1,73s:1,72s:1,64s:1,75o:1,63s:1,54s:1,65o:1,62s:1,53s:1,64o:1,52s:1,43s:1,54o:1,42s:1,53o:1,32s:1",
+      "raise": "AA:1,KK:1,QQ:1,JJ:1,TT:1,99:1,88:1,77:0.74"
+    },
+    "HJ": {
+      "fractions": {
+        "call": 0.67,
+        "raise": 0.077,
+        "fold": 0.253
+      },
+      "call": "55:0.067,44:1,33:1,22:1,AKs:1,AQs:1,KQs:1,AJs:1,AKo:1,ATs:1,KJs:1,AQo:1,A9s:1,A8s:1,QJs:1,KTs:1,KQo:1,AJo:1,A7s:1,A5s:1,ATo:1,A6s:1,QTs:1,K9s:1,KJo:1,K8s:1,A9o:1,A4s:1,K7s:1,JTs:1,A8o:1,QJo:1,KTo:1,A3s:1,K6s:1,Q9s:1,A7o:1,A2s:1,A5o:1,K5s:1,Q8s:1,A6o:1,QTo:1,K9o:1,K4s:1,Q7s:1,J9s:1,K8o:1,K3s:1,Q6s:1,A4o:1,K7o:1,K2s:1,JTo:1,Q5s:1,A3o:1,T9s:1,K6o:1,J8s:1,Q9o:1,Q4s:1,K5o:1,J7s:1,Q3s:1,J6s:1,T8s:1,Q2s:1,J9o:1,J5s:1,J4s:1,T7s:1,98s:1,T9o:1,J8o:1,J3s:1,T6s:1,J2s:1,T5s:1,97s:1,T8o:1,T4s:1,T3s:1,96s:1,87s:1,T7o:1,98o:1,T2s:1,95s:0.363",
+      "fold": "95s:0.637,94s:1,86s:1,97o:1,93s:1,92s:1,85s:1,76s:1,87o:1,84s:1,83s:1,75s:1,86o:1,82s:1,74s:1,65s:1,76o:1,73s:1,72s:1,64s:1,75o:1,63s:1,54s:1,65o:1,62s:1,53s:1,64o:1,52s:1,43s:1,54o:1,42s:1,53o:1,32s:1",
+      "raise": "AA:1,KK:1,QQ:1,JJ:1,TT:1,99:1,88:1,77:1,66:1,55:0.933"
+    },
+    "CO": {
+      "fractions": {
+        "call": 0.674,
+        "raise": 0.099,
+        "fold": 0.227
+      },
+      "call": "22:0.229,AKs:1,AQs:1,KQs:1,AJs:1,AKo:1,ATs:1,KJs:1,AQo:1,A9s:1,A8s:1,QJs:1,KTs:1,KQo:1,AJo:1,A7s:1,A5s:1,ATo:1,A6s:1,QTs:1,K9s:1,KJo:1,K8s:1,A9o:1,A4s:1,K7s:1,JTs:1,A8o:1,QJo:1,KTo:1,A3s:1,K6s:1,Q9s:1,A7o:1,A2s:1,A5o:1,K5s:1,Q8s:1,A6o:1,QTo:1,K9o:1,K4s:1,Q7s:1,J9s:1,K8o:1,K3s:1,Q6s:1,A4o:1,K7o:1,K2s:1,JTo:1,Q5s:1,A3o:1,T9s:1,K6o:1,J8s:1,Q9o:1,Q4s:1,K5o:1,J7s:1,Q3s:1,J6s:1,T8s:1,Q2s:1,J9o:1,J5s:1,J4s:1,T7s:1,98s:1,T9o:1,J8o:1,J3s:1,T6s:1,J2s:1,T5s:1,97s:1,T8o:1,T4s:1,T3s:1,96s:1,87s:1,T7o:1,98o:1,T2s:1,95s:1,94s:1,86s:1,97o:0.717",
+      "fold": "97o:0.283,93s:1,92s:1,85s:1,76s:1,87o:1,84s:1,83s:1,75s:1,86o:1,82s:1,74s:1,65s:1,76o:1,73s:1,72s:1,64s:1,75o:1,63s:1,54s:1,65o:1,62s:1,53s:1,64o:1,52s:1,43s:1,54o:1,42s:1,53o:1,32s:1",
+      "raise": "AA:1,KK:1,QQ:1,JJ:1,TT:1,99:1,88:1,77:1,66:1,55:1,44:1,33:1,22:0.771"
+    },
+    "BTN": {
+      "fractions": {
+        "call": 0.628,
+        "raise": 0.144,
+        "fold": 0.228
+      },
+      "call": "ATs:0.424,KJs:1,AQo:1,A9s:1,A8s:1,QJs:1,KTs:1,KQo:1,AJo:1,A7s:1,A5s:1,ATo:1,A6s:1,QTs:1,K9s:1,KJo:1,K8s:1,A9o:1,A4s:1,K7s:1,JTs:1,A8o:1,QJo:1,KTo:1,A3s:1,K6s:1,Q9s:1,A7o:1,A2s:1,A5o:1,K5s:1,Q8s:1,A6o:1,QTo:1,K9o:1,K4s:1,Q7s:1,J9s:1,K8o:1,K3s:1,Q6s:1,A4o:1,K7o:1,K2s:1,JTo:1,Q5s:1,A3o:1,T9s:1,K6o:1,J8s:1,Q9o:1,Q4s:1,K5o:1,J7s:1,Q3s:1,J6s:1,T8s:1,Q2s:1,J9o:1,J5s:1,J4s:1,T7s:1,98s:1,T9o:1,J8o:1,J3s:1,T6s:1,J2s:1,T5s:1,97s:1,T8o:1,T4s:1,T3s:1,96s:1,87s:1,T7o:1,98o:1,T2s:1,95s:1,94s:1,86s:1,97o:0.588",
+      "fold": "97o:0.412,93s:1,92s:1,85s:1,76s:1,87o:1,84s:1,83s:1,75s:1,86o:1,82s:1,74s:1,65s:1,76o:1,73s:1,72s:1,64s:1,75o:1,63s:1,54s:1,65o:1,62s:1,53s:1,64o:1,52s:1,43s:1,54o:1,42s:1,53o:1,32s:1",
+      "raise": "AA:1,KK:1,QQ:1,JJ:1,TT:1,99:1,88:1,77:1,66:1,55:1,44:1,33:1,22:1,AKs:1,AQs:1,KQs:1,AJs:1,AKo:1,ATs:0.576"
+    },
+    "SB": {
+      "fractions": {
+        "call": 0.568,
+        "raise": 0.132,
+        "fold": 0.3
+      },
+      "call": "AKo:0.972,ATs:1,KJs:1,AQo:1,A9s:1,A8s:1,QJs:1,KTs:1,KQo:1,AJo:1,A7s:1,A5s:1,ATo:1,A6s:1,QTs:1,K9s:1,KJo:1,K8s:1,A9o:1,A4s:1,K7s:1,JTs:1,A8o:1,QJo:1,KTo:1,A3s:1,K6s:1,Q9s:1,A7o:1,A2s:1,A5o:1,K5s:1,Q8s:1,A6o:1,QTo:1,K9o:1,K4s:1,Q7s:1,J9s:1,K8o:1,K3s:1,Q6s:1,A4o:1,K7o:1,K2s:1,JTo:1,Q5s:1,A3o:1,T9s:1,K6o:1,J8s:1,Q9o:1,Q4s:1,K5o:1,J7s:1,Q3s:1,J6s:1,T8s:1,Q2s:1,J9o:1,J5s:1,J4s:1,T7s:1,98s:1,T9o:1,J8o:1,J3s:1,T6s:1,J2s:1,T5s:1,97s:1,T8o:1,T4s:1,T3s:0.3",
+      "fold": "T3s:0.7,96s:1,87s:1,T7o:1,98o:1,T2s:1,95s:1,94s:1,86s:1,97o:1,93s:1,92s:1,85s:1,76s:1,87o:1,84s:1,83s:1,75s:1,86o:1,82s:1,74s:1,65s:1,76o:1,73s:1,72s:1,64s:1,75o:1,63s:1,54s:1,65o:1,62s:1,53s:1,64o:1,52s:1,43s:1,54o:1,42s:1,53o:1,32s:1",
+      "raise": "AA:1,KK:1,QQ:1,JJ:1,TT:1,99:1,88:1,77:1,66:1,55:1,44:1,33:1,22:1,AKs:1,AQs:1,KQs:1,AJs:1,AKo:0.028"
+    }
+  }
+}
+

@@ -1,0 +1,107 @@
+{
+  "node_type": "action_node",
+  "actions": ["CHECK", "BET 33.0"],
+  "childrens": {
+    "CHECK": {
+      "node_type": "action_node",
+      "actions": ["CHECK", "BET 33.0"],
+      "strategy": {
+        "strategy": {
+          "KdTd": [0.10, 0.90]
+        },
+        "evs": {
+          "KdTd": [-0.267, -0.966]
+        }
+      },
+      "childrens": {
+        "CHECK": {
+          "node_type": "chance_node",
+          "dealcards": {
+            "Ts": {
+              "node_type": "action_node",
+              "actions": ["CHECK", "BET 75.0"],
+              "strategy": {
+                "strategy": {
+                  "KdTd": [0.60, 0.40]
+                },
+                "evs": {
+                  "KdTd": [1.5, 2.0]
+                }
+              },
+              "childrens": {
+                "CHECK": {
+                  "node_type": "chance_node",
+                  "dealcards": {
+                    "Qd": {
+                      "node_type": "action_node",
+                      "actions": ["CHECK", "BET 75.0"],
+                      "strategy": {
+                        "strategy": {
+                          "KdTd": [0.80, 0.20]
+                        },
+                        "evs": {
+                          "KdTd": [3.0, 4.0]
+                        }
+                      },
+                      "childrens": {
+                        "CHECK": {},
+                        "BET 75.0": {}
+                      }
+                    }
+                  }
+                },
+                "BET 75.0": {
+                  "node_type": "action_node",
+                  "actions": ["FOLD", "CALL"],
+                  "strategy": {
+                    "strategy": {
+                      "KdTd": [0.30, 0.70]
+                    }
+                  },
+                  "childrens": {
+                    "FOLD": {}
+                  }
+                }
+              }
+            }
+          }
+        },
+        "BET 33.0": {
+          "node_type": "action_node",
+          "actions": ["FOLD", "CALL"],
+          "strategy": {
+            "strategy": {
+              "KdTd": [0.15, 0.85]
+            },
+            "evs": {
+              "KdTd": [0.0, 3.0]
+            }
+          },
+          "childrens": {
+            "FOLD": {}
+          }
+        }
+      }
+    },
+    "BET 33.0": {
+      "node_type": "action_node",
+      "actions": ["FOLD", "CALL"],
+      "strategy": {
+        "strategy": {
+          "KdTd": [0.25, 0.75]
+        }
+      },
+      "childrens": {
+        "FOLD": {}
+      }
+    }
+  },
+  "strategy": {
+    "strategy": {
+      "KdTd": [0.4, 0.6]
+    },
+    "evs": {
+      "KdTd": [0.5, -0.3]
+    }
+  }
+}
