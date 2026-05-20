@@ -14,8 +14,7 @@ data/handhistory_parsed/
 data/*_solved/
 data/may_13_hh/
 data/may_13_parsed/
-data/solver_cache/
-data/solver_cache_v1_backup/
+data/solver_cache*/
 data/trees/
 solver_output/
 Ultralytics/
