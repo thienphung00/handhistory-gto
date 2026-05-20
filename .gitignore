@@ -1,5 +1,6 @@
 __pycache__/
 *.py[cod]
+*.pyc
 .pytest_cache/
 .venv/
 venv/
@@ -10,10 +11,9 @@ venv/
 data/handhistory/
 data/handhistory_2/
 data/handhistory_parsed/
-data/handhistory_solved/
+data/*_solved/
 data/may_13_hh/
 data/may_13_parsed/
-data/may_13_solved/
 data/solver_cache/
 data/solver_cache_v1_backup/
 data/trees/
