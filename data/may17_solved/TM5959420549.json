@@ -1,0 +1,133 @@
+{
+  "hand_id": "TM5959420549",
+  "canonical": {
+    "hand_id": "TM5959420549",
+    "spot_type": "SRP",
+    "pf-aggressor": "HJ",
+    "hero_ip": true,
+    "players": 2,
+    "pos_abstract": "OOP_BLINDS__IP_LP",
+    "flop_role": "IP_AGGRESSOR",
+    "stack_bb_bucket": "65_75bb",
+    "board_texture": "TWO_TONE",
+    "canonical_spot_id": "HJvsBB__SRP__IP_AGGRESSOR__65_75bb__TWO_TONE",
+    "solve_cache_key": "OOP_BLINDS__IP_LP__SRP__IP_AGGRESSOR__65_75bb__TWO_TONE"
+  },
+  "solve": {
+    "tree_id": "heads_up__flop_primary_33pct",
+    "cache_hit": false,
+    "cache_key": "e2562971271e825ccb97329201cec317683e26ce3d460750afb70369f3764240"
+  },
+  "assumptions": {
+    "node": "river_traversal",
+    "line_used": true,
+    "range_policy": "static_8max_preflop",
+    "iterations": 200,
+    "accuracy": 0.5,
+    "threads": 8,
+    "isomorphism": 1,
+    "flop_bet_pct": 33,
+    "flop_bet_pcts_configured": [
+      33
+    ],
+    "turn_bet_pct": 50,
+    "river_bet_pct": 50,
+    "turn_bet_pcts_configured": [
+      50
+    ],
+    "river_bet_pcts_configured": [
+      50
+    ],
+    "flop_line_solver": "X_X",
+    "turn_line_solver": "X_B50_C",
+    "river_line_solver": "X_B50_F"
+  },
+  "spot": {
+    "board": "8s5sKdTsQs",
+    "board_solver": "8s,5s,Kd,Ts,Qs",
+    "pot_bb": 5.0,
+    "eff_stack_bb": 60.0,
+    "pos": "HJvsBB",
+    "hero_seat": "HJ",
+    "villain_seat": "BB",
+    "hero_ip": true,
+    "ip_seat": "HJ",
+    "oop_seat": "BB"
+  },
+  "hero_hand": "KhKs",
+  "preflop_line": "R2_C",
+  "hero_preflop_all_in": false,
+  "villain_preflop_all_in": false,
+  "flop_line": "X_X",
+  "turn_line": "X_B33_C",
+  "river_line": "X_B40_F",
+  "recommendation": {
+    "check": 0.0,
+    "bet_33": 1.0
+  },
+  "range_frequency": [
+    {
+      "action": "check",
+      "freq": 0.432
+    },
+    {
+      "action": "bet",
+      "sizing_pct": 33,
+      "freq": 0.568
+    }
+  ],
+  "recommendation_hero_row_fallback": null,
+  "recommendation_uniform_action_fallback": false,
+  "decision_points": [
+    {
+      "street": "flop",
+      "decision_index": 1,
+      "node_path": "flop:X",
+      "history_tokens": [
+        "X"
+      ],
+      "board": "8s5sKd",
+      "hero_action_taken": "check",
+      "villain_last_action": "check",
+      "best_action": "bet_33",
+      "best_action_ev": 3.175,
+      "hero_action_ev": 2.181,
+      "ev_loss": 0.994,
+      "recommendation": [
+        {
+          "action": "check",
+          "freq": 0.0,
+          "ev": 2.181
+        },
+        {
+          "action": "bet",
+          "sizing_pct": 33,
+          "freq": 1.0,
+          "ev": 3.175
+        }
+      ],
+      "range_frequency": [
+        {
+          "action": "check",
+          "freq": 0.432
+        },
+        {
+          "action": "bet",
+          "sizing_pct": 33,
+          "freq": 0.568
+        }
+      ],
+      "fallback": {
+        "hero_row": null,
+        "uniform_action": false
+      },
+      "solve_node": "flop_traversal"
+    }
+  ],
+  "decision_summary": {
+    "num_decision_points": 1,
+    "total_ev_loss": 0.994,
+    "largest_ev_loss": 0.994,
+    "largest_ev_loss_street": "flop"
+  }
+}

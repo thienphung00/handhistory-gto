@@ -6,12 +6,14 @@ from collections import defaultdict
 from typing import Any, Mapping
 
 from solver_adapter.scenario import Scenario
+from solver_adapter.street_sizing import map_line_tokens_to_solver, sized_action_fields
 from solver_adapter.strategy_extract import (
     _BET_KEY,
     _action_labels_in_strategy_order,
     _avg_prob_rows,
     _descend_chance_card,
     _four_char_hand_class,
+    _hero_acts_first_on_street,
     _hero_decision_node,
     _hole_key_variants,
     _iter_hero_turns_street,
@@ -23,6 +25,8 @@ from solver_adapter.strategy_extract import (
     _traverse_street_tokens,
     action_uniform_shell_fallback,
     hero_strategy_row_fallback,
+    resolve_chance_node_after_street,
+    resolve_turn_street_root_after_flop,
     _lookup_prob_row,
 )
 
@@ -32,35 +36,6 @@ _HERO_BET_TOKEN = re.compile(r"^bet_(\d+)$", re.IGNORECASE)
 _HERO_RAISE_TOKEN = re.compile(r"^raise_(\d+)", re.IGNORECASE)
 
 _TERMINAL_TOKENS = frozenset({"C", "CALL", "F", "FOLD"})
-
-
-def _find_chance_node_via_checks(street_root: Mapping[str, Any]) -> Mapping[str, Any] | None:
-    """Walk CHECK→CHECK... from a street root to reach the ``dealcards`` chance node.
-
-    TexasSolver prunes terminal action children (CALL/FOLD) from ``childrens``
-    but preserves CHECK branches.  Both CHECK-CHECK and BET-CALL end the
-    street and share the same chance node, so we can reach it through the
-    CHECK path when the CALL path is pruned.
-    """
-    cur = street_root
-    for _ in range(10):
-        if "dealcards" in cur:
-            return cur
-        ch = cur.get("childrens")
-        if not isinstance(ch, dict):
-            return None
-        ck: str | None = None
-        for k in ch:
-            if str(k).upper() == "CHECK":
-                ck = k
-                break
-        if not ck:
-            return None
-        nxt = ch.get(ck)
-        if not isinstance(nxt, dict):
-            return None
-        cur = nxt
-    return None
 
 
 def _round3(x: float | None) -> float | None:
@@ -441,6 +416,8 @@ def build_decision_point(
     board: str,
     hero_action_taken: str | None,
     villain_last_action: str | None,
+    observed_bet_pct: int | None = None,
+    solver_bet_pct: int | None = None,
     recommendation: list[dict[str, Any]],
     range_frequency: list[dict[str, Any]],
     fallback: Mapping[str, Any],
@@ -451,7 +428,7 @@ def build_decision_point(
     ev_loss: float | None,
 ) -> dict[str, Any]:
     """Slim ``decision_points`` row: node-local fields only (no duplicated root metadata)."""
-    return {
+    out: dict[str, Any] = {
         "street": street,
         "decision_index": int(decision_index),
         "node_path": node_path,
@@ -468,6 +445,11 @@ def build_decision_point(
         "fallback": dict(fallback),
         "solve_node": solve_node,
     }
+    if observed_bet_pct is not None:
+        out["observed_bet_pct"] = observed_bet_pct
+    if solver_bet_pct is not None:
+        out["solver_bet_pct"] = solver_bet_pct
+    return out
 
 
 def _lookup_ev_row_optional(
@@ -530,6 +512,7 @@ def extract_decision_point(
     merge_cfg: list[int],
     solve_node: str,
     pot: float | None = None,
+    observed_token: str | None = None,
 ) -> dict[str, Any]:
     """
     Build one ``decision_points`` entry: mixed strategy as a list with optional per-action EVs.
@@ -601,14 +584,28 @@ def extract_decision_point(
             return mk
         return mk
 
+    sized = sized_action_fields(observed_token or hero_action_taken or "", street)
+    obs_pct = sized.get("observed_bet_pct")
+    solver_pct = sized.get("solver_bet_pct")
+    solver_label = sized.get("hero_action_label")
+
     hero_out: str | None = None
-    if hero_action_taken:
-        hk = _match_hero_key(merged_f, hero_action_taken)
-        if hk is None and hero_action_taken:
-            hk0 = _line_token_to_hero_match_keys(hero_action_taken)[0]
+    match_tok = str(solver_label or hero_action_taken or "")
+    if match_tok:
+        hk = _match_hero_key(merged_f, match_tok)
+        if hk is None:
+            hk0 = _line_token_to_hero_match_keys(match_tok)[0]
             if hk0 in merged_f:
                 hk = hk0
-        hero_out = _match_key_to_display(hk) if hk else None
+        hero_out = _match_key_to_display(hk) if hk else (str(solver_label) if solver_label else None)
+    if hero_out is None:
+        raw_tok = str(observed_token or hero_action_taken or "").strip().upper()
+        if raw_tok in ("X", "CHECK"):
+            hero_out = "check"
+        elif raw_tok in ("C", "CALL"):
+            hero_out = "call"
+        elif raw_tok in ("F", "FOLD"):
+            hero_out = "fold"
 
     evs = compute_decision_evs(rec_list, hero_out)
 
@@ -625,6 +622,8 @@ def extract_decision_point(
         board=board,
         hero_action_taken=hero_out,
         villain_last_action=villain_last_action,
+        observed_bet_pct=obs_pct if isinstance(obs_pct, int) else None,
+        solver_bet_pct=solver_pct if isinstance(solver_pct, int) else None,
         recommendation=rec_list,
         range_frequency=range_frequency,
         fallback=fb,
@@ -693,19 +692,23 @@ def _append_street_points(
     if not tokens:
         return
 
+    from solver_adapter.street_sizing import map_line_token_to_solver
+
     for dec_node, tok, hist in _iter_hero_turns_street(
         street_root,
         tokens,
         hero_ip=hero_ip,
         configured_bet_pcts=merge_cfg,
         pot=pot,
+        street=street,
     ):
         decision_counter[0] += 1
         hist_str = "_".join(hist) if hist else "root"
         np = f"{street}:{hist_str}"
         vil = _line_token_to_villain_label(hist[-1]) if hist else None
+        hist_solver_prefix = [map_line_token_to_solver(t, street) for t in hist]
         node_pot = (
-            _pot_after_line_tokens(pot, hist, configured_bet_pcts=merge_cfg)
+            _pot_after_line_tokens(pot, hist_solver_prefix, configured_bet_pcts=merge_cfg)
             if pot is not None and hist
             else pot
         )
@@ -714,6 +717,7 @@ def _append_street_points(
                 node=dec_node,
                 hero_hand=hero_hh,
                 hero_action_taken=tok,
+                observed_token=tok,
                 street=street,
                 decision_index=decision_counter[0],
                 node_path=np,
@@ -739,12 +743,15 @@ def collect_hero_decision_points(
     out: list[dict[str, Any]] = []
     ctr = [0]
 
+    flop_solver = map_line_tokens_to_solver(scenario.flop_line_tokens, "flop")
+    turn_solver = map_line_tokens_to_solver(scenario.turn_line_tokens, "turn")
+
     flop_pot = scenario.pot_bb
     turn_pot = _pot_after_line_tokens(
-        flop_pot, scenario.flop_line_tokens, configured_bet_pcts=flop_cfg
+        flop_pot, flop_solver, configured_bet_pcts=flop_cfg
     )
     river_pot = _pot_after_line_tokens(
-        turn_pot, scenario.turn_line_tokens, configured_bet_pcts=turn_cfg
+        turn_pot, turn_solver, configured_bet_pcts=turn_cfg
     )
 
     if len(bd) == 6:
@@ -778,20 +785,16 @@ def collect_hero_decision_points(
         pot=flop_pot,
     )
 
-    node_after_flop, _ = _traverse_street_tokens(
+    n_turn = resolve_turn_street_root_after_flop(
         result_json,
-        scenario.flop_line_tokens,
+        board_compact=bd,
+        flop_line_tokens=scenario.flop_line_tokens,
         hero_ip=scenario.hero_ip,
         configured_bet_pcts=flop_cfg,
         pot=flop_pot,
     )
-    if "dealcards" not in node_after_flop:
-        fallback_chance = _find_chance_node_via_checks(result_json)
-        if fallback_chance is None:
-            return out
-        node_after_flop = fallback_chance
-
-    n_turn = _descend_chance_card(node_after_flop, bd[6:8])
+    if n_turn is None:
+        return out
     if len(bd) == 8:
         _append_street_points(
             out,
@@ -820,18 +823,17 @@ def collect_hero_decision_points(
         pot=turn_pot,
     )
 
-    node_after_turn, _ = _traverse_street_tokens(
+    turn_chance = resolve_chance_node_after_street(
         n_turn,
         scenario.turn_line_tokens,
         hero_ip=scenario.hero_ip,
         configured_bet_pcts=turn_cfg,
         pot=turn_pot,
+        street="turn",
     )
-    if "dealcards" not in node_after_turn:
-        fallback_turn_chance = _find_chance_node_via_checks(n_turn)
-        if fallback_turn_chance is not None:
-            node_after_turn = fallback_turn_chance
-    n_river = _descend_chance_card(node_after_turn, bd[8:10])
+    if turn_chance is None:
+        return out
+    n_river = _descend_chance_card(turn_chance, bd[8:10])
     _append_street_points(
         out,
         street="river",

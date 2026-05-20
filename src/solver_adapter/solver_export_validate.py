@@ -3,11 +3,67 @@ from __future__ import annotations
 import math
 from typing import Any, Mapping
 
-from solver_adapter.errors import InvalidSolverMatricesError
+from solver_adapter.errors import InvalidSolverMatricesError, InvalidSolverOutputError
 from solver_adapter.solve_cache import CACHE_SCHEMA_VERSION, CACHE_SCHEMA_VERSION_LEGACY
 
 
 _EXPORT_FULL_STRATEGY_DEFAULT = True
+
+
+def required_dealcards_depth(board: str) -> int:
+    """
+    Minimum ``dealcards`` chance nodes required for a compact board string.
+
+    Minimum ``dealcards`` nodes for traversal to turn / river decision points.
+
+    ``set_board`` is flop-only; turn and river cards appear under ``dealcards``.
+    """
+    n = len(board)
+    if n == 6:
+        return 0
+    if n == 8:
+        return 1
+    if n == 10:
+        return 2
+    raise ValueError(f"Unexpected board length: {n}")
+
+
+def count_dealcards_nodes(root: Mapping[str, Any]) -> int:
+    """Count nodes that expose a ``dealcards`` map (street-ending chance nodes)."""
+    n = 0
+
+    def walk(node: Any) -> None:
+        nonlocal n
+        if not isinstance(node, dict):
+            return
+        if "dealcards" in node:
+            n += 1
+        ch = node.get("childrens")
+        if isinstance(ch, dict):
+            for child in ch.values():
+                walk(child)
+        dc = node.get("dealcards")
+        if isinstance(dc, dict):
+            for child in dc.values():
+                walk(child)
+
+    walk(root)
+    return n
+
+
+def export_has_required_dealcards_depth(root: Mapping[str, Any], board: str) -> bool:
+    """True when the export contains enough ``dealcards`` nodes for ``board``."""
+    return count_dealcards_nodes(root) >= required_dealcards_depth(board)
+
+
+def assert_export_has_required_dealcards_depth(root: Mapping[str, Any], board: str) -> None:
+    """Raise when the export lacks required ``dealcards`` depth for ``board``."""
+    required = required_dealcards_depth(board)
+    actual = count_dealcards_nodes(root)
+    if actual < required:
+        raise InvalidSolverOutputError(
+            f"Expected at least {required} dealcards nodes, found {actual}"
+        )
 
 
 def export_full_strategy_matrices_enabled() -> bool:

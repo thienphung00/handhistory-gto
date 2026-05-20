@@ -134,7 +134,13 @@ def _fmt_bucket(x: float) -> str:
 
 
 _PREFLOP_RAISE_BUCKETS_BB: List[float] = [2, 2.5, 3, 3.5, 4, 6, 8, 10, 12, 16, 20, 25]
-_FLOP_SIZING_BUCKETS_PCT: List[float] = [25, 33, 50, 75, 100, 150, 200]
+
+
+def _postflop_pct_token(kind: str, amount: int, pot_running: int) -> str:
+    """Observed pot-% token (B48, R103, …) without solver bucketing."""
+    pct = (amount / pot_running * 100.0) if pot_running > 0 else 0.0
+    pct_i = _round_half_away_from_zero(pct)
+    return f"{kind}{pct_i}"
 
 
 @dataclasses.dataclass(frozen=True)
@@ -1019,20 +1025,16 @@ def to_compact_hand(hand: Dict[str, Any]) -> Dict[str, Any]:
             pot_running += int(a.get("amount") or 0)
         elif t == "bet":
             amt = int(a.get("amount") or 0)
-            pct = (amt / pot_running * 100.0) if pot_running > 0 else 0.0
-            b = _bucket_nearest(pct, _FLOP_SIZING_BUCKETS_PCT)
-            flop_line_tokens.append(f"B{_fmt_bucket(b)}")
+            flop_line_tokens.append(_postflop_pct_token("B", amt, pot_running))
             pot_running += amt
         elif t == "raise":
             to_amt = int(a.get("to") or 0)
-            pct = (to_amt / pot_running * 100.0) if pot_running > 0 else 0.0
-            b = _bucket_nearest(pct, _FLOP_SIZING_BUCKETS_PCT)
-            flop_line_tokens.append(f"R{_fmt_bucket(b)}")
+            flop_line_tokens.append(_postflop_pct_token("R", to_amt, pot_running))
             pot_running += int(a.get("raise_by") or 0)
         elif t == "uncalled_return":
             pot_running -= int(a.get("amount") or 0)
 
-    # Full board for solver / later streets (defaults to flop-only).
+    # Full board for solver / later streets (defaults to flop when absent).
     full_board = flop_board
     turn_line_tokens: List[str] = []
     river_line_tokens: List[str] = []
@@ -1063,15 +1065,11 @@ def to_compact_hand(hand: Dict[str, Any]) -> Dict[str, Any]:
             pot_running_turn += int(a.get("amount") or 0)
         elif t == "bet":
             amt = int(a.get("amount") or 0)
-            pct = (amt / pot_running_turn * 100.0) if pot_running_turn > 0 else 0.0
-            b = _bucket_nearest(pct, _FLOP_SIZING_BUCKETS_PCT)
-            turn_line_tokens.append(f"B{_fmt_bucket(b)}")
+            turn_line_tokens.append(_postflop_pct_token("B", amt, pot_running_turn))
             pot_running_turn += amt
         elif t == "raise":
             to_amt = int(a.get("to") or 0)
-            pct = (to_amt / pot_running_turn * 100.0) if pot_running_turn > 0 else 0.0
-            b = _bucket_nearest(pct, _FLOP_SIZING_BUCKETS_PCT)
-            turn_line_tokens.append(f"R{_fmt_bucket(b)}")
+            turn_line_tokens.append(_postflop_pct_token("R", to_amt, pot_running_turn))
             pot_running_turn += int(a.get("raise_by") or 0)
         elif t == "uncalled_return":
             pot_running_turn -= int(a.get("amount") or 0)
@@ -1100,15 +1098,11 @@ def to_compact_hand(hand: Dict[str, Any]) -> Dict[str, Any]:
             pot_running_river += int(a.get("amount") or 0)
         elif t == "bet":
             amt = int(a.get("amount") or 0)
-            pct = (amt / pot_running_river * 100.0) if pot_running_river > 0 else 0.0
-            b = _bucket_nearest(pct, _FLOP_SIZING_BUCKETS_PCT)
-            river_line_tokens.append(f"B{_fmt_bucket(b)}")
+            river_line_tokens.append(_postflop_pct_token("B", amt, pot_running_river))
             pot_running_river += amt
         elif t == "raise":
             to_amt = int(a.get("to") or 0)
-            pct = (to_amt / pot_running_river * 100.0) if pot_running_river > 0 else 0.0
-            b = _bucket_nearest(pct, _FLOP_SIZING_BUCKETS_PCT)
-            river_line_tokens.append(f"R{_fmt_bucket(b)}")
+            river_line_tokens.append(_postflop_pct_token("R", to_amt, pot_running_river))
             pot_running_river += int(a.get("raise_by") or 0)
         elif t == "uncalled_return":
             pot_running_river -= int(a.get("amount") or 0)

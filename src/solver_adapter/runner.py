@@ -2,10 +2,13 @@ from __future__ import annotations
 
 import os
 import re
+import signal
 import subprocess
 import tempfile
 import time
 from pathlib import Path
+
+from solver_adapter.errors import SolverAdapterError
 
 _DEFAULT_SOLVER_TIMEOUT_S = 3600.0
 
@@ -213,8 +216,29 @@ def run_texassolver_script(
                     continue
 
             rc = proc.wait(timeout=t)
-            if rc != 0:
-                raise subprocess.CalledProcessError(rc, cmd)
+            if rc == 0:
+                return
+            if rc < 0:
+                sig = -int(rc)
+                try:
+                    sig_name = signal.Signals(sig).name
+                except ValueError:
+                    sig_name = f"SIGNAL_{sig}"
+                extra = ""
+                if sig == signal.SIGKILL:
+                    extra = (
+                        " On macOS/Linux this usually means the OS killed the process for using too much "
+                        "memory. Close other heavy apps, run cache precompute with fewer solver threads "
+                        "(e.g. --threads 1), or avoid solving the largest postflop trees in one batch."
+                    )
+                elif sig == signal.SIGABRT:
+                    extra = (
+                        " The native solver aborted (often transient under memory pressure or after a long "
+                        "batch with --threads 8). Re-run this hand; if it persists, retry with --threads 2 "
+                        "or --threads 1."
+                    )
+                raise SolverAdapterError(f"TexasSolver stopped: {sig_name} ({sig}).{extra}")
+            raise subprocess.CalledProcessError(rc, cmd)
     except subprocess.TimeoutExpired:
         # Add a tiny bit more context for the user; preserve the actual exception type.
         ran_s = time.time() - t0

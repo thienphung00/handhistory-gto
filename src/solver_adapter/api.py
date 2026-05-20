@@ -1,22 +1,35 @@
 from __future__ import annotations
 
 import json
+import logging
 import tempfile
 from pathlib import Path
 from typing import Any, Mapping
+
+logger = logging.getLogger(__name__)
 
 from solver_adapter.canonical_spot import spot_metadata
 from solver_adapter.line_sizes import (
     flop_configured_pot_bet_pcts,
     primary_flop_bet_pct,
     river_configured_pot_bet_pcts,
+    solver_line_string,
     turn_configured_pot_bet_pcts,
+)
+from solver_adapter.street_sizing import map_line_tokens_to_solver
+from solver_adapter.preflight import (
+    assert_preflight_within_limits,
+    preflight_metrics_dict,
 )
 from solver_adapter.runner import run_texassolver_script
 from solver_adapter.scenario import Scenario, build_scenario_from_compact
 from solver_adapter.script import build_solver_script
 from solver_adapter.solve_cache import cache_read_result, cache_write_result, solve_script_cache_key
-from solver_adapter.solver_export_validate import validate_solver_export_for_cache
+from solver_adapter.solver_export_validate import (
+    assert_export_has_required_dealcards_depth,
+    export_has_required_dealcards_depth,
+    validate_solver_export_for_cache,
+)
 from solver_adapter.tree_selector import select_tree_spec
 from solver_adapter.decision_points import (
     build_decision_summary,
@@ -52,17 +65,27 @@ def gto_summary_from_result(
     cache_hit: bool | None = None,
     cache_key: str | None = None,
 ) -> dict[str, Any]:
-    flop_cfg = flop_configured_pot_bet_pcts(scenario.flop_line_tokens, default=flop_bet_pct_used)
-    turn_cfg = turn_configured_pot_bet_pcts(scenario.turn_line_tokens, default=75)
-    river_cfg = river_configured_pot_bet_pcts(scenario.river_line_tokens, default=75)
+    bd_len = len(scenario.board_compact)
+    flop_cfg = flop_configured_pot_bet_pcts(
+        scenario.flop_line_tokens, default=flop_bet_pct_used, board_len=bd_len
+    )
+    turn_cfg = turn_configured_pot_bet_pcts(
+        scenario.turn_line_tokens, default=75, board_len=bd_len
+    )
+    river_cfg = river_configured_pot_bet_pcts(
+        scenario.river_line_tokens, default=75, board_len=bd_len
+    )
+    flop_solver = map_line_tokens_to_solver(scenario.flop_line_tokens, "flop")
+    turn_solver = map_line_tokens_to_solver(scenario.turn_line_tokens, "turn")
+    river_solver = map_line_tokens_to_solver(scenario.river_line_tokens, "river")
     rec = recommendation_at_solved_spot(
         result_json,
         hero_hh=scenario.hero_hh,
         hero_ip=scenario.hero_ip,
         board_compact=scenario.board_compact,
-        flop_line_tokens=scenario.flop_line_tokens,
-        turn_line_tokens=scenario.turn_line_tokens,
-        river_line_tokens=scenario.river_line_tokens,
+        flop_line_tokens=flop_solver,
+        turn_line_tokens=turn_solver,
+        river_line_tokens=river_solver,
         configured_flop_bet_pcts=flop_cfg,
         configured_turn_bet_pcts=turn_cfg,
         configured_river_bet_pcts=river_cfg,
@@ -103,15 +126,16 @@ def gto_summary_from_result(
             _hero_decision_node,
             _pot_after_line_tokens,
             _traverse_street_tokens,
+            resolve_turn_street_root_after_flop,
         )
 
         bd = str(scenario.board_compact).strip()
         flop_pot = scenario.pot_bb
         turn_pot = _pot_after_line_tokens(
-            flop_pot, scenario.flop_line_tokens, configured_bet_pcts=flop_cfg
+            flop_pot, flop_solver, configured_bet_pcts=flop_cfg
         ) if flop_pot is not None else None
         river_pot = _pot_after_line_tokens(
-            turn_pot, scenario.turn_line_tokens, configured_bet_pcts=turn_cfg
+            turn_pot, turn_solver, configured_bet_pcts=turn_cfg
         ) if turn_pot is not None else None
 
         node_for_range: Mapping[str, Any] | None = None
@@ -123,40 +147,39 @@ def gto_summary_from_result(
             node_pot = flop_pot
             node_merge_cfg = flop_cfg
         else:
-            node_after_flop, _last_hero_flop = _traverse_street_tokens(
+            n_turn = resolve_turn_street_root_after_flop(
                 result_json,
-                scenario.flop_line_tokens,
+                board_compact=bd,
+                flop_line_tokens=scenario.flop_line_tokens,
                 hero_ip=scenario.hero_ip,
                 configured_bet_pcts=flop_cfg,
                 pot=flop_pot,
             )
-            if "dealcards" not in node_after_flop:
+            if n_turn is None:
                 node_for_range = _hero_decision_node(result_json, hero_ip=scenario.hero_ip)
                 node_pot = flop_pot
                 node_merge_cfg = flop_cfg
+            elif len(bd) == 8:
+                node_for_range = _hero_decision_node(n_turn, hero_ip=scenario.hero_ip)
+                node_pot = turn_pot
+                node_merge_cfg = turn_cfg
             else:
-                n_turn = _descend_chance_card(node_after_flop, bd[6:8])
-                if len(bd) == 8:
+                node_after_turn, _last_hero_turn = _traverse_street_tokens(
+                    n_turn,
+                    turn_solver,
+                    hero_ip=scenario.hero_ip,
+                    configured_bet_pcts=turn_cfg,
+                    pot=turn_pot,
+                )
+                if "dealcards" not in node_after_turn:
                     node_for_range = _hero_decision_node(n_turn, hero_ip=scenario.hero_ip)
                     node_pot = turn_pot
                     node_merge_cfg = turn_cfg
                 else:
-                    node_after_turn, _last_hero_turn = _traverse_street_tokens(
-                        n_turn,
-                        scenario.turn_line_tokens,
-                        hero_ip=scenario.hero_ip,
-                        configured_bet_pcts=turn_cfg,
-                        pot=turn_pot,
-                    )
-                    if "dealcards" not in node_after_turn:
-                        node_for_range = _hero_decision_node(n_turn, hero_ip=scenario.hero_ip)
-                        node_pot = turn_pot
-                        node_merge_cfg = turn_cfg
-                    else:
-                        n_river = _descend_chance_card(node_after_turn, bd[8:10])
-                        node_for_range = _hero_decision_node(n_river, hero_ip=scenario.hero_ip)
-                        node_pot = river_pot
-                        node_merge_cfg = river_cfg
+                    n_river = _descend_chance_card(node_after_turn, bd[8:10])
+                    node_for_range = _hero_decision_node(n_river, hero_ip=scenario.hero_ip)
+                    node_pot = river_pot
+                    node_merge_cfg = river_cfg
 
         if node_for_range is not None:
             range_frequency = compute_range_frequency(
@@ -201,6 +224,9 @@ def gto_summary_from_result(
             "river_bet_pct": river_cfg[0] if river_cfg else 75,
             "turn_bet_pcts_configured": turn_cfg,
             "river_bet_pcts_configured": river_cfg,
+            "flop_line_solver": solver_line_string(scenario.flop_line_tokens, "flop") or None,
+            "turn_line_solver": solver_line_string(scenario.turn_line_tokens, "turn") or None,
+            "river_line_solver": solver_line_string(scenario.river_line_tokens, "river") or None,
         },
         "spot": {
             "board": scenario.board_compact,
@@ -242,6 +268,10 @@ def solve_compact_hand_file(
     threads: int = 8,
     isomorphism: int = 1,
     cache_dir: Path | None = None,
+    preflight_log: bool = False,
+    preflight_max_board_cards: int | None = None,
+    preflight_max_eff_stack_bb: float | None = None,
+    preflight_max_total_action_tokens: int | None = None,
 ) -> dict[str, Any]:
     """
     End-to-end: compact JSON → scenario → run solver → GTO summary. Requires TEXASSOLVER_BIN.
@@ -277,6 +307,10 @@ def solve_compact_hand_file(
         threads=threads,
         isomorphism=isomorphism,
         cache_dir=cache_dir,
+        preflight_log=preflight_log,
+        preflight_max_board_cards=preflight_max_board_cards,
+        preflight_max_eff_stack_bb=preflight_max_eff_stack_bb,
+        preflight_max_total_action_tokens=preflight_max_total_action_tokens,
     )
 
 
@@ -291,15 +325,32 @@ def solve_compact_hand(
     threads: int = 8,
     isomorphism: int = 1,
     cache_dir: Path | None = None,
+    preflight_log: bool = False,
+    preflight_max_board_cards: int | None = None,
+    preflight_max_eff_stack_bb: float | None = None,
+    preflight_max_total_action_tokens: int | None = None,
 ) -> dict[str, Any]:
     """
     End-to-end: compact hand dict → scenario → run solver → GTO summary. Requires TEXASSOLVER_BIN.
     Used by batch cache warmers to avoid writing temporary files.
+
+    When ``cache_dir`` is set, cache hits return before preflight guard rails are applied.
+    Guards apply only when TexasSolver would actually run.
     """
     if not isinstance(hand, Mapping):
         raise TypeError("hand must be a mapping")
 
     scenario = build_scenario_from_compact(hand, ranges_root=ranges_root)
+    if preflight_log:
+        pf = preflight_metrics_dict(scenario)
+        print(
+            "[preflight] "
+            f"hand_id={pf['hand_id']} pos={pf['pos']} board_cards={pf['board_cards']} "
+            f"eff_stack_bb={pf['eff_stack_bb']} pot_bb={pf['pot_bb']} "
+            f"action_tokens={pf['total_action_tokens']} "
+            f"(flop={pf['flop_action_tokens']} turn={pf['turn_action_tokens']} "
+            f"river={pf['river_action_tokens']})"
+        )
     work = Path(tempfile.mkdtemp(prefix="solver_adapter_"))
     out = output_json or (work / "output_result.json")
     script = build_solver_script(
@@ -315,7 +366,17 @@ def solve_compact_hand(
     if cache_dir is not None:
         cache_key = solve_script_cache_key(script)
         cached = cache_read_result(cache_dir, cache_key)
+        board = str(scenario.board_compact).strip()
+        if cached is not None and not export_has_required_dealcards_depth(cached, board):
+            logger.warning(
+                "ignoring invalid solver cache hand_id=%s board_len=%d cache_key=%s",
+                scenario.hand_id,
+                len(board),
+                cache_key,
+            )
+            cached = None
         if cached is not None:
+            assert_export_has_required_dealcards_depth(cached, board)
             return gto_summary_from_result(
                 cached,
                 scenario,
@@ -328,6 +389,12 @@ def solve_compact_hand(
                 cache_hit=True,
                 cache_key=cache_key,
             )
+    assert_preflight_within_limits(
+        scenario,
+        max_board_cards=preflight_max_board_cards,
+        max_eff_stack_bb=preflight_max_eff_stack_bb,
+        max_total_action_tokens=preflight_max_total_action_tokens,
+    )
     run_texassolver_script(
         script_body=script,
         cwd=work,
@@ -355,6 +422,7 @@ def solve_compact_hand(
             f"solver output JSON must be an object; got {type(result).__name__} from {out}. "
             f"First bytes: {preview!r}.{hint}"
         )
+    assert_export_has_required_dealcards_depth(result, str(scenario.board_compact).strip())
     cache_schema_ver = validate_solver_export_for_cache(result)
     if cache_dir is not None and cache_key is not None:
         cache_write_result(cache_dir, cache_key, result, schema_version=cache_schema_ver)

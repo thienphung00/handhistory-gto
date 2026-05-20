@@ -1,0 +1,89 @@
+{
+  "hand_id": "TM5959421284",
+  "canonical": {
+    "hand_id": "TM5959421284",
+    "spot_type": "3BP",
+    "pf-aggressor": "CO",
+    "hero_ip": false,
+    "players": 2,
+    "pos_abstract": "OOP_EP__IP_LP",
+    "flop_role": "OOP_CALLER",
+    "stack_bb_bucket": "0_20bb",
+    "board_texture": "LOW_PAIRED_RAINBOW",
+    "canonical_spot_id": "LJvsCO__3BP__OOP_CALLER__0_20bb__LOW_PAIRED_RAINBOW",
+    "solve_cache_key": "OOP_EP__IP_LP__3BP__OOP_CALLER__0_20bb__LOW_PAIRED_RAINBOW"
+  },
+  "solve": {
+    "tree_id": "heads_up__flop_primary_33pct",
+    "cache_hit": false,
+    "cache_key": "6038a454c3d6313eaf164026aa06d1fdbbf59d105e396afb6f1c7ca55e402b7b"
+  },
+  "assumptions": {
+    "node": "river_root",
+    "line_used": false,
+    "range_policy": "static_8max_preflop",
+    "iterations": 200,
+    "accuracy": 0.5,
+    "threads": 8,
+    "isomorphism": 1,
+    "flop_bet_pct": 33,
+    "flop_bet_pcts_configured": [
+      33
+    ],
+    "turn_bet_pct": 75,
+    "river_bet_pct": 50,
+    "turn_bet_pcts_configured": [
+      75
+    ],
+    "river_bet_pcts_configured": [
+      50,
+      125
+    ],
+    "flop_line_solver": null,
+    "turn_line_solver": null,
+    "river_line_solver": null
+  },
+  "spot": {
+    "board": "8d5c5sAhTh",
+    "board_solver": "8d,5c,5s,Ah,Th",
+    "pot_bb": 33.0,
+    "eff_stack_bb": 20.0,
+    "pos": "LJvsCO",
+    "hero_seat": "LJ",
+    "villain_seat": "CO",
+    "hero_ip": false,
+    "ip_seat": "CO",
+    "oop_seat": "LJ"
+  },
+  "hero_hand": "JdJs",
+  "preflop_line": "R2_R16_C",
+  "hero_preflop_all_in": false,
+  "villain_preflop_all_in": true,
+  "flop_line": null,
+  "turn_line": null,
+  "river_line": null,
+  "recommendation": {
+    "check": 0.022,
+    "bet_33": 0.978
+  },
+  "range_frequency": [
+    {
+      "action": "check",
+      "freq": 0.452
+    },
+    {
+      "action": "bet",
+      "sizing_pct": 33,
+      "freq": 0.548
+    }
+  ],
+  "recommendation_hero_row_fallback": null,
+  "recommendation_uniform_action_fallback": false,
+  "decision_points": [],
+  "decision_summary": {
+    "num_decision_points": 0,
+    "total_ev_loss": 0.0,
+    "largest_ev_loss": 0.0,
+    "largest_ev_loss_street": null
+  }
+}

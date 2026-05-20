@@ -123,6 +123,155 @@ def _action_labels_in_strategy_order(node: Mapping[str, Any]) -> list[str]:
     raise ValueError("decision node missing actions and childrens")
 
 
+def _node_has_extractable_strategy(node: Mapping[str, Any]) -> bool:
+    """True when ``node`` can supply action labels (and usually a strategy matrix)."""
+    if not isinstance(node, Mapping) or not node:
+        return False
+    raw = node.get("actions")
+    if isinstance(raw, list) and raw:
+        return True
+    st = node.get("strategy")
+    if isinstance(st, dict):
+        matrix = st.get("strategy")
+        if isinstance(matrix, dict) and len(matrix) > 0:
+            return True
+    ch = node.get("childrens")
+    return isinstance(ch, dict) and bool(ch)
+
+
+def _facing_bet_decision_node(
+    street_root: Mapping[str, Any],
+    history: list[str],
+    *,
+    hero_ip: bool,
+    configured_bet_pcts: list[int],
+    pot: float | None,
+    street: str | None,
+) -> Mapping[str, Any] | None:
+    """Decision node after a villain bet/raise token (FOLD/CALL/RAISE children)."""
+    if not history:
+        return None
+    from solver_adapter.street_sizing import map_line_token_to_solver
+
+    bet_depth = len(history) - 1
+    if _hero_acts_first_on_street(hero_ip=hero_ip, depth=bet_depth):
+        return None
+
+    last_raw = str(history[-1]).strip()
+    last_u = last_raw.upper()
+    if not (
+        (len(last_u) >= 2 and last_u[0] in ("B", "R") and last_u[1:].isdigit())
+        or last_u.startswith("B")
+        or last_u.startswith("R")
+    ):
+        return None
+
+    prefix = list(history[:-1])
+    base: Mapping[str, Any] = street_root
+    if prefix:
+        node_after, _ = _traverse_street_tokens(
+            street_root,
+            prefix,
+            hero_ip=hero_ip,
+            configured_bet_pcts=configured_bet_pcts,
+            pot=pot,
+            street=street,
+        )
+        if isinstance(node_after, Mapping) and node_after:
+            base = node_after
+        if not _node_has_extractable_strategy(base):
+            if _node_has_extractable_strategy(street_root):
+                base = street_root
+
+    ch = base.get("childrens")
+    if not isinstance(ch, dict) or not ch:
+        return None
+    try:
+        trav_tok = map_line_token_to_solver(last_raw, street) if street else last_raw
+        edge = _resolve_flop_edge_key(
+            base,
+            trav_tok,
+            configured_flop_bet_pcts=configured_bet_pcts,
+            pot=pot,
+        )
+        facing = ch.get(edge)
+        if isinstance(facing, dict) and _node_has_extractable_strategy(facing):
+            return facing
+    except ValueError:
+        return None
+    return None
+
+
+def _coalesce_hero_decision_node(
+    cur: Mapping[str, Any],
+    *,
+    street_root: Mapping[str, Any],
+    history: list[str],
+    hero_ip: bool,
+    configured_bet_pcts: list[int],
+    pot: float | None = None,
+    street: str | None = None,
+    hero_token: str | None = None,
+) -> Mapping[str, Any]:
+    """
+    TexasSolver dumps may leave CHECK/CALL children as ``{}`` shells.  Use the last
+    hero node along the played prefix, then ``_hero_decision_node`` / ``street_root``.
+    """
+    ht = str(hero_token or "").strip().upper()
+    if ht in ("F", "FOLD", "C", "CALL") or (len(ht) >= 2 and ht[0] == "R" and ht[1:].isdigit()):
+        facing = _facing_bet_decision_node(
+            street_root,
+            history,
+            hero_ip=hero_ip,
+            configured_bet_pcts=configured_bet_pcts,
+            pot=pot,
+            street=street,
+        )
+        if facing is not None:
+            return facing
+    if _node_has_extractable_strategy(cur):
+        return cur
+    if not history:
+        try:
+            alt = _hero_decision_node(street_root, hero_ip=hero_ip)
+            if _node_has_extractable_strategy(alt):
+                return alt
+        except ValueError:
+            pass
+        if _node_has_extractable_strategy(street_root):
+            return street_root
+        return cur
+    _, last_hero = _traverse_street_tokens(
+        street_root,
+        history,
+        hero_ip=hero_ip,
+        configured_bet_pcts=configured_bet_pcts,
+        pot=pot,
+        street=street,
+    )
+    if last_hero is not None and _node_has_extractable_strategy(last_hero):
+        return last_hero
+    facing = _facing_bet_decision_node(
+        street_root,
+        history,
+        hero_ip=hero_ip,
+        configured_bet_pcts=configured_bet_pcts,
+        pot=pot,
+        street=street,
+    )
+    if facing is not None:
+        return facing
+    try:
+        alt = _hero_decision_node(street_root, hero_ip=hero_ip)
+        if _node_has_extractable_strategy(alt):
+            return alt
+    except ValueError:
+        pass
+    if _node_has_extractable_strategy(street_root):
+        return street_root
+    return cur
+
+
 def _hero_decision_node(root: Mapping[str, Any], *, hero_ip: bool) -> Mapping[str, Any]:
     node = root
     if not hero_ip:
@@ -220,7 +369,9 @@ def _lookup_prob_row(strategy_block: Mapping[str, Any], hh: str) -> list[float]:
 
 
 def _nearest_configured_pct(n: int, configured: list[int]) -> int:
-    return min(configured, key=lambda c: abs(c - n))
+    from solver_adapter.street_sizing import nearest_configured_pct
+
+    return nearest_configured_pct(n, configured)
 
 
 def merge_recommendation_to_configured_flop_bets(
@@ -326,6 +477,153 @@ def _descend_chance_card(node: Mapping[str, Any], card_two_chars: str) -> Mappin
     return ch
 
 
+def _find_dealcards_subtree(
+    node: Mapping[str, Any], *, max_depth: int = 24
+) -> Mapping[str, Any] | None:
+    """Depth-first search for the nearest ``dealcards`` chance node under ``node``."""
+    if not isinstance(node, Mapping):
+        return None
+    if "dealcards" in node:
+        return node
+    if max_depth <= 0:
+        return None
+    ch = node.get("childrens")
+    if isinstance(ch, dict):
+        for v in ch.values():
+            if isinstance(v, Mapping):
+                found = _find_dealcards_subtree(v, max_depth=max_depth - 1)
+                if found is not None:
+                    return found
+    dc = node.get("dealcards")
+    if isinstance(dc, dict):
+        for v in dc.values():
+            if isinstance(v, Mapping):
+                found = _find_dealcards_subtree(v, max_depth=max_depth - 1)
+                if found is not None:
+                    return found
+    return None
+
+
+def _find_chance_node_via_checks(street_root: Mapping[str, Any]) -> Mapping[str, Any] | None:
+    """Walk CHECK→CHECK… from a street root to reach the ``dealcards`` chance node.
+
+    TexasSolver prunes terminal action children (CALL/FOLD) from ``childrens`` but
+    preserves CHECK branches. BET-CALL and CHECK-CHECK both end the street at the
+    same chance node, so the CHECK path reaches it when CALL/FOLD edges are pruned.
+    """
+    cur = street_root
+    for _ in range(10):
+        if "dealcards" in cur:
+            return cur
+        ch = cur.get("childrens")
+        if not isinstance(ch, dict):
+            return None
+        ck: str | None = None
+        for k in ch:
+            if str(k).upper() == "CHECK":
+                ck = k
+                break
+        if not ck:
+            return None
+        nxt = ch.get(ck)
+        if not isinstance(nxt, dict):
+            return None
+        cur = nxt
+    return None
+
+
+def resolve_turn_street_root_after_flop(
+    result_json: Mapping[str, Any],
+    *,
+    board_compact: str,
+    flop_line_tokens: list[str],
+    hero_ip: bool,
+    configured_bet_pcts: list[int],
+    pot: float | None = None,
+) -> Mapping[str, Any] | None:
+    """
+    First post-flop decision subtree for turn play.
+
+    When the turn card is already in ``set_board`` (river solve scripts), the flop
+    line ends at the turn street root with no intervening ``dealcards`` node.
+  Otherwise descend the flop-ending chance node for the observed turn card.
+    """
+    bd = str(board_compact).strip()
+    if len(bd) not in (8, 10):
+        return None
+
+    from solver_adapter.street_sizing import map_line_tokens_to_solver
+
+    flop_solver = map_line_tokens_to_solver(flop_line_tokens, "flop")
+    node_after_flop, _ = _traverse_street_tokens(
+        result_json,
+        flop_solver,
+        hero_ip=hero_ip,
+        configured_bet_pcts=configured_bet_pcts,
+        pot=pot,
+        street="flop",
+    )
+
+    flop_chance = resolve_chance_node_after_street(
+        result_json,
+        flop_line_tokens,
+        hero_ip=hero_ip,
+        configured_bet_pcts=configured_bet_pcts,
+        pot=pot,
+        street="flop",
+    )
+    if flop_chance is None:
+        return None
+    if "dealcards" in flop_chance:
+        return _descend_chance_card(flop_chance, bd[6:8])
+    # Turn card was in set_board: flop ends at the turn street root (no dealcards).
+    ch = node_after_flop.get("childrens")
+    if isinstance(ch, dict) and ch:
+        return node_after_flop
+    return None
+
+
+def resolve_chance_node_after_street(
+    street_root: Mapping[str, Any],
+    tokens: list[str],
+    *,
+    hero_ip: bool,
+    configured_bet_pcts: list[int],
+    pot: float | None = None,
+    street: str | None = None,
+) -> Mapping[str, Any] | None:
+    """
+    Locate the chance node at the end of a HU street line.
+
+    TexasSolver may omit CALL/FOLD children on terminal actions; the played line can
+    stop one edge short of ``dealcards``.  Fall back to subtree search and CHECK-walking.
+    """
+    from solver_adapter.street_sizing import map_line_token_to_solver
+
+    solver_toks = (
+        [map_line_token_to_solver(t, street) for t in tokens]
+        if street and tokens
+        else list(tokens)
+    )
+    node_after, _ = _traverse_street_tokens(
+        street_root,
+        solver_toks,
+        hero_ip=hero_ip,
+        configured_bet_pcts=configured_bet_pcts,
+        pot=pot,
+        street=street,
+    )
+    if "dealcards" in node_after:
+        return node_after
+    found = _find_dealcards_subtree(node_after)
+    if found is not None:
+        return found
+    via_checks = _find_chance_node_via_checks(street_root)
+    if via_checks is not None:
+        return via_checks
+    return _find_dealcards_subtree(street_root)
+
+
 def _traverse_street_tokens(
     node: Mapping[str, Any],
     tokens: list[str],
@@ -333,8 +631,11 @@ def _traverse_street_tokens(
     hero_ip: bool,
     configured_bet_pcts: list[int],
     pot: float | None = None,
+    street: str | None = None,
 ) -> tuple[Mapping[str, Any], Mapping[str, Any] | None]:
     """Walk one HU street line (OOP acts at depth 0). Returns (final_node, last_hero_node)."""
+    from solver_adapter.street_sizing import map_line_token_to_solver
+
     last_hero: Mapping[str, Any] | None = None
     cur: Mapping[str, Any] = node
     depth = 0
@@ -344,8 +645,9 @@ def _traverse_street_tokens(
         ch = cur.get("childrens")
         if not isinstance(ch, dict) or not ch:
             break
+        traverse_tok = map_line_token_to_solver(tok, street) if street else tok
         key = _resolve_flop_edge_key(
-            cur, tok, configured_flop_bet_pcts=configured_bet_pcts, pot=pot
+            cur, traverse_tok, configured_flop_bet_pcts=configured_bet_pcts, pot=pot
         )
         nxt = ch.get(key)
         if not isinstance(nxt, dict):
@@ -362,25 +664,45 @@ def _iter_hero_turns_street(
     hero_ip: bool,
     configured_bet_pcts: list[int],
     pot: float | None = None,
+    street: str | None = None,
 ) -> Iterator[tuple[Mapping[str, Any], str, list[str]]]:
     """
     Yield ``(decision_node, hero_line_token, history_tokens)`` for each compact-line
     token that belongs to Hero on this HU street (OOP acts at depth 0).
     """
+    from solver_adapter.street_sizing import map_line_token_to_solver
+
     cur: Mapping[str, Any] = node
+    street_root = node
     for i, tok in enumerate(tokens):
         history = list(tokens[:i])
         if _hero_acts_first_on_street(hero_ip=hero_ip, depth=i):
-            yield cur, tok, history
+            dec = _coalesce_hero_decision_node(
+                cur,
+                street_root=street_root,
+                history=history,
+                hero_ip=hero_ip,
+                configured_bet_pcts=configured_bet_pcts,
+                pot=pot,
+                street=street,
+                hero_token=tok,
+            )
+            yield dec, tok, history
         ch = cur.get("childrens")
         if not isinstance(ch, dict) or not ch:
-            break
+            # Pruned CHECK/CALL shell: villain bet/raise edges live on ``street_root``.
+            if history and not _hero_acts_first_on_street(hero_ip=hero_ip, depth=i):
+                cur = street_root
+                ch = cur.get("childrens")
+            if not isinstance(ch, dict) or not ch:
+                continue
+        traverse_tok = map_line_token_to_solver(tok, street) if street else tok
         key = _resolve_flop_edge_key(
-            cur, tok, configured_flop_bet_pcts=configured_bet_pcts, pot=pot
+            cur, traverse_tok, configured_flop_bet_pcts=configured_bet_pcts, pot=pot
         )
         nxt = ch.get(key)
         if not isinstance(nxt, dict):
-            break
+            continue
         cur = nxt
 
 
@@ -561,8 +883,17 @@ def recommendation_at_solved_spot(
         hero_ip=hero_ip,
         configured_bet_pcts=c_f,
         pot=flop_pot,
+        street="flop",
     )
-    if "dealcards" not in node_after_flop:
+    flop_chance = resolve_chance_node_after_street(
+        result_json,
+        flop_line_tokens,
+        hero_ip=hero_ip,
+        configured_bet_pcts=c_f,
+        pot=flop_pot,
+        street="flop",
+    )
+    if flop_chance is None:
         dec_flop: Mapping[str, Any] | None = None
         try:
             dec_flop = _hero_decision_node(result_json, hero_ip=hero_ip)
@@ -578,7 +909,7 @@ def recommendation_at_solved_spot(
             ],
         )
 
-    n_turn = _descend_chance_card(node_after_flop, bd[6:8])
+    n_turn = _descend_chance_card(flop_chance, bd[6:8])
 
     if len(bd) == 8:
         if not turn_line_tokens:
@@ -602,6 +933,7 @@ def recommendation_at_solved_spot(
             hero_ip=hero_ip,
             configured_bet_pcts=c_t,
             pot=turn_pot,
+            street="turn",
         )
         return _extract_merged_with_fallback(
             hero_hh=hero_hh,
@@ -614,14 +946,40 @@ def recommendation_at_solved_spot(
             ],
         )
 
-    node_after_turn, _ = _traverse_street_tokens(
+    node_after_turn, last_hero_turn = _traverse_street_tokens(
         n_turn,
         turn_line_tokens,
         hero_ip=hero_ip,
         configured_bet_pcts=c_t,
         pot=turn_pot,
+        street="turn",
     )
-    n_river = _descend_chance_card(node_after_turn, bd[8:10])
+    turn_chance = resolve_chance_node_after_street(
+        n_turn,
+        turn_line_tokens,
+        hero_ip=hero_ip,
+        configured_bet_pcts=c_t,
+        pot=turn_pot,
+        street="turn",
+    )
+    if turn_chance is None:
+        dec_t: Mapping[str, Any] | None = None
+        try:
+            dec_t = _hero_decision_node(n_turn, hero_ip=hero_ip)
+        except ValueError:
+            pass
+        return _extract_merged_with_fallback(
+            hero_hh=hero_hh,
+            attempts=[
+                (last_hero_turn, c_t, turn_pot),
+                (node_after_turn, c_t, turn_pot),
+                (dec_t, c_t, turn_pot),
+                (n_turn, c_t, turn_pot),
+                (last_hero_flop, c_f, flop_pot),
+                (node_after_flop, c_f, flop_pot),
+            ],
+        )
+    n_river = _descend_chance_card(turn_chance, bd[8:10])
     if not river_line_tokens:
         dec_r: Mapping[str, Any] | None = None
         try:
@@ -645,6 +1003,7 @@ def recommendation_at_solved_spot(
         hero_ip=hero_ip,
         configured_bet_pcts=c_r,
         pot=river_pot,
+        street="river",
     )
     return _extract_merged_with_fallback(
         hero_hh=hero_hh,
@@ -708,7 +1067,11 @@ def _pick_nearest_bet_child_key(
         if k is None:
             continue
         d_line = abs(pct - want_pct)
-        cfg = min(configured_flop_bet_pcts, key=lambda c: abs(c - pct)) if configured_flop_bet_pcts else pct
+        cfg = (
+            _nearest_configured_pct(pct, configured_flop_bet_pcts)
+            if configured_flop_bet_pcts
+            else pct
+        )
         d_cfg = abs(cfg - want_pct)
         score = (d_line, d_cfg, k)
         if best_score is None or score[:2] < best_score[:2]:

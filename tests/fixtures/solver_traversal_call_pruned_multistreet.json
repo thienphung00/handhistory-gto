@@ -45,7 +45,19 @@
                       },
                       "childrens": {
                         "CHECK": {},
-                        "BET 75.0": {}
+                        "BET 75.0": {
+                          "node_type": "action_node",
+                          "actions": ["FOLD", "CALL"],
+                          "strategy": {
+                            "strategy": {
+                              "KdTd": [0.90, 0.10]
+                            },
+                            "evs": {
+                              "KdTd": [1.0, 2.0]
+                            }
+                          },
+                          "childrens": {}
+                        }
                       }
                     }
                   }

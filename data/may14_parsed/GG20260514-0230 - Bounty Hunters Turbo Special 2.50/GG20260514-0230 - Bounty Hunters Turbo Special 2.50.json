@@ -1,0 +1,194 @@
+{
+  "source_file": "/Users/macos/Downloads/AIWorkflow/data/may14_hh/GG20260514-0230 - Bounty Hunters Turbo Special 2.50.txt",
+  "generated_at": "2026-05-14T04:03:55.751468+00:00",
+  "stats": {
+    "hands_total": 39,
+    "hands_parsed": 39,
+    "hands_kept": 7,
+    "hands_convertible_multiway": 0
+  },
+  "hands": [
+    {
+      "id": "TM5950652453",
+      "s": 8,
+      "pos": "COvsBB",
+      "hh": "AcKc",
+      "hero_pos": "BB",
+      "villain_hh": "KhJh",
+      "villain_pos": "CO",
+      "pf": "R8_R20_C",
+      "hero_preflop_all_in": true,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "BB",
+      "winners": [
+        {
+          "pos": "CO",
+          "amount_chips": 11677,
+          "amount_bb_int": 47
+        }
+      ],
+      "fl": {
+        "bd": "4d3d2sJcQs",
+        "p": 36,
+        "ln": "",
+        "tln": "",
+        "rln": ""
+      }
+    },
+    {
+      "id": "TM5950652193",
+      "s": 23,
+      "pos": "UTGvsHJ",
+      "hh": "AdAh",
+      "hero_pos": "HJ",
+      "villain_hh": null,
+      "villain_pos": "UTG",
+      "pf": "R2_R6_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "HJ",
+      "winners": [
+        {
+          "pos": "HJ",
+          "amount_chips": 3685,
+          "amount_bb_int": 25
+        }
+      ],
+      "fl": {
+        "bd": "KdQc3cTc",
+        "p": 12,
+        "ln": "X_B50_C",
+        "tln": "X_B75_F"
+      }
+    },
+    {
+      "id": "TM5950919282",
+      "s": 44,
+      "pos": "COvsBB",
+      "hh": "Ac7d",
+      "hero_pos": "BB",
+      "villain_hh": null,
+      "villain_pos": "CO",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "CO",
+      "winners": [
+        {
+          "pos": "CO",
+          "amount_chips": 684,
+          "amount_bb_int": 6
+        }
+      ],
+      "fl": {
+        "bd": "Qc8hJs",
+        "p": 5,
+        "ln": "X_B33_F"
+      }
+    },
+    {
+      "id": "TM5950919263",
+      "s": 38,
+      "pos": "UTG1vsBB",
+      "hh": "KcKd",
+      "hero_pos": "UTG1",
+      "villain_hh": null,
+      "villain_pos": "BB",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "UTG1",
+      "winners": [
+        {
+          "pos": "UTG1",
+          "amount_chips": 1666,
+          "amount_bb_int": 14
+        }
+      ],
+      "fl": {
+        "bd": "KsAd2d3dTc",
+        "p": 5,
+        "ln": "X_X",
+        "tln": "B100_C",
+        "rln": "X_B50_F"
+      }
+    },
+    {
+      "id": "TM5950919194",
+      "s": 87,
+      "pos": "LJvsBB",
+      "hh": "QcQs",
+      "hero_pos": "LJ",
+      "villain_hh": null,
+      "villain_pos": "BB",
+      "pf": "R2_R10_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "BB",
+      "winners": [
+        {
+          "pos": "BB",
+          "amount_chips": 6584,
+          "amount_bb_int": 66
+        }
+      ],
+      "fl": {
+        "bd": "3c8hAs2c5c",
+        "p": 19,
+        "ln": "B33_C",
+        "tln": "B50_C",
+        "rln": "B100_F"
+      }
+    },
+    {
+      "id": "TM5950919168",
+      "s": 98,
+      "pos": "BTNvsBB",
+      "hh": "AcAs",
+      "hero_pos": "BTN",
+      "villain_hh": null,
+      "villain_pos": "BB",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "BTN",
+      "winners": [
+        {
+          "pos": "BTN",
+          "amount_chips": 570,
+          "amount_bb_int": 6
+        }
+      ],
+      "fl": {
+        "bd": "8dJdAd",
+        "p": 5,
+        "ln": "X_B33_F"
+      }
+    },
+    {
+      "id": "TM5950919140",
+      "s": 95,
+      "pos": "SBvsBB",
+      "hh": "Kh4s",
+      "hero_pos": "BB",
+      "villain_hh": null,
+      "villain_pos": "SB",
+      "pf": "L_X",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": null,
+      "winners": [
+        {
+          "pos": "BB",
+          "amount_chips": 320,
+          "amount_bb_int": 3
+        }
+      ],
+      "fl": {
+        "bd": "Js5s6d",
+        "p": 3,
+        "ln": "X_B33_F"
+      }
+    }
+  ]
+}

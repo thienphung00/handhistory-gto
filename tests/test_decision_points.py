@@ -6,7 +6,11 @@ from pathlib import Path
 import pytest
 
 from solver_adapter.api import gto_summary_from_result
-from solver_adapter.decision_points import build_decision_summary, collect_hero_decision_points, extract_decision_point
+from solver_adapter.decision_points import (
+    build_decision_summary,
+    collect_hero_decision_points,
+    extract_decision_point,
+)
 from solver_adapter.scenario import Scenario
 from solver_adapter.strategy_extract import recommendation_at_solved_spot
 
@@ -177,6 +181,94 @@ def test_backward_compat_legacy_recommendation() -> None:
     assert summary["preflop_line"] is None
     assert summary["hero_preflop_all_in"] is False
     assert summary["villain_preflop_all_in"] is False
+
+
+def test_collect_multistreet_ip_check_check_call() -> None:
+    """TM5958097192: flop/turn check-check, river call → three decision points."""
+    root = json.loads(json.dumps(_fixture("solver_traversal_turn.json")))
+    ah = root["childrens"]["CHECK"]["childrens"]["CHECK"]["dealcards"]["Ah"]
+    ah["childrens"]["CHECK"] = {
+        "node_type": "action_node",
+        "actions": ["CHECK", "BET 50.0"],
+        "strategy": {
+            "strategy": {"4h4s": [0.6, 0.4]},
+            "evs": {"evs": {"4h4s": [0.1, 0.2]}},
+        },
+        "childrens": {
+            "CHECK": {
+                "node_type": "chance_node",
+                "dealcards": {
+                    "8h": {
+                        "node_type": "action_node",
+                        "actions": ["BET 50.0", "CHECK"],
+                        "strategy": {"strategy": {"4h4s": [0.3, 0.7]}},
+                        "childrens": {
+                            "BET 50.0": {
+                                "node_type": "action_node",
+                                "actions": ["FOLD", "CALL"],
+                                "strategy": {
+                                    "strategy": {"4h4s": [0.2, 0.8]},
+                                    "evs": {"evs": {"4h4s": [1.0, 2.0]}},
+                                },
+                                "childrens": {},
+                            }
+                        },
+                    }
+                },
+            },
+            "BET 50.0": {},
+        },
+    }
+    sc = _scenario(
+        board_compact="3h2d3sAh8h",
+        board_solver="3h,2d,3s,Ah,8h",
+        hero_hh="4h4s",
+        hero_ip=True,
+        hero_seat="BTN",
+        villain_seat="SB",
+        ip_seat="BTN",
+        oop_seat="SB",
+        flop_line_raw="X_X",
+        flop_line_tokens=["X", "X"],
+        turn_line_raw="X_X",
+        turn_line_tokens=["X", "X"],
+        river_line_raw="B39_C",
+        river_line_tokens=["B39", "C"],
+    )
+    dps = collect_hero_decision_points(
+        root, sc, flop_cfg=[33], turn_cfg=[75], river_cfg=[50]
+    )
+    assert len(dps) == 3
+    assert [d["street"] for d in dps] == ["flop", "turn", "river"]
+    assert [d["hero_action_taken"] for d in dps] == ["check", "check", "call"]
+    s = build_decision_summary(dps)
+    assert s["num_decision_points"] == 3
+
+
+def test_collect_multistreet_oop_bet_facing_fold() -> None:
+    """TM5958097298: check lines + turn bet + river check/fold facing bet."""
+    root = _fixture("solver_traversal_call_pruned_multistreet.json")
+    sc = _scenario(
+        board_compact="3h2d3sTsQd",
+        board_solver="3h,2d,3s,Ts,Qd",
+        hero_hh="KdTd",
+        hero_ip=False,
+        flop_line_raw="X_X",
+        flop_line_tokens=["X", "X"],
+        turn_line_raw="B42_C",
+        turn_line_tokens=["B42", "C"],
+        river_line_raw="X_B75_F",
+        river_line_tokens=["X", "B75", "F"],
+    )
+    dps = collect_hero_decision_points(
+        root, sc, flop_cfg=[33], turn_cfg=[50], river_cfg=[50]
+    )
+    assert len(dps) == 4
+    assert dps[0]["hero_action_taken"] == "check"
+    assert dps[1]["hero_action_taken"] == "bet_50"
+    assert any(d["street"] == "river" and d["hero_action_taken"] == "fold" for d in dps)
+    s = build_decision_summary(dps)
+    assert s["num_decision_points"] == len(dps)
 
 
 def test_decision_summary_totals() -> None:

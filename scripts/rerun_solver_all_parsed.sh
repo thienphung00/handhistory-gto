@@ -7,6 +7,13 @@
 #
 #   PARSED_ROOT=… GTO_OUT=… CACHE_DIR=… ./scripts/rerun_solver_all_parsed.sh
 #
+# May17 batch (observed-line re-solve after re-parse):
+#   ./scripts/rerun_solver_may17.sh
+#   # equivalent:
+#   PARSED_ROOT=data/may17_parsed GTO_OUT=data/may17_solved \
+#   RANGES_ROOT=data/ranges/8max_range_4bet CACHE_DIR=data/solver_cache \
+#   ITERATIONS=200 THREADS=8 ./scripts/rerun_solver_all_parsed.sh
+#
 set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -18,7 +25,7 @@ GTO_OUT="${GTO_OUT:-${REPO_ROOT}/data/handhistory_solved/all_flat_gto_summary}"
 RANGES_ROOT="${RANGES_ROOT:-${REPO_ROOT}/data/ranges/8max_range}"
 CACHE_DIR="${CACHE_DIR:-${REPO_ROOT}/data/solver_cache}"
 ITERATIONS="${ITERATIONS:-200}"
-THREADS="${THREADS:-8}"
+THREADS="${THREADS:-2}"
 
 mkdir -p "$GTO_OUT" "$CACHE_DIR"
 

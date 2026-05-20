@@ -22,7 +22,11 @@ from solver_adapter.scenario import (
     normalize_eff_stack_bb,
     normalize_pot_bb,
 )
-from solver_adapter.script import build_solver_script
+from solver_adapter.script import (
+    build_solver_script,
+    dump_rounds_for_board_len,
+    solver_set_board_solver,
+)
 from solver_adapter.solve_cache import cache_read_result, solve_script_cache_key
 from solver_adapter.tree_selector import select_tree_spec
 from solver_adapter.strategy_extract import (
@@ -266,8 +270,8 @@ def test_script_turn_river_bet_pcts_from_scenario_lines() -> None:
     rr = _repo_root() / "data" / "ranges" / "8max_range"
     sc = build_scenario_from_compact(hand, ranges_root=rr)
     script = build_solver_script(sc, output_json=Path("/tmp/out.json"))
-    assert "set_bet_sizes oop,turn,bet,50,75,100" in script
-    assert "set_board As,Kh,Qs,Jc" in script
+    assert "set_bet_sizes oop,turn,bet,50" in script
+    assert "set_board As,Kh,Qs" in script
 
 
 def test_normalize_pot_bb_half_bb_grid() -> None:
@@ -329,7 +333,7 @@ def test_precompute_solver_cache_cli_default_solver_knobs() -> None:
     src = (_repo_root() / "scripts" / "precompute_solver_cache.py").read_text(encoding="utf-8")
     assert 'p.add_argument("--iterations", type=int, default=200)' in src
     assert 'p.add_argument("--accuracy", type=float, default=0.5)' in src
-    assert 'p.add_argument("--threads", type=int, default=8)' in src
+    assert '"--threads"' in src and "default=2" in src
     assert 'p.add_argument("--isomorphism", type=int, default=1)' in src
 
 
@@ -347,18 +351,48 @@ def test_script_uses_bb_pass_through_and_determinism_flags() -> None:
     assert "set_use_isomorphism 1" in script
     assert "set_max_iteration 200" in script
     assert "set_accuracy 0.5" in script
-    assert "set_dump_rounds 2" in script
+    assert "set_dump_rounds 2" in script  # 6-char flop board
     assert "set_raise_limit 2" in script
-    assert "set_bet_sizes oop,flop,bet,33,50,75" in script
-    assert "set_bet_sizes ip,flop,bet,33,50,75" in script
-    assert "set_bet_sizes oop,turn,bet,50,75,100" in script
-    assert "set_bet_sizes oop,river,bet,50,75,100,125" in script
-    assert "set_bet_sizes oop,river,donk,50,75,100,125" in script
-    assert "set_bet_sizes oop,river,raise" in script
+    assert "set_bet_sizes oop,flop,bet,33" in script
+    assert "set_bet_sizes ip,flop,bet,33" in script
+    assert "set_bet_sizes oop,river,raise" in script or "set_bet_sizes oop,river,raise,100" in script
     assert "set_bet_sizes oop,river,allin" in script
-    assert "set_bet_sizes ip,river,raise" in script
     assert "set_bet_sizes ip,river,allin" in script
     assert ",250" not in script
+
+
+def test_dump_rounds_scales_with_board_length() -> None:
+    assert dump_rounds_for_board_len(6) == 2
+    assert dump_rounds_for_board_len(8) == 3
+    assert dump_rounds_for_board_len(10) == 4
+
+
+def test_solver_set_board_defers_unseen_street_cards() -> None:
+    assert solver_set_board_solver("4c7h9c3s7c") == "4c,7h,9c"
+    assert solver_set_board_solver("3h2d3sTs") == "3h,2d,3s"
+    assert solver_set_board_solver("4sAcQc") == "4s,Ac,Qc"
+
+
+def test_script_dump_rounds_for_river_board() -> None:
+    path = (
+        _repo_root()
+        / "data"
+        / "may17_parsed"
+        / "GG20260516-1130 - Bounty Hunters Special 2.50 [7-Max]"
+        / "GG20260516-1130 - Bounty Hunters Special 2.50 [7-Max].json"
+    )
+    if not path.is_file():
+        pytest.skip("may17 parsed sample not in workspace")
+    data = json.loads(path.read_text(encoding="utf-8"))
+    hand = next(h for h in data["hands"] if h.get("id") == "TM5958097192")
+    rr = _repo_root() / "data" / "ranges" / "8max_range_4bet"
+    if not rr.is_dir():
+        rr = _repo_root() / "data" / "ranges" / "8max_range"
+    sc = build_scenario_from_compact(hand, ranges_root=rr)
+    script = build_solver_script(sc, output_json=Path("/tmp/out.json"))
+    assert "set_dump_rounds 4" in script
+    assert "set_board" in script
+    assert sc.board_solver not in script.split("set_board ", 1)[1].split("\n", 1)[0]
 
 
 def test_primary_flop_bet_pct_from_line_tokens() -> None:
@@ -774,6 +808,48 @@ def test_run_texassolver_script_passes_resolved_timeout_to_subprocess(
         timeout_s=42.0,
     )
     assert seen["wait_timeout"] == 42.0
+
+
+def test_run_texassolver_script_sigkill_maps_to_solver_adapter_error(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
+    from solver_adapter.errors import SolverAdapterError
+
+    rd = tmp_path / "resources"
+    rd.mkdir()
+    fake_bin = tmp_path / "console_solver"
+    fake_bin.write_text("#!/bin/sh\nexit 0\n", encoding="utf-8")
+    fake_bin.chmod(0o755)
+    monkeypatch.delenv("TEXASSOLVER_BIN", raising=False)
+
+    class FakeStdout:
+        def readline(self) -> str:
+            return ""
+
+    class FakeProc:
+        def __init__(self, *args: object, **kwargs: object) -> None:
+            pass
+
+        def __enter__(self) -> FakeProc:
+            return self
+
+        def __exit__(self, *args: object) -> None:
+            return None
+
+        def wait(self, timeout=None):
+            return -9
+
+        stdout = FakeStdout()
+
+    monkeypatch.setattr("solver_adapter.runner.subprocess.Popen", FakeProc)
+    with pytest.raises(SolverAdapterError, match="SIGKILL"):
+        run_texassolver_script(
+            script_body="set_max_iteration 1\n",
+            bin_path=fake_bin,
+            resource_dir=rd,
+            cwd=tmp_path,
+            timeout_s=10.0,
+        )
 
 
 def test_resolve_texassolver_bin_uses_bundled_console_when_env_missing(

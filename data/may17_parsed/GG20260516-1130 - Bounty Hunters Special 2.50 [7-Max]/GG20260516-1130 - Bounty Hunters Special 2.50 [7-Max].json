@@ -1,0 +1,989 @@
+{
+  "source_file": "data/may17_hh/GG20260516-1130 - Bounty Hunters Special 2.50 [7-Max].txt",
+  "generated_at": "2026-05-18T02:30:08.829202+00:00",
+  "stats": {
+    "hands_total": 205,
+    "hands_parsed": 205,
+    "hands_kept": 37,
+    "hands_convertible_multiway": 5
+  },
+  "hands": [
+    {
+      "id": "TM5959632457",
+      "s": 13,
+      "pos": "COvsSB",
+      "hh": "KhJs",
+      "hero_pos": "CO",
+      "villain_hh": "QcTc",
+      "villain_pos": "SB",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "CO",
+      "winners": [
+        {
+          "pos": "SB",
+          "amount_chips": 183452,
+          "amount_bb_int": 31
+        }
+      ],
+      "fl": {
+        "bd": "2hJcQd7s4c",
+        "p": 6,
+        "ln": "X_B46_R175_C",
+        "tln": "",
+        "rln": ""
+      }
+    },
+    {
+      "id": "TM5959632360",
+      "s": 15,
+      "pos": "LJvsBB",
+      "hh": "KcJc",
+      "hero_pos": "BB",
+      "villain_hh": "7c7s",
+      "villain_pos": "LJ",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "LJ",
+      "winners": [
+        {
+          "pos": "LJ",
+          "amount_chips": 202598,
+          "amount_bb_int": 34
+        }
+      ],
+      "fl": {
+        "bd": "6dJs4d7d4h",
+        "p": 4,
+        "ln": "X_B61_C",
+        "tln": "B31_C",
+        "rln": "X_B54_C"
+      }
+    },
+    {
+      "id": "TM5959075638",
+      "s": 40,
+      "pos": "LJvsSB",
+      "hh": "JcJs",
+      "hero_pos": "LJ",
+      "villain_hh": "Ah2s",
+      "villain_pos": "SB",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "LJ",
+      "winners": [
+        {
+          "pos": "LJ",
+          "amount_chips": 80344,
+          "amount_bb_int": 20
+        }
+      ],
+      "fl": {
+        "bd": "2c9h9d3s8d",
+        "p": 5,
+        "ln": "X_X",
+        "tln": "B40_C",
+        "rln": "B56_C"
+      }
+    },
+    {
+      "id": "TM5959075565",
+      "s": 33,
+      "pos": "UTGvsSB",
+      "hh": "Ah6h",
+      "hero_pos": "SB",
+      "villain_hh": null,
+      "villain_pos": "UTG",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "UTG",
+      "winners": [
+        {
+          "pos": "SB",
+          "amount_chips": 40200,
+          "amount_bb_int": 10
+        }
+      ],
+      "fl": {
+        "bd": "5d9d3d2h",
+        "p": 5,
+        "ln": "B40_C",
+        "tln": "B77_F"
+      }
+    },
+    {
+      "id": "TM5959075440",
+      "s": 30,
+      "pos": "COvsBB",
+      "hh": "Ks4c",
+      "hero_pos": "BB",
+      "villain_hh": null,
+      "villain_pos": "CO",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "CO",
+      "winners": [
+        {
+          "pos": "CO",
+          "amount_chips": 19250,
+          "amount_bb_int": 6
+        }
+      ],
+      "fl": {
+        "bd": "5d8d7s",
+        "p": 5,
+        "ln": "X_B61_F"
+      }
+    },
+    {
+      "id": "TM5958588344",
+      "s": 40,
+      "pos": "BTNvsBB",
+      "hh": "Kc9h",
+      "hero_pos": "BTN",
+      "villain_hh": null,
+      "villain_pos": "BB",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "BTN",
+      "winners": [
+        {
+          "pos": "BTN",
+          "amount_chips": 16650,
+          "amount_bb_int": 6
+        }
+      ],
+      "fl": {
+        "bd": "3d4cTh",
+        "p": 5,
+        "ln": "X_B33_F"
+      }
+    },
+    {
+      "id": "TM5958588327",
+      "s": 33,
+      "pos": "SBvsBB",
+      "hh": "AcTh",
+      "hero_pos": "SB",
+      "villain_hh": null,
+      "villain_pos": "BB",
+      "pf": "R3_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "SB",
+      "winners": [
+        {
+          "pos": "SB",
+          "amount_chips": 35110,
+          "amount_bb_int": 12
+        }
+      ],
+      "fl": {
+        "bd": "8h2s5sJcQd",
+        "p": 7,
+        "ln": "X_B36_C",
+        "tln": "X_X",
+        "rln": "B62_F"
+      }
+    },
+    {
+      "id": "TM5958588238",
+      "s": "all-in",
+      "pos": "HJvsSB",
+      "hh": "Ac4h",
+      "hero_pos": "SB",
+      "villain_hh": "TdTh",
+      "villain_pos": "HJ",
+      "pf": "R6_C",
+      "hero_preflop_all_in": true,
+      "villain_preflop_all_in": true,
+      "pf-aggressor": "HJ",
+      "winners": [
+        {
+          "pos": "SB",
+          "amount_chips": 31706,
+          "amount_bb_int": 13
+        }
+      ],
+      "fl": {
+        "bd": "QhAh4cKh3c",
+        "p": 7,
+        "ln": "",
+        "tln": "",
+        "rln": ""
+      }
+    },
+    {
+      "id": "TM5958587969",
+      "s": 52,
+      "pos": "BTNvsBB",
+      "hh": "Kc2c",
+      "hero_pos": "BTN",
+      "villain_hh": null,
+      "villain_pos": "BB",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "BTN",
+      "winners": [
+        {
+          "pos": "BB",
+          "amount_chips": 8950,
+          "amount_bb_int": 6
+        }
+      ],
+      "fl": {
+        "bd": "JhTd8h7c",
+        "p": 5,
+        "ln": "X_X",
+        "tln": "B61_F"
+      }
+    },
+    {
+      "id": "TM5958587940",
+      "s": 48,
+      "pos": "BTNvsBB",
+      "hh": "Qd9c",
+      "hero_pos": "BB",
+      "villain_hh": null,
+      "villain_pos": "BTN",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "BTN",
+      "winners": [
+        {
+          "pos": "BB",
+          "amount_chips": 8950,
+          "amount_bb_int": 6
+        }
+      ],
+      "fl": {
+        "bd": "6h7s6d7h8d",
+        "p": 5,
+        "ln": "X_X",
+        "tln": "X_X",
+        "rln": "B65_F"
+      }
+    },
+    {
+      "id": "TM5958587746",
+      "s": 49,
+      "pos": "BTNvsBB",
+      "hh": "AdJs",
+      "hero_pos": "BB",
+      "villain_hh": "As7d",
+      "villain_pos": "BTN",
+      "pf": "L_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": null,
+      "winners": [
+        {
+          "pos": "BB",
+          "amount_chips": 24968,
+          "amount_bb_int": 21
+        }
+      ],
+      "fl": {
+        "bd": "Kd3sAc5cKh",
+        "p": 7,
+        "ln": "X_B38_C",
+        "tln": "X_B36_C",
+        "rln": "X_X"
+      }
+    },
+    {
+      "id": "TM5958587682",
+      "s": 18,
+      "pos": "LJvsCO",
+      "hh": "KdTd",
+      "hero_pos": "CO",
+      "villain_hh": "9d7h",
+      "villain_pos": "LJ",
+      "pf": "L_R3_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "CO",
+      "winners": [
+        {
+          "pos": "LJ",
+          "amount_chips": 52306,
+          "amount_bb_int": 44
+        }
+      ],
+      "fl": {
+        "bd": "6sJc8s5h6c",
+        "p": 8,
+        "ln": "B113_R496_C",
+        "tln": "",
+        "rln": ""
+      }
+    },
+    {
+      "id": "TM5958587629",
+      "s": 21,
+      "pos": "BTNvsBB",
+      "hh": "QdTh",
+      "hero_pos": "BB",
+      "villain_hh": null,
+      "villain_pos": "BTN",
+      "pf": "L_X",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": null,
+      "winners": [
+        {
+          "pos": "BTN",
+          "amount_chips": 3550,
+          "amount_bb_int": 4
+        }
+      ],
+      "fl": {
+        "bd": "3cJd4s",
+        "p": 4,
+        "ln": "X_B100_F"
+      }
+    },
+    {
+      "id": "TM5959421348",
+      "s": 19,
+      "pos": "HJvsSB",
+      "hh": "Kh9h",
+      "hero_pos": "SB",
+      "villain_hh": "Qd6d",
+      "villain_pos": "HJ",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "HJ",
+      "winners": [
+        {
+          "pos": "SB",
+          "amount_chips": 5023,
+          "amount_bb_int": 10
+        }
+      ],
+      "fl": {
+        "bd": "TcKs2hQc5c",
+        "p": 5,
+        "ln": "X_X",
+        "tln": "X_B40_C",
+        "rln": "X_X"
+      }
+    },
+    {
+      "id": "TM5959421314",
+      "s": 41,
+      "pos": "HJvsBB",
+      "hh": "Ad6s",
+      "hero_pos": "BB",
+      "villain_hh": "8c8h",
+      "villain_pos": "HJ",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "HJ",
+      "winners": [
+        {
+          "pos": "HJ",
+          "amount_chips": 4900,
+          "amount_bb_int": 10
+        }
+      ],
+      "fl": {
+        "bd": "Qc6c7s3cTs",
+        "p": 5,
+        "ln": "X_B42_C",
+        "tln": "X_X",
+        "rln": "X_X"
+      }
+    },
+    {
+      "id": "TM5959421284",
+      "s": 2,
+      "pos": "LJvsCO",
+      "hh": "JdJs",
+      "hero_pos": "LJ",
+      "villain_hh": "KdQd",
+      "villain_pos": "CO",
+      "pf": "R2_R16_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": true,
+      "pf-aggressor": "CO",
+      "winners": [
+        {
+          "pos": "LJ",
+          "amount_chips": 18100,
+          "amount_bb_int": 36
+        }
+      ],
+      "fl": {
+        "bd": "8d5c5sAhTh",
+        "p": 33,
+        "ln": "",
+        "tln": "",
+        "rln": ""
+      }
+    },
+    {
+      "id": "TM5959421252",
+      "s": 25,
+      "pos": "HJvsBB",
+      "hh": "KhJh",
+      "hero_pos": "HJ",
+      "villain_hh": "AdJd",
+      "villain_pos": "BB",
+      "pf": "R2_R6_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "BB",
+      "winners": [
+        {
+          "pos": "HJ",
+          "amount_chips": 30986,
+          "amount_bb_int": 62
+        }
+      ],
+      "fl": {
+        "bd": "6hAh7h5s4c",
+        "p": 12,
+        "ln": "B38_C",
+        "tln": "B91_C",
+        "rln": ""
+      }
+    },
+    {
+      "id": "TM5959421133",
+      "s": 2,
+      "pos": "HJvsSB",
+      "hh": "5h4h",
+      "hero_pos": "SB",
+      "villain_hh": "Ac5d",
+      "villain_pos": "HJ",
+      "pf": "R12_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": true,
+      "pf-aggressor": "HJ",
+      "winners": [
+        {
+          "pos": "HJ",
+          "amount_chips": 15368,
+          "amount_bb_int": 31
+        }
+      ],
+      "fl": {
+        "bd": "TcAd7dKh7c",
+        "p": 15,
+        "ln": "",
+        "tln": "",
+        "rln": ""
+      }
+    },
+    {
+      "id": "TM5959420803",
+      "s": 149,
+      "pos": "COvsBTN",
+      "hh": "5h5s",
+      "hero_pos": "BTN",
+      "villain_hh": null,
+      "villain_pos": "CO",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "CO",
+      "winners": [
+        {
+          "pos": "CO",
+          "amount_chips": 2275,
+          "amount_bb_int": 7
+        }
+      ],
+      "fl": {
+        "bd": "9cTdQs6sJc",
+        "p": 6,
+        "ln": "X_X",
+        "tln": "X_X",
+        "rln": "B39_F"
+      }
+    },
+    {
+      "id": "TM5959420747",
+      "s": 28,
+      "pos": "UTGvsLJ",
+      "hh": "AhQc",
+      "hero_pos": "UTG",
+      "villain_hh": "QhJc",
+      "villain_pos": "LJ",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "LJ",
+      "winners": [
+        {
+          "pos": "UTG",
+          "amount_chips": 10547,
+          "amount_bb_int": 30
+        }
+      ],
+      "fl": {
+        "bd": "Ts8s2h4d8h",
+        "p": 6,
+        "ln": "X_B37_C",
+        "tln": "X_X",
+        "rln": "X_B82_C"
+      }
+    },
+    {
+      "id": "TM5959420616",
+      "s": 24,
+      "pos": "SBvsBB",
+      "hh": "Ah4s",
+      "hero_pos": "BB",
+      "villain_hh": null,
+      "villain_pos": "SB",
+      "pf": "L_R3.5_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "BB",
+      "winners": [
+        {
+          "pos": "SB",
+          "amount_chips": 3870,
+          "amount_bb_int": 13
+        }
+      ],
+      "fl": {
+        "bd": "Tc2c9h",
+        "p": 8,
+        "ln": "X_B32_R67_F"
+      }
+    },
+    {
+      "id": "TM5959420549",
+      "s": 67,
+      "pos": "HJvsBB",
+      "hh": "KhKs",
+      "hero_pos": "HJ",
+      "villain_hh": null,
+      "villain_pos": "BB",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "HJ",
+      "winners": [
+        {
+          "pos": "HJ",
+          "amount_chips": 2565,
+          "amount_bb_int": 9
+        }
+      ],
+      "fl": {
+        "bd": "8s5sKdTsQs",
+        "p": 5,
+        "ln": "X_X",
+        "tln": "X_B33_C",
+        "rln": "X_B40_F"
+      }
+    },
+    {
+      "id": "TM5959420304",
+      "s": 36,
+      "pos": "COvsBB",
+      "hh": "Tc4c",
+      "hero_pos": "CO",
+      "villain_hh": "Qd5s",
+      "villain_pos": "BB",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "CO",
+      "winners": [
+        {
+          "pos": "BB",
+          "amount_chips": 1370,
+          "amount_bb_int": 5
+        }
+      ],
+      "fl": {
+        "bd": "7s5c9h3c3s",
+        "p": 4,
+        "ln": "X_X",
+        "tln": "X_X",
+        "rln": "X_X"
+      }
+    },
+    {
+      "id": "TM5959420223",
+      "s": 42,
+      "pos": "BTNvsBB",
+      "hh": "As8c",
+      "hero_pos": "BB",
+      "villain_hh": "QhTh",
+      "villain_pos": "BTN",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "BTN",
+      "winners": [
+        {
+          "pos": "BTN",
+          "amount_chips": 5214,
+          "amount_bb_int": 21
+        }
+      ],
+      "fl": {
+        "bd": "JcTd9s6s3h",
+        "p": 4,
+        "ln": "X_B60_C",
+        "tln": "X_X",
+        "rln": "B51_C"
+      }
+    },
+    {
+      "id": "TM5959420102",
+      "s": 66,
+      "pos": "HJvsSB",
+      "hh": "As2s",
+      "hero_pos": "SB",
+      "villain_hh": "9d7d",
+      "villain_pos": "HJ",
+      "pf": "L_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": null,
+      "winners": [
+        {
+          "pos": "SB",
+          "amount_chips": 2692,
+          "amount_bb_int": 13
+        }
+      ],
+      "fl": {
+        "bd": "Jd4dAc8c9s",
+        "p": 4,
+        "ln": "X_B33_C",
+        "tln": "X_X",
+        "rln": "X_B50_C"
+      }
+    },
+    {
+      "id": "TM5959420084",
+      "s": 49,
+      "pos": "UTGvsHJ",
+      "hh": "Qh6s",
+      "hero_pos": "UTG",
+      "villain_hh": null,
+      "villain_pos": "HJ",
+      "pf": "C_X",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": null,
+      "winners": [
+        {
+          "pos": "HJ",
+          "amount_chips": 680,
+          "amount_bb_int": 3
+        }
+      ],
+      "fl": {
+        "bd": "Th3h8s",
+        "p": 3,
+        "ln": "X_B33_F"
+      }
+    },
+    {
+      "id": "TM5959420040",
+      "s": 12,
+      "pos": "LJvsCO",
+      "hh": "AcAh",
+      "hero_pos": "CO",
+      "villain_hh": "AdTd",
+      "villain_pos": "LJ",
+      "pf": "R4_R16_R25_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": true,
+      "pf-aggressor": "LJ",
+      "winners": [
+        {
+          "pos": "CO",
+          "amount_chips": 17882,
+          "amount_bb_int": 89
+        }
+      ],
+      "fl": {
+        "bd": "5d3s6dJhTs",
+        "p": 73,
+        "ln": "",
+        "tln": "",
+        "rln": ""
+      }
+    },
+    {
+      "id": "TM5958097598",
+      "s": 38,
+      "pos": "LJvsSB",
+      "hh": "8d6d",
+      "hero_pos": "LJ",
+      "villain_hh": null,
+      "villain_pos": "SB",
+      "pf": "R2_R6_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "SB",
+      "winners": [
+        {
+          "pos": "LJ",
+          "amount_chips": 8810,
+          "amount_bb_int": 44
+        }
+      ],
+      "fl": {
+        "bd": "Tc2d3d7d",
+        "p": 14,
+        "ln": "X_B59_C",
+        "tln": "B20_R189_F"
+      }
+    },
+    {
+      "id": "TM5958097556",
+      "s": 73,
+      "pos": "UTGvsBTN",
+      "hh": "5s3s",
+      "hero_pos": "BTN",
+      "villain_hh": null,
+      "villain_pos": "UTG",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "UTG",
+      "winners": [
+        {
+          "pos": "BTN",
+          "amount_chips": 1048,
+          "amount_bb_int": 7
+        }
+      ],
+      "fl": {
+        "bd": "7hKh4h",
+        "p": 6,
+        "ln": "X_B40_F"
+      }
+    },
+    {
+      "id": "TM5958097520",
+      "s": 44,
+      "pos": "HJvsBB",
+      "hh": "5h3h",
+      "hero_pos": "BB",
+      "villain_hh": "4h3c",
+      "villain_pos": "HJ",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "HJ",
+      "winners": [
+        {
+          "pos": "HJ",
+          "amount_chips": 8440,
+          "amount_bb_int": 53
+        }
+      ],
+      "fl": {
+        "bd": "4c7h9c3s7c",
+        "p": 5,
+        "ln": "B55_R110_C",
+        "tln": "X_B90_C",
+        "rln": "X_X"
+      }
+    },
+    {
+      "id": "TM5958097361",
+      "s": 60,
+      "pos": "BTNvsBB",
+      "hh": "KhJh",
+      "hero_pos": "BTN",
+      "villain_hh": "Th8d",
+      "villain_pos": "BB",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "BTN",
+      "winners": [
+        {
+          "pos": "BTN",
+          "amount_chips": 19924,
+          "amount_bb_int": 125
+        }
+      ],
+      "fl": {
+        "bd": "TdTcAhQs6s",
+        "p": 5,
+        "ln": "X_B33_R74_C",
+        "tln": "B97_C",
+        "rln": "X_B123_C"
+      }
+    },
+    {
+      "id": "TM5958097329",
+      "s": 87,
+      "pos": "LJvsSB",
+      "hh": "KdJs",
+      "hero_pos": "SB",
+      "villain_hh": null,
+      "villain_pos": "LJ",
+      "pf": "R3_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "LJ",
+      "winners": [
+        {
+          "pos": "LJ",
+          "amount_chips": 2412,
+          "amount_bb_int": 20
+        }
+      ],
+      "fl": {
+        "bd": "6h5d5h7s",
+        "p": 9,
+        "ln": "X_B56_C",
+        "tln": "X_B236_F"
+      }
+    },
+    {
+      "id": "TM5958097298",
+      "s": 81,
+      "pos": "UTGvsBB",
+      "hh": "8d7d",
+      "hero_pos": "BB",
+      "villain_hh": null,
+      "villain_pos": "UTG",
+      "pf": "L_X",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": null,
+      "winners": [
+        {
+          "pos": "UTG",
+          "amount_chips": 786,
+          "amount_bb_int": 7
+        }
+      ],
+      "fl": {
+        "bd": "3cQcKd9s4c",
+        "p": 4,
+        "ln": "X_X",
+        "tln": "B42_C",
+        "rln": "X_B75_F"
+      }
+    },
+    {
+      "id": "TM5958097192",
+      "s": 85,
+      "pos": "BTNvsSB",
+      "hh": "4h4s",
+      "hero_pos": "BTN",
+      "villain_hh": "Kc3c",
+      "villain_pos": "SB",
+      "pf": "R2.5_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "BTN",
+      "winners": [
+        {
+          "pos": "BTN",
+          "amount_chips": 1406,
+          "amount_bb_int": 12
+        }
+      ],
+      "fl": {
+        "bd": "Qh7dTd8h3s",
+        "p": 6,
+        "ln": "X_X",
+        "tln": "X_X",
+        "rln": "B39_C"
+      }
+    },
+    {
+      "id": "TM5958097133",
+      "s": 69,
+      "pos": "UTGvsBB",
+      "hh": "AhTs",
+      "hero_pos": "UTG",
+      "villain_hh": null,
+      "villain_pos": "BB",
+      "pf": "R2_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "UTG",
+      "winners": [
+        {
+          "pos": "UTG",
+          "amount_chips": 555,
+          "amount_bb_int": 6
+        }
+      ],
+      "fl": {
+        "bd": "2hTc6c",
+        "p": 5,
+        "ln": "X_B44_F"
+      }
+    },
+    {
+      "id": "TM5958097081",
+      "s": 95,
+      "pos": "HJvsBTN",
+      "hh": "Tc8c",
+      "hero_pos": "BTN",
+      "villain_hh": null,
+      "villain_pos": "HJ",
+      "pf": "L_R2.5_C",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": "BTN",
+      "winners": [
+        {
+          "pos": "BTN",
+          "amount_chips": 755,
+          "amount_bb_int": 8
+        }
+      ],
+      "fl": {
+        "bd": "3dQd9h",
+        "p": 7,
+        "ln": "X_B46_F"
+      }
+    },
+    {
+      "id": "TM5958097066",
+      "s": 61,
+      "pos": "SBvsBB",
+      "hh": "8h2h",
+      "hero_pos": "SB",
+      "villain_hh": null,
+      "villain_pos": "BB",
+      "pf": "L_X",
+      "hero_preflop_all_in": false,
+      "villain_preflop_all_in": false,
+      "pf-aggressor": null,
+      "winners": [
+        {
+          "pos": "SB",
+          "amount_chips": 305,
+          "amount_bb_int": 3
+        }
+      ],
+      "fl": {
+        "bd": "2c8sTd",
+        "p": 3,
+        "ln": "B33_F"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4760 @@
+Poker Hand #TM5962604969: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level10(350/700(100)) - 2026/05/17 10:52:01
+Table '85' 8-max Seat #7 is the button
+Seat 1: 385065db (6,350 in chips)
+Seat 2: eb718470 (11,350 in chips)
+Seat 3: e08e6fe0 (24,622 in chips)
+Seat 4: c258357c (23,420 in chips)
+Seat 5: 7aceb471 (14,386 in chips)
+Seat 6: Hero (8,983 in chips)
+Seat 7: b49d6fdd (8,750 in chips)
+Hero: posts the ante 100
+7aceb471: posts the ante 100
+385065db: posts the ante 100
+c258357c: posts the ante 100
+eb718470: posts the ante 100
+b49d6fdd: posts the ante 100
+e08e6fe0: posts the ante 100
+385065db: posts small blind 350
+eb718470: posts big blind 700
+*** HOLE CARDS ***
+Dealt to 385065db 
+Dealt to eb718470 
+Dealt to e08e6fe0 
+Dealt to c258357c 
+Dealt to 7aceb471 
+Dealt to Hero [9d Kd]
+Dealt to b49d6fdd 
+e08e6fe0: folds
+c258357c: folds
+7aceb471: folds
+Hero: raises 8,183 to 8,883 and is all-in
+b49d6fdd: folds
+385065db: folds
+eb718470: calls 8,183
+Hero: shows [9d Kd]
+eb718470: shows [2c Ac]
+*** FLOP *** [8c 4h As]
+*** TURN *** [8c 4h As] [3h]
+*** RIVER *** [8c 4h As 3h] [Qd]
+*** SHOWDOWN ***
+eb718470 collected 18,816 from pot
+*** SUMMARY ***
+Total pot 18,816 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [8c 4h As 3h Qd]
+Seat 1: 385065db (small blind) folded before Flop
+Seat 2: eb718470 (big blind) showed [2c Ac] and won (18,816) with a pair of Aces
+Seat 3: e08e6fe0 folded before Flop
+Seat 4: c258357c folded before Flop
+Seat 5: 7aceb471 folded before Flop
+Seat 6: Hero showed [9d Kd] and lost with Ace high
+Seat 7: b49d6fdd (button) folded before Flop
+
+
+Poker Hand #TM5962604960: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level10(350/700(100)) - 2026/05/17 10:51:30
+Table '85' 8-max Seat #6 is the button
+Seat 1: 385065db (7,150 in chips)
+Seat 2: eb718470 (11,450 in chips)
+Seat 3: e08e6fe0 (24,722 in chips)
+Seat 4: c258357c (23,520 in chips)
+Seat 5: 7aceb471 (12,736 in chips)
+Seat 6: Hero (9,083 in chips)
+Seat 7: b49d6fdd (9,200 in chips)
+Hero: posts the ante 100
+7aceb471: posts the ante 100
+385065db: posts the ante 100
+c258357c: posts the ante 100
+eb718470: posts the ante 100
+e08e6fe0: posts the ante 100
+b49d6fdd: posts the ante 100
+b49d6fdd: posts small blind 350
+385065db: posts big blind 700
+*** HOLE CARDS ***
+Dealt to 385065db 
+Dealt to eb718470 
+Dealt to e08e6fe0 
+Dealt to c258357c 
+Dealt to 7aceb471 
+Dealt to Hero [5h Jc]
+Dealt to b49d6fdd 
+eb718470: folds
+e08e6fe0: folds
+c258357c: folds
+7aceb471: raises 11,936 to 12,636 and is all-in
+Hero: folds
+b49d6fdd: folds
+385065db: folds
+Uncalled bet (11,936) returned to 7aceb471
+*** SHOWDOWN ***
+7aceb471 collected 2,450 from pot
+*** SUMMARY ***
+Total pot 2,450 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: 385065db (big blind) folded before Flop
+Seat 2: eb718470 folded before Flop
+Seat 3: e08e6fe0 folded before Flop
+Seat 4: c258357c folded before Flop
+Seat 5: 7aceb471 collected (2,450)
+Seat 6: Hero (button) folded before Flop
+Seat 7: b49d6fdd (small blind) folded before Flop
+
+
+Poker Hand #TM5962604957: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level10(350/700(100)) - 2026/05/17 10:51:08
+Table '85' 8-max Seat #5 is the button
+Seat 1: 385065db (7,250 in chips)
+Seat 2: eb718470 (9,800 in chips)
+Seat 3: e08e6fe0 (24,822 in chips)
+Seat 4: c258357c (23,620 in chips)
+Seat 5: 7aceb471 (12,836 in chips)
+Seat 6: Hero (9,533 in chips)
+Seat 7: b49d6fdd (10,000 in chips)
+7aceb471: posts the ante 100
+Hero: posts the ante 100
+385065db: posts the ante 100
+c258357c: posts the ante 100
+eb718470: posts the ante 100
+e08e6fe0: posts the ante 100
+b49d6fdd: posts the ante 100
+Hero: posts small blind 350
+b49d6fdd: posts big blind 700
+*** HOLE CARDS ***
+Dealt to 385065db 
+Dealt to eb718470 
+Dealt to e08e6fe0 
+Dealt to c258357c 
+Dealt to 7aceb471 
+Dealt to Hero [2c 3c]
+Dealt to b49d6fdd 
+385065db: folds
+eb718470: raises 9,000 to 9,700 and is all-in
+e08e6fe0: folds
+c258357c: folds
+7aceb471: folds
+Hero: folds
+b49d6fdd: folds
+Uncalled bet (9,000) returned to eb718470
+*** SHOWDOWN ***
+eb718470 collected 2,450 from pot
+*** SUMMARY ***
+Total pot 2,450 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: 385065db folded before Flop
+Seat 2: eb718470 collected (2,450)
+Seat 3: e08e6fe0 folded before Flop
+Seat 4: c258357c folded before Flop
+Seat 5: 7aceb471 (button) folded before Flop
+Seat 6: Hero (small blind) folded before Flop
+Seat 7: b49d6fdd (big blind) folded before Flop
+
+
+Poker Hand #TM5962604951: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level10(350/700(100)) - 2026/05/17 10:50:42
+Table '85' 8-max Seat #4 is the button
+Seat 1: 385065db (7,350 in chips)
+Seat 2: eb718470 (9,900 in chips)
+Seat 3: e08e6fe0 (24,922 in chips)
+Seat 4: c258357c (23,720 in chips)
+Seat 5: 7aceb471 (11,536 in chips)
+Seat 6: Hero (10,333 in chips)
+Seat 8: 218042c9 (114,778 in chips)
+Hero: posts the ante 100
+7aceb471: posts the ante 100
+385065db: posts the ante 100
+218042c9: posts the ante 100
+c258357c: posts the ante 100
+eb718470: posts the ante 100
+e08e6fe0: posts the ante 100
+7aceb471: posts small blind 350
+Hero: posts big blind 700
+*** HOLE CARDS ***
+Dealt to 385065db 
+Dealt to eb718470 
+Dealt to e08e6fe0 
+Dealt to c258357c 
+Dealt to 7aceb471 
+Dealt to Hero [3c 4c]
+Dealt to 218042c9 
+218042c9: folds
+385065db: folds
+eb718470: folds
+e08e6fe0: folds
+c258357c: folds
+7aceb471: raises 10,736 to 11,436 and is all-in
+Hero: folds
+Uncalled bet (10,736) returned to 7aceb471
+*** SHOWDOWN ***
+7aceb471 collected 2,100 from pot
+*** SUMMARY ***
+Total pot 2,100 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: 385065db folded before Flop
+Seat 2: eb718470 folded before Flop
+Seat 3: e08e6fe0 folded before Flop
+Seat 4: c258357c (button) folded before Flop
+Seat 5: 7aceb471 (small blind) collected (2,100)
+Seat 6: Hero (big blind) folded before Flop
+Seat 8: 218042c9 folded before Flop
+
+
+Poker Hand #TM5962534276: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level10(350/700(100)) - 2026/05/17 10:48:52
+Table '39' 8-max Seat #5 is the button
+Seat 1: a017935c (17,406 in chips)
+Seat 2: 6e6287ec (2,074 in chips)
+Seat 3: 572174ad (14,600 in chips)
+Seat 4: b13f5f58 (26,128 in chips)
+Seat 5: fcf9ffb8 (36,204 in chips)
+Seat 6: df42b585 (34,405 in chips)
+Seat 7: Hero (11,133 in chips)
+Seat 8: 9e5b7f98 (17,092 in chips)
+a017935c: posts the ante 100
+9e5b7f98: posts the ante 100
+6e6287ec: posts the ante 100
+Hero: posts the ante 100
+572174ad: posts the ante 100
+fcf9ffb8: posts the ante 100
+df42b585: posts the ante 100
+b13f5f58: posts the ante 100
+df42b585: posts small blind 350
+Hero: posts big blind 700
+*** HOLE CARDS ***
+Dealt to a017935c 
+Dealt to 6e6287ec 
+Dealt to 572174ad 
+Dealt to b13f5f58 
+Dealt to fcf9ffb8 
+Dealt to df42b585 
+Dealt to Hero [Js 8c]
+Dealt to 9e5b7f98 
+9e5b7f98: folds
+a017935c: folds
+6e6287ec: raises 1,274 to 1,974 and is all-in
+572174ad: raises 12,526 to 14,500 and is all-in
+b13f5f58: raises 11,528 to 26,028 and is all-in
+fcf9ffb8: calls 26,028
+df42b585: raises 8,277 to 34,305 and is all-in
+Hero: folds
+fcf9ffb8: calls 8,277
+df42b585: shows [Ac Ah]
+6e6287ec: shows [9h Kh]
+572174ad: shows [8d 6d]
+b13f5f58: shows [Ks Ad]
+fcf9ffb8: shows [Jh Qh]
+*** FLOP *** [3s 3h 2d]
+*** TURN *** [3s 3h 2d] [7d]
+*** RIVER *** [3s 3h 2d 7d] [5c]
+*** SHOWDOWN ***
+df42b585 collected 11,370 from pot
+df42b585 collected 50,104 from pot
+df42b585 collected 34,584 from pot
+df42b585 collected 16,554 from pot
+*** SUMMARY ***
+Total pot 112,612 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [3s 3h 2d 7d 5c]
+Seat 1: a017935c folded before Flop
+Seat 2: 6e6287ec showed [9h Kh] and lost with a pair of Threes
+Seat 3: 572174ad showed [8d 6d] and lost with a pair of Threes
+Seat 4: b13f5f58 showed [Ks Ad] and lost with a pair of Threes
+Seat 5: fcf9ffb8 (button) showed [Jh Qh] and lost with a pair of Threes
+Seat 6: df42b585 (small blind) showed [Ac Ah] and won (112,612) with two pair, Aces and Threes
+Seat 7: Hero (big blind) folded before Flop
+Seat 8: 9e5b7f98 folded before Flop
+
+
+Poker Hand #TM5962534270: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level9(300/600(90)) - 2026/05/17 10:47:37
+Table '39' 8-max Seat #4 is the button
+Seat 1: a017935c (18,696 in chips)
+Seat 2: 6e6287ec (2,164 in chips)
+Seat 3: 572174ad (15,890 in chips)
+Seat 4: b13f5f58 (20,398 in chips)
+Seat 5: fcf9ffb8 (36,594 in chips)
+Seat 6: df42b585 (35,695 in chips)
+Seat 7: Hero (12,423 in chips)
+Seat 8: 9e5b7f98 (17,182 in chips)
+a017935c: posts the ante 90
+9e5b7f98: posts the ante 90
+6e6287ec: posts the ante 90
+Hero: posts the ante 90
+572174ad: posts the ante 90
+fcf9ffb8: posts the ante 90
+df42b585: posts the ante 90
+b13f5f58: posts the ante 90
+fcf9ffb8: posts small blind 300
+df42b585: posts big blind 600
+*** HOLE CARDS ***
+Dealt to a017935c 
+Dealt to 6e6287ec 
+Dealt to 572174ad 
+Dealt to b13f5f58 
+Dealt to fcf9ffb8 
+Dealt to df42b585 
+Dealt to Hero [Jd Ad]
+Dealt to 9e5b7f98 
+Hero: raises 600 to 1,200
+9e5b7f98: folds
+a017935c: calls 1,200
+6e6287ec: folds
+572174ad: calls 1,200
+b13f5f58: calls 1,200
+fcf9ffb8: folds
+df42b585: calls 600
+*** FLOP *** [9h 2h Ks]
+df42b585: checks
+Hero: checks
+a017935c: checks
+572174ad: checks
+b13f5f58: bets 2,880
+df42b585: folds
+Hero: folds
+a017935c: folds
+572174ad: folds
+Uncalled bet (2,880) returned to b13f5f58
+*** SHOWDOWN ***
+b13f5f58 collected 7,020 from pot
+*** SUMMARY ***
+Total pot 7,020 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [9h 2h Ks]
+Seat 1: a017935c folded on the Flop
+Seat 2: 6e6287ec folded before Flop
+Seat 3: 572174ad folded on the Flop
+Seat 4: b13f5f58 (button) won (7,020)
+Seat 5: fcf9ffb8 (small blind) folded before Flop
+Seat 6: df42b585 (big blind) folded on the Flop
+Seat 7: Hero folded on the Flop
+Seat 8: 9e5b7f98 folded before Flop
+
+
+Poker Hand #TM5962534261: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level9(300/600(90)) - 2026/05/17 10:46:26
+Table '39' 8-max Seat #3 is the button
+Seat 1: a017935c (18,786 in chips)
+Seat 2: 6e6287ec (2,254 in chips)
+Seat 3: 572174ad (20,540 in chips)
+Seat 4: b13f5f58 (10,648 in chips)
+Seat 5: fcf9ffb8 (41,244 in chips)
+Seat 6: df42b585 (35,785 in chips)
+Seat 7: Hero (12,513 in chips)
+Seat 8: 9e5b7f98 (17,272 in chips)
+a017935c: posts the ante 90
+9e5b7f98: posts the ante 90
+6e6287ec: posts the ante 90
+Hero: posts the ante 90
+572174ad: posts the ante 90
+fcf9ffb8: posts the ante 90
+df42b585: posts the ante 90
+b13f5f58: posts the ante 90
+b13f5f58: posts small blind 300
+fcf9ffb8: posts big blind 600
+*** HOLE CARDS ***
+Dealt to a017935c 
+Dealt to 6e6287ec 
+Dealt to 572174ad 
+Dealt to b13f5f58 
+Dealt to fcf9ffb8 
+Dealt to df42b585 
+Dealt to Hero [5d 7s]
+Dealt to 9e5b7f98 
+df42b585: folds
+Hero: folds
+9e5b7f98: folds
+a017935c: folds
+6e6287ec: folds
+572174ad: raises 600 to 1,200
+b13f5f58: calls 900
+fcf9ffb8: calls 600
+*** FLOP *** [5s As Kc]
+b13f5f58: checks
+fcf9ffb8: checks
+572174ad: bets 2,160
+b13f5f58: calls 2,160
+fcf9ffb8: calls 2,160
+*** TURN *** [5s As Kc] [9c]
+b13f5f58: checks
+fcf9ffb8: checks
+572174ad: checks
+*** RIVER *** [5s As Kc 9c] [Ad]
+b13f5f58: checks
+fcf9ffb8: bets 1,200
+572174ad: calls 1,200
+b13f5f58: calls 1,200
+fcf9ffb8: shows [Ks Tc] (two pair, Aces and Kings)
+572174ad: shows [Qd Qh] (two pair, Aces and Queens)
+b13f5f58: shows [Qc Kd] (two pair, Aces and Kings)
+*** SHOWDOWN ***
+b13f5f58 collected 14,400 from pot
+*** SUMMARY ***
+Total pot 14,400 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [5s As Kc 9c Ad]
+Seat 1: a017935c folded before Flop
+Seat 2: 6e6287ec folded before Flop
+Seat 3: 572174ad (button) showed [Qd Qh] and lost with two pair, Aces and Queens
+Seat 4: b13f5f58 (small blind) showed [Qc Kd] and won (14,400) with two pair, Aces and Kings
+Seat 5: fcf9ffb8 (big blind) showed [Ks Tc] and lost with two pair, Aces and Kings
+Seat 6: df42b585 folded before Flop
+Seat 7: Hero folded before Flop
+Seat 8: 9e5b7f98 folded before Flop
+
+
+Poker Hand #TM5962534252: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level9(300/600(90)) - 2026/05/17 10:45:22
+Table '39' 8-max Seat #2 is the button
+Seat 1: a017935c (18,876 in chips)
+Seat 2: 6e6287ec (2,344 in chips)
+Seat 3: 572174ad (11,358 in chips)
+Seat 4: b13f5f58 (11,338 in chips)
+Seat 5: fcf9ffb8 (41,334 in chips)
+Seat 6: df42b585 (35,875 in chips)
+Seat 7: Hero (12,603 in chips)
+Seat 8: c13440dd (8,042 in chips)
+a017935c: posts the ante 90
+6e6287ec: posts the ante 90
+Hero: posts the ante 90
+572174ad: posts the ante 90
+fcf9ffb8: posts the ante 90
+df42b585: posts the ante 90
+c13440dd: posts the ante 90
+b13f5f58: posts the ante 90
+572174ad: posts small blind 300
+b13f5f58: posts big blind 600
+*** HOLE CARDS ***
+Dealt to a017935c 
+Dealt to 6e6287ec 
+Dealt to 572174ad 
+Dealt to b13f5f58 
+Dealt to fcf9ffb8 
+Dealt to df42b585 
+Dealt to Hero [8s Jh]
+Dealt to c13440dd 
+fcf9ffb8: folds
+df42b585: folds
+Hero: folds
+c13440dd: raises 7,352 to 7,952 and is all-in
+a017935c: folds
+6e6287ec: folds
+572174ad: raises 3,316 to 11,268 and is all-in
+b13f5f58: folds
+Uncalled bet (3,316) returned to 572174ad
+572174ad: shows [Jc Tc]
+c13440dd: shows [4d 4s]
+*** FLOP *** [Qd 7s 3c]
+*** TURN *** [Qd 7s 3c] [2d]
+*** RIVER *** [Qd 7s 3c 2d] [Th]
+*** SHOWDOWN ***
+572174ad collected 17,224 from pot
+*** SUMMARY ***
+Total pot 17,224 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Qd 7s 3c 2d Th]
+Seat 1: a017935c folded before Flop
+Seat 2: 6e6287ec (button) folded before Flop
+Seat 3: 572174ad (small blind) showed [Jc Tc] and won (17,224) with a pair of Tens
+Seat 4: b13f5f58 (big blind) folded before Flop
+Seat 5: fcf9ffb8 folded before Flop
+Seat 6: df42b585 folded before Flop
+Seat 7: Hero folded before Flop
+Seat 8: c13440dd showed [4d 4s] and lost with a pair of Fours
+
+
+Poker Hand #TM5962534244: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level9(300/600(90)) - 2026/05/17 10:44:38
+Table '39' 8-max Seat #1 is the button
+Seat 1: a017935c (18,966 in chips)
+Seat 2: 6e6287ec (2,734 in chips)
+Seat 3: 572174ad (12,048 in chips)
+Seat 4: b13f5f58 (11,428 in chips)
+Seat 5: fcf9ffb8 (39,804 in chips)
+Seat 6: df42b585 (35,965 in chips)
+Seat 7: Hero (12,693 in chips)
+Seat 8: c13440dd (8,132 in chips)
+a017935c: posts the ante 90
+Hero: posts the ante 90
+6e6287ec: posts the ante 90
+572174ad: posts the ante 90
+fcf9ffb8: posts the ante 90
+df42b585: posts the ante 90
+c13440dd: posts the ante 90
+b13f5f58: posts the ante 90
+6e6287ec: posts small blind 300
+572174ad: posts big blind 600
+*** HOLE CARDS ***
+Dealt to a017935c 
+Dealt to 6e6287ec 
+Dealt to 572174ad 
+Dealt to b13f5f58 
+Dealt to fcf9ffb8 
+Dealt to df42b585 
+Dealt to Hero [3c 6s]
+Dealt to c13440dd 
+b13f5f58: folds
+fcf9ffb8: raises 600 to 1,200
+df42b585: folds
+Hero: folds
+c13440dd: folds
+a017935c: folds
+6e6287ec: folds
+572174ad: folds
+Uncalled bet (600) returned to fcf9ffb8
+*** SHOWDOWN ***
+fcf9ffb8 collected 2,220 from pot
+*** SUMMARY ***
+Total pot 2,220 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: a017935c (button) folded before Flop
+Seat 2: 6e6287ec (small blind) folded before Flop
+Seat 3: 572174ad (big blind) folded before Flop
+Seat 4: b13f5f58 folded before Flop
+Seat 5: fcf9ffb8 collected (2,220)
+Seat 6: df42b585 folded before Flop
+Seat 7: Hero folded before Flop
+Seat 8: c13440dd folded before Flop
+
+
+Poker Hand #TM5962534234: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level9(300/600(90)) - 2026/05/17 10:43:38
+Table '39' 8-max Seat #8 is the button
+Seat 1: a017935c (19,356 in chips)
+Seat 2: 6e6287ec (3,424 in chips)
+Seat 3: 572174ad (12,138 in chips)
+Seat 4: b13f5f58 (11,518 in chips)
+Seat 5: fcf9ffb8 (43,494 in chips)
+Seat 6: df42b585 (30,835 in chips)
+Seat 7: Hero (12,783 in chips)
+Seat 8: c13440dd (8,222 in chips)
+a017935c: posts the ante 90
+Hero: posts the ante 90
+6e6287ec: posts the ante 90
+572174ad: posts the ante 90
+fcf9ffb8: posts the ante 90
+df42b585: posts the ante 90
+c13440dd: posts the ante 90
+b13f5f58: posts the ante 90
+a017935c: posts small blind 300
+6e6287ec: posts big blind 600
+*** HOLE CARDS ***
+Dealt to a017935c 
+Dealt to 6e6287ec 
+Dealt to 572174ad 
+Dealt to b13f5f58 
+Dealt to fcf9ffb8 
+Dealt to df42b585 
+Dealt to Hero [8h 3c]
+Dealt to c13440dd 
+572174ad: folds
+b13f5f58: folds
+fcf9ffb8: raises 600 to 1,200
+df42b585: raises 2,400 to 3,600
+Hero: folds
+c13440dd: folds
+a017935c: folds
+6e6287ec: folds
+fcf9ffb8: calls 2,400
+*** FLOP *** [3d Js 6s]
+fcf9ffb8: checks
+df42b585: bets 1,800
+fcf9ffb8: folds
+Uncalled bet (1,800) returned to df42b585
+*** SHOWDOWN ***
+df42b585 collected 8,820 from pot
+*** SUMMARY ***
+Total pot 8,820 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [3d Js 6s]
+Seat 1: a017935c (small blind) folded before Flop
+Seat 2: 6e6287ec (big blind) folded before Flop
+Seat 3: 572174ad folded before Flop
+Seat 4: b13f5f58 folded before Flop
+Seat 5: fcf9ffb8 folded on the Flop
+Seat 6: df42b585 won (8,820)
+Seat 7: Hero folded before Flop
+Seat 8: c13440dd (button) folded before Flop
+
+
+Poker Hand #TM5962534226: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level9(300/600(90)) - 2026/05/17 10:42:35
+Table '39' 8-max Seat #7 is the button
+Seat 1: a017935c (20,046 in chips)
+Seat 2: 6e6287ec (3,514 in chips)
+Seat 3: 572174ad (12,228 in chips)
+Seat 4: b13f5f58 (11,608 in chips)
+Seat 5: fcf9ffb8 (41,964 in chips)
+Seat 6: df42b585 (30,925 in chips)
+Seat 7: Hero (12,873 in chips)
+Seat 8: c13440dd (8,612 in chips)
+a017935c: posts the ante 90
+Hero: posts the ante 90
+6e6287ec: posts the ante 90
+572174ad: posts the ante 90
+fcf9ffb8: posts the ante 90
+df42b585: posts the ante 90
+b13f5f58: posts the ante 90
+c13440dd: posts the ante 90
+c13440dd: posts small blind 300
+a017935c: posts big blind 600
+*** HOLE CARDS ***
+Dealt to a017935c 
+Dealt to 6e6287ec 
+Dealt to 572174ad 
+Dealt to b13f5f58 
+Dealt to fcf9ffb8 
+Dealt to df42b585 
+Dealt to Hero [8h Kc]
+Dealt to c13440dd 
+6e6287ec: folds
+572174ad: folds
+b13f5f58: folds
+fcf9ffb8: raises 600 to 1,200
+df42b585: folds
+Hero: folds
+c13440dd: folds
+a017935c: folds
+Uncalled bet (600) returned to fcf9ffb8
+*** SHOWDOWN ***
+fcf9ffb8 collected 2,220 from pot
+*** SUMMARY ***
+Total pot 2,220 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: a017935c (big blind) folded before Flop
+Seat 2: 6e6287ec folded before Flop
+Seat 3: 572174ad folded before Flop
+Seat 4: b13f5f58 folded before Flop
+Seat 5: fcf9ffb8 collected (2,220)
+Seat 6: df42b585 folded before Flop
+Seat 7: Hero (button) folded before Flop
+Seat 8: c13440dd (small blind) folded before Flop
+
+
+Poker Hand #TM5962534214: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level9(300/600(90)) - 2026/05/17 10:41:26
+Table '39' 8-max Seat #6 is the button
+Seat 1: a017935c (20,136 in chips)
+Seat 2: 6e6287ec (2,794 in chips)
+Seat 3: 572174ad (12,318 in chips)
+Seat 4: b13f5f58 (10,888 in chips)
+Seat 5: fcf9ffb8 (42,054 in chips)
+Seat 6: df42b585 (31,015 in chips)
+Seat 7: Hero (13,263 in chips)
+Seat 8: c13440dd (9,302 in chips)
+a017935c: posts the ante 90
+6e6287ec: posts the ante 90
+Hero: posts the ante 90
+572174ad: posts the ante 90
+fcf9ffb8: posts the ante 90
+df42b585: posts the ante 90
+b13f5f58: posts the ante 90
+c13440dd: posts the ante 90
+Hero: posts small blind 300
+c13440dd: posts big blind 600
+*** HOLE CARDS ***
+Dealt to a017935c 
+Dealt to 6e6287ec 
+Dealt to 572174ad 
+Dealt to b13f5f58 
+Dealt to fcf9ffb8 
+Dealt to df42b585 
+Dealt to Hero [Jc 3h]
+Dealt to c13440dd 
+a017935c: folds
+6e6287ec: raises 2,104 to 2,704 and is all-in
+572174ad: folds
+b13f5f58: raises 8,094 to 10,798 and is all-in
+fcf9ffb8: folds
+df42b585: folds
+Hero: folds
+c13440dd: folds
+Uncalled bet (8,094) returned to b13f5f58
+b13f5f58: shows [6s Ac]
+6e6287ec: shows [4s Ah]
+*** FLOP *** [8h Ad 2d]
+*** TURN *** [8h Ad 2d] [Qh]
+*** RIVER *** [8h Ad 2d Qh] [7h]
+*** SHOWDOWN ***
+b13f5f58 collected 3,514 from pot
+6e6287ec collected 3,514 from pot
+*** SUMMARY ***
+Total pot 7,028 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [8h Ad 2d Qh 7h]
+Seat 1: a017935c folded before Flop
+Seat 2: 6e6287ec showed [4s Ah] and won (3,514) with a pair of Aces
+Seat 3: 572174ad folded before Flop
+Seat 4: b13f5f58 showed [6s Ac] and won (3,514) with a pair of Aces
+Seat 5: fcf9ffb8 folded before Flop
+Seat 6: df42b585 (button) folded before Flop
+Seat 7: Hero (small blind) folded before Flop
+Seat 8: c13440dd (big blind) folded before Flop
+
+
+Poker Hand #TM5962534202: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level8(250/500(75)) - 2026/05/17 10:39:49
+Table '39' 8-max Seat #5 is the button
+Seat 1: a017935c (20,211 in chips)
+Seat 2: 6e6287ec (2,869 in chips)
+Seat 3: 572174ad (13,393 in chips)
+Seat 4: b13f5f58 (11,963 in chips)
+Seat 5: fcf9ffb8 (42,129 in chips)
+Seat 6: df42b585 (31,340 in chips)
+Seat 7: Hero (9,488 in chips)
+Seat 8: c13440dd (10,377 in chips)
+a017935c: posts the ante 75
+Hero: posts the ante 75
+df42b585: posts the ante 75
+c13440dd: posts the ante 75
+6e6287ec: posts the ante 75
+572174ad: posts the ante 75
+fcf9ffb8: posts the ante 75
+b13f5f58: posts the ante 75
+df42b585: posts small blind 250
+Hero: posts big blind 500
+*** HOLE CARDS ***
+Dealt to a017935c 
+Dealt to 6e6287ec 
+Dealt to 572174ad 
+Dealt to b13f5f58 
+Dealt to fcf9ffb8 
+Dealt to df42b585 
+Dealt to Hero [3d Kh]
+Dealt to c13440dd 
+c13440dd: raises 500 to 1,000
+a017935c: folds
+6e6287ec: folds
+572174ad: calls 1,000
+b13f5f58: calls 1,000
+fcf9ffb8: folds
+df42b585: folds
+Hero: calls 500
+*** FLOP *** [Qh Kc As]
+Hero: checks
+c13440dd: checks
+572174ad: checks
+b13f5f58: checks
+*** TURN *** [Qh Kc As] [Ad]
+Hero: checks
+c13440dd: checks
+572174ad: checks
+b13f5f58: checks
+*** RIVER *** [Qh Kc As Ad] [5d]
+Hero: checks
+c13440dd: checks
+572174ad: checks
+b13f5f58: checks
+Hero: shows [3d Kh] (two pair, Aces and Kings)
+c13440dd: shows [Tc 9c] (a pair of Aces)
+572174ad: shows [6s 4s] (a pair of Aces)
+b13f5f58: shows [2d 2h] (two pair, Aces and Twos)
+*** SHOWDOWN ***
+Hero collected 4,850 from pot
+*** SUMMARY ***
+Total pot 4,850 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Qh Kc As Ad 5d]
+Seat 1: a017935c folded before Flop
+Seat 2: 6e6287ec folded before Flop
+Seat 3: 572174ad showed [6s 4s] and lost with a pair of Aces
+Seat 4: b13f5f58 showed [2d 2h] and lost with two pair, Aces and Twos
+Seat 5: fcf9ffb8 (button) folded before Flop
+Seat 6: df42b585 (small blind) folded before Flop
+Seat 7: Hero (big blind) showed [3d Kh] and won (4,850) with two pair, Aces and Kings
+Seat 8: c13440dd showed [Tc 9c] and lost with a pair of Aces
+
+
+Poker Hand #TM5962534199: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level8(250/500(75)) - 2026/05/17 10:39:19
+Table '39' 8-max Seat #4 is the button
+Seat 1: a017935c (18,936 in chips)
+Seat 2: 6e6287ec (2,944 in chips)
+Seat 3: 572174ad (13,468 in chips)
+Seat 4: b13f5f58 (12,038 in chips)
+Seat 5: fcf9ffb8 (42,454 in chips)
+Seat 6: df42b585 (31,915 in chips)
+Seat 7: Hero (9,563 in chips)
+Seat 8: c13440dd (10,452 in chips)
+a017935c: posts the ante 75
+6e6287ec: posts the ante 75
+Hero: posts the ante 75
+572174ad: posts the ante 75
+fcf9ffb8: posts the ante 75
+df42b585: posts the ante 75
+b13f5f58: posts the ante 75
+c13440dd: posts the ante 75
+fcf9ffb8: posts small blind 250
+df42b585: posts big blind 500
+*** HOLE CARDS ***
+Dealt to a017935c 
+Dealt to 6e6287ec 
+Dealt to 572174ad 
+Dealt to b13f5f58 
+Dealt to fcf9ffb8 
+Dealt to df42b585 
+Dealt to Hero [Th 6h]
+Dealt to c13440dd 
+Hero: folds
+c13440dd: folds
+a017935c: raises 1,500 to 2,000
+6e6287ec: folds
+572174ad: folds
+b13f5f58: folds
+fcf9ffb8: folds
+df42b585: folds
+Uncalled bet (1,500) returned to a017935c
+*** SHOWDOWN ***
+a017935c collected 1,850 from pot
+*** SUMMARY ***
+Total pot 1,850 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: a017935c collected (1,850)
+Seat 2: 6e6287ec folded before Flop
+Seat 3: 572174ad folded before Flop
+Seat 4: b13f5f58 (button) folded before Flop
+Seat 5: fcf9ffb8 (small blind) folded before Flop
+Seat 6: df42b585 (big blind) folded before Flop
+Seat 7: Hero folded before Flop
+Seat 8: c13440dd folded before Flop
+
+
+Poker Hand #TM5962534189: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level8(250/500(75)) - 2026/05/17 10:38:16
+Table '39' 8-max Seat #3 is the button
+Seat 1: a017935c (19,011 in chips)
+Seat 2: 6e6287ec (3,019 in chips)
+Seat 3: 572174ad (13,543 in chips)
+Seat 4: b13f5f58 (5,294 in chips)
+Seat 5: fcf9ffb8 (47,748 in chips)
+Seat 6: df42b585 (31,990 in chips)
+Seat 7: Hero (9,638 in chips)
+Seat 8: c13440dd (11,527 in chips)
+a017935c: posts the ante 75
+6e6287ec: posts the ante 75
+Hero: posts the ante 75
+572174ad: posts the ante 75
+fcf9ffb8: posts the ante 75
+df42b585: posts the ante 75
+c13440dd: posts the ante 75
+b13f5f58: posts the ante 75
+b13f5f58: posts small blind 250
+fcf9ffb8: posts big blind 500
+*** HOLE CARDS ***
+Dealt to a017935c 
+Dealt to 6e6287ec 
+Dealt to 572174ad 
+Dealt to b13f5f58 
+Dealt to fcf9ffb8 
+Dealt to df42b585 
+Dealt to Hero [5s 8s]
+Dealt to c13440dd 
+df42b585: folds
+Hero: folds
+c13440dd: raises 500 to 1,000
+a017935c: folds
+6e6287ec: folds
+572174ad: folds
+b13f5f58: raises 4,219 to 5,219 and is all-in
+fcf9ffb8: calls 4,719
+c13440dd: folds
+b13f5f58: shows [Ah Kd]
+fcf9ffb8: shows [9d Th]
+*** FLOP *** [2c Ac 7c]
+*** TURN *** [2c Ac 7c] [7d]
+*** RIVER *** [2c Ac 7c 7d] [Kh]
+*** SHOWDOWN ***
+b13f5f58 collected 12,038 from pot
+*** SUMMARY ***
+Total pot 12,038 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [2c Ac 7c 7d Kh]
+Seat 1: a017935c folded before Flop
+Seat 2: 6e6287ec folded before Flop
+Seat 3: 572174ad (button) folded before Flop
+Seat 4: b13f5f58 (small blind) showed [Ah Kd] and won (12,038) with two pair, Aces and Kings
+Seat 5: fcf9ffb8 (big blind) showed [9d Th] and lost with a pair of Sevens
+Seat 6: df42b585 folded before Flop
+Seat 7: Hero folded before Flop
+Seat 8: c13440dd folded before Flop
+
+
+Poker Hand #TM5962534183: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level8(250/500(75)) - 2026/05/17 10:37:41
+Table '39' 8-max Seat #2 is the button
+Seat 1: a017935c (19,086 in chips)
+Seat 2: 6e6287ec (3,094 in chips)
+Seat 3: 572174ad (13,868 in chips)
+Seat 4: b13f5f58 (5,869 in chips)
+Seat 5: fcf9ffb8 (47,823 in chips)
+Seat 6: df42b585 (33,065 in chips)
+Seat 7: Hero (9,713 in chips)
+Seat 8: c13440dd (9,252 in chips)
+a017935c: posts the ante 75
+6e6287ec: posts the ante 75
+Hero: posts the ante 75
+572174ad: posts the ante 75
+fcf9ffb8: posts the ante 75
+df42b585: posts the ante 75
+c13440dd: posts the ante 75
+b13f5f58: posts the ante 75
+572174ad: posts small blind 250
+b13f5f58: posts big blind 500
+*** HOLE CARDS ***
+Dealt to a017935c 
+Dealt to 6e6287ec 
+Dealt to 572174ad 
+Dealt to b13f5f58 
+Dealt to fcf9ffb8 
+Dealt to df42b585 
+Dealt to Hero [2s 6c]
+Dealt to c13440dd 
+fcf9ffb8: folds
+df42b585: raises 500 to 1,000
+Hero: folds
+c13440dd: raises 8,177 to 9,177 and is all-in
+a017935c: folds
+6e6287ec: folds
+572174ad: folds
+b13f5f58: folds
+df42b585: folds
+Uncalled bet (8,177) returned to c13440dd
+*** SHOWDOWN ***
+c13440dd collected 3,350 from pot
+*** SUMMARY ***
+Total pot 3,350 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: a017935c folded before Flop
+Seat 2: 6e6287ec (button) folded before Flop
+Seat 3: 572174ad (small blind) folded before Flop
+Seat 4: b13f5f58 (big blind) folded before Flop
+Seat 5: fcf9ffb8 folded before Flop
+Seat 6: df42b585 folded before Flop
+Seat 7: Hero folded before Flop
+Seat 8: c13440dd collected (3,350)
+
+
+Poker Hand #TM5962534169: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level8(250/500(75)) - 2026/05/17 10:36:20
+Table '39' 8-max Seat #1 is the button
+Seat 1: a017935c (8,693 in chips)
+Seat 2: 6e6287ec (3,419 in chips)
+Seat 3: 572174ad (22,561 in chips)
+Seat 4: b13f5f58 (5,944 in chips)
+Seat 5: fcf9ffb8 (47,898 in chips)
+Seat 6: df42b585 (33,140 in chips)
+Seat 7: Hero (10,788 in chips)
+Seat 8: c13440dd (9,327 in chips)
+a017935c: posts the ante 75
+Hero: posts the ante 75
+6e6287ec: posts the ante 75
+572174ad: posts the ante 75
+fcf9ffb8: posts the ante 75
+df42b585: posts the ante 75
+c13440dd: posts the ante 75
+b13f5f58: posts the ante 75
+6e6287ec: posts small blind 250
+572174ad: posts big blind 500
+*** HOLE CARDS ***
+Dealt to a017935c 
+Dealt to 6e6287ec 
+Dealt to 572174ad 
+Dealt to b13f5f58 
+Dealt to fcf9ffb8 
+Dealt to df42b585 
+Dealt to Hero [Qh Th]
+Dealt to c13440dd 
+b13f5f58: folds
+fcf9ffb8: folds
+df42b585: folds
+Hero: raises 500 to 1,000
+c13440dd: folds
+a017935c: raises 1,675 to 2,675
+6e6287ec: folds
+572174ad: raises 9,825 to 12,500
+Hero: folds
+a017935c: calls 5,943 and is all-in
+Uncalled bet (3,882) returned to 572174ad
+572174ad: shows [Ts Td]
+a017935c: shows [Qs Kd]
+*** FLOP *** [Qc Jd Ac]
+*** TURN *** [Qc Jd Ac] [8h]
+*** RIVER *** [Qc Jd Ac 8h] [8c]
+*** SHOWDOWN ***
+a017935c collected 19,086 from pot
+*** SUMMARY ***
+Total pot 19,086 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Qc Jd Ac 8h 8c]
+Seat 1: a017935c (button) showed [Qs Kd] and won (19,086) with two pair, Queens and Eights
+Seat 2: 6e6287ec (small blind) folded before Flop
+Seat 3: 572174ad (big blind) showed [Ts Td] and lost with two pair, Tens and Eights
+Seat 4: b13f5f58 folded before Flop
+Seat 5: fcf9ffb8 folded before Flop
+Seat 6: df42b585 folded before Flop
+Seat 7: Hero folded before Flop
+Seat 8: c13440dd folded before Flop
+
+
+Poker Hand #TM5962534158: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level8(250/500(75)) - 2026/05/17 10:34:43
+Table '39' 8-max Seat #8 is the button
+Seat 1: a017935c (9,018 in chips)
+Seat 2: 6e6287ec (3,994 in chips)
+Seat 3: 572174ad (22,636 in chips)
+Seat 4: b13f5f58 (6,019 in chips)
+Seat 5: fcf9ffb8 (42,906 in chips)
+Seat 6: df42b585 (33,215 in chips)
+Seat 7: Hero (10,863 in chips)
+Seat 8: c13440dd (13,119 in chips)
+a017935c: posts the ante 75
+Hero: posts the ante 75
+6e6287ec: posts the ante 75
+572174ad: posts the ante 75
+fcf9ffb8: posts the ante 75
+df42b585: posts the ante 75
+c13440dd: posts the ante 75
+b13f5f58: posts the ante 75
+a017935c: posts small blind 250
+6e6287ec: posts big blind 500
+*** HOLE CARDS ***
+Dealt to a017935c 
+Dealt to 6e6287ec 
+Dealt to 572174ad 
+Dealt to b13f5f58 
+Dealt to fcf9ffb8 
+Dealt to df42b585 
+Dealt to Hero [8d 3s]
+Dealt to c13440dd 
+572174ad: folds
+b13f5f58: folds
+fcf9ffb8: raises 500 to 1,000
+df42b585: folds
+Hero: folds
+c13440dd: calls 1,000
+a017935c: folds
+6e6287ec: folds
+*** FLOP *** [Jd Qs 3c]
+fcf9ffb8: bets 939
+c13440dd: calls 939
+*** TURN *** [Jd Qs 3c] [Qd]
+fcf9ffb8: checks
+c13440dd: bets 1,778
+fcf9ffb8: calls 1,778
+*** RIVER *** [Jd Qs 3c Qd] [Qc]
+fcf9ffb8: checks
+c13440dd: checks
+fcf9ffb8: shows [Ah Kh] (three of a kind, Queens)
+c13440dd: shows [Th Kc] (three of a kind, Queens)
+*** SHOWDOWN ***
+fcf9ffb8 collected 8,784 from pot
+*** SUMMARY ***
+Total pot 8,784 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Jd Qs 3c Qd Qc]
+Seat 1: a017935c (small blind) folded before Flop
+Seat 2: 6e6287ec (big blind) folded before Flop
+Seat 3: 572174ad folded before Flop
+Seat 4: b13f5f58 folded before Flop
+Seat 5: fcf9ffb8 showed [Ah Kh] and won (8,784) with three of a kind, Queens
+Seat 6: df42b585 folded before Flop
+Seat 7: Hero folded before Flop
+Seat 8: c13440dd (button) showed [Th Kc] and lost with three of a kind, Queens
+
+
+Poker Hand #TM5962534144: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level8(250/500(75)) - 2026/05/17 10:33:04
+Table '39' 8-max Seat #7 is the button
+Seat 1: a017935c (9,593 in chips)
+Seat 2: 6e6287ec (4,069 in chips)
+Seat 3: 572174ad (25,588 in chips)
+Seat 4: b13f5f58 (6,094 in chips)
+Seat 5: fcf9ffb8 (38,754 in chips)
+Seat 6: df42b585 (33,290 in chips)
+Seat 7: Hero (10,938 in chips)
+Seat 8: c13440dd (13,444 in chips)
+a017935c: posts the ante 75
+Hero: posts the ante 75
+6e6287ec: posts the ante 75
+572174ad: posts the ante 75
+fcf9ffb8: posts the ante 75
+df42b585: posts the ante 75
+b13f5f58: posts the ante 75
+c13440dd: posts the ante 75
+c13440dd: posts small blind 250
+a017935c: posts big blind 500
+*** HOLE CARDS ***
+Dealt to a017935c 
+Dealt to 6e6287ec 
+Dealt to 572174ad 
+Dealt to b13f5f58 
+Dealt to fcf9ffb8 
+Dealt to df42b585 
+Dealt to Hero [Jc 9c]
+Dealt to c13440dd 
+6e6287ec: folds
+572174ad: raises 500 to 1,000
+b13f5f58: folds
+fcf9ffb8: calls 1,000
+df42b585: folds
+Hero: folds
+c13440dd: folds
+a017935c: folds
+*** FLOP *** [Tc 7s 4h]
+572174ad: checks
+fcf9ffb8: bets 1,877
+572174ad: calls 1,877
+*** TURN *** [Tc 7s 4h] [7h]
+572174ad: checks
+fcf9ffb8: bets 5,328
+572174ad: folds
+Uncalled bet (5,328) returned to fcf9ffb8
+*** SHOWDOWN ***
+fcf9ffb8 collected 7,104 from pot
+*** SUMMARY ***
+Total pot 7,104 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Tc 7s 4h 7h]
+Seat 1: a017935c (big blind) folded before Flop
+Seat 2: 6e6287ec folded before Flop
+Seat 3: 572174ad folded on the Turn
+Seat 4: b13f5f58 folded before Flop
+Seat 5: fcf9ffb8 won (7,104)
+Seat 6: df42b585 folded before Flop
+Seat 7: Hero (button) folded before Flop
+Seat 8: c13440dd (small blind) folded before Flop
+
+
+Poker Hand #TM5962534139: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level7(200/400(60)) - 2026/05/17 10:32:28
+Table '39' 8-max Seat #6 is the button
+Seat 1: a017935c (9,653 in chips)
+Seat 2: 6e6287ec (4,129 in chips)
+Seat 3: 572174ad (25,648 in chips)
+Seat 4: b13f5f58 (5,074 in chips)
+Seat 5: fcf9ffb8 (38,814 in chips)
+Seat 6: df42b585 (33,350 in chips)
+Seat 7: Hero (11,198 in chips)
+Seat 8: c13440dd (13,904 in chips)
+a017935c: posts the ante 60
+6e6287ec: posts the ante 60
+Hero: posts the ante 60
+572174ad: posts the ante 60
+fcf9ffb8: posts the ante 60
+df42b585: posts the ante 60
+b13f5f58: posts the ante 60
+c13440dd: posts the ante 60
+Hero: posts small blind 200
+c13440dd: posts big blind 400
+*** HOLE CARDS ***
+Dealt to a017935c 
+Dealt to 6e6287ec 
+Dealt to 572174ad 
+Dealt to b13f5f58 
+Dealt to fcf9ffb8 
+Dealt to df42b585 
+Dealt to Hero [5s 6h]
+Dealt to c13440dd 
+a017935c: folds
+6e6287ec: folds
+572174ad: folds
+b13f5f58: raises 4,614 to 5,014 and is all-in
+fcf9ffb8: folds
+df42b585: folds
+Hero: folds
+c13440dd: folds
+Uncalled bet (4,614) returned to b13f5f58
+*** SHOWDOWN ***
+b13f5f58 collected 1,480 from pot
+*** SUMMARY ***
+Total pot 1,480 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: a017935c folded before Flop
+Seat 2: 6e6287ec folded before Flop
+Seat 3: 572174ad folded before Flop
+Seat 4: b13f5f58 collected (1,480)
+Seat 5: fcf9ffb8 folded before Flop
+Seat 6: df42b585 (button) folded before Flop
+Seat 7: Hero (small blind) folded before Flop
+Seat 8: c13440dd (big blind) folded before Flop
+
+
+Poker Hand #TM5962534128: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level7(200/400(60)) - 2026/05/17 10:31:04
+Table '39' 8-max Seat #5 is the button
+Seat 1: a017935c (9,713 in chips)
+Seat 2: 6e6287ec (4,189 in chips)
+Seat 3: 572174ad (25,708 in chips)
+Seat 4: b13f5f58 (5,134 in chips)
+Seat 5: fcf9ffb8 (38,874 in chips)
+Seat 6: df42b585 (28,330 in chips)
+Seat 7: Hero (15,858 in chips)
+Seat 8: c13440dd (13,964 in chips)
+a017935c: posts the ante 60
+6e6287ec: posts the ante 60
+Hero: posts the ante 60
+572174ad: posts the ante 60
+fcf9ffb8: posts the ante 60
+df42b585: posts the ante 60
+b13f5f58: posts the ante 60
+c13440dd: posts the ante 60
+df42b585: posts small blind 200
+Hero: posts big blind 400
+*** HOLE CARDS ***
+Dealt to a017935c 
+Dealt to 6e6287ec 
+Dealt to 572174ad 
+Dealt to b13f5f58 
+Dealt to fcf9ffb8 
+Dealt to df42b585 
+Dealt to Hero [Jc 9c]
+Dealt to c13440dd 
+c13440dd: folds
+a017935c: folds
+6e6287ec: folds
+572174ad: folds
+b13f5f58: folds
+fcf9ffb8: folds
+df42b585: calls 200
+Hero: raises 800 to 1,200
+df42b585: calls 800
+*** FLOP *** [7h Ac Jd]
+df42b585: checks
+Hero: bets 1,000
+df42b585: calls 1,000
+*** TURN *** [7h Ac Jd] [4d]
+df42b585: checks
+Hero: bets 2,400
+df42b585: calls 2,400
+*** RIVER *** [7h Ac Jd 4d] [5d]
+df42b585: checks
+Hero: checks
+df42b585: shows [Jh Tc] (a pair of Jacks)
+Hero: shows [Jc 9c] (a pair of Jacks)
+*** SHOWDOWN ***
+df42b585 collected 9,680 from pot
+*** SUMMARY ***
+Total pot 9,680 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [7h Ac Jd 4d 5d]
+Seat 1: a017935c folded before Flop
+Seat 2: 6e6287ec folded before Flop
+Seat 3: 572174ad folded before Flop
+Seat 4: b13f5f58 folded before Flop
+Seat 5: fcf9ffb8 (button) folded before Flop
+Seat 6: df42b585 (small blind) showed [Jh Tc] and won (9,680) with a pair of Jacks
+Seat 7: Hero (big blind) showed [Jc 9c] and lost with a pair of Jacks
+Seat 8: c13440dd folded before Flop
+
+
+Poker Hand #TM5962722615: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level7(200/400(60)) - 2026/05/17 10:29:34
+Table '75' 8-max Seat #7 is the button
+Seat 1: 96ac8d6c (16,420 in chips)
+Seat 2: 8e11badf (12,911 in chips)
+Seat 3: 6eaaa129 (6,951 in chips)
+Seat 4: 46674a41 (33,310 in chips)
+Seat 5: 3a1c45af (24,927 in chips)
+Seat 6: 376529a0 (27,426 in chips)
+Seat 7: Hero (15,918 in chips)
+Seat 8: 4b3e5e0b (14,938 in chips)
+Hero: posts the ante 60
+376529a0: posts the ante 60
+96ac8d6c: posts the ante 60
+8e11badf: posts the ante 60
+6eaaa129: posts the ante 60
+46674a41: posts the ante 60
+4b3e5e0b: posts the ante 60
+3a1c45af: posts the ante 60
+4b3e5e0b: posts small blind 200
+96ac8d6c: posts big blind 400
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 8e11badf 
+Dealt to 6eaaa129 
+Dealt to 46674a41 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [Qc 2s]
+Dealt to 4b3e5e0b 
+8e11badf: folds
+6eaaa129: raises 6,491 to 6,891 and is all-in
+46674a41: folds
+3a1c45af: folds
+376529a0: folds
+Hero: folds
+4b3e5e0b: calls 6,691
+96ac8d6c: raises 9,469 to 16,360 and is all-in
+4b3e5e0b: calls 7,987 and is all-in
+Uncalled bet (1,482) returned to 96ac8d6c
+96ac8d6c: shows [Qh Ac]
+6eaaa129: shows [Ad Jc]
+4b3e5e0b: shows [Jd Tc]
+*** FLOP *** [9s 3c 2c]
+*** TURN *** [9s 3c 2c] [3h]
+*** RIVER *** [9s 3c 2c 3h] [3d]
+*** SHOWDOWN ***
+96ac8d6c collected 21,153 from pot
+96ac8d6c collected 15,974 from pot
+*** SUMMARY ***
+Total pot 37,127 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [9s 3c 2c 3h 3d]
+Seat 1: 96ac8d6c (big blind) showed [Qh Ac] and won (37,127) with three of a kind, Threes
+Seat 2: 8e11badf folded before Flop
+Seat 3: 6eaaa129 showed [Ad Jc] and lost with three of a kind, Threes
+Seat 4: 46674a41 folded before Flop
+Seat 5: 3a1c45af folded before Flop
+Seat 6: 376529a0 folded before Flop
+Seat 7: Hero (button) folded before Flop
+Seat 8: 4b3e5e0b (small blind) showed [Jd Tc] and lost with three of a kind, Threes
+
+
+Poker Hand #TM5962722613: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level7(200/400(60)) - 2026/05/17 10:29:05
+Table '75' 8-max Seat #6 is the button
+Seat 1: 96ac8d6c (16,480 in chips)
+Seat 2: 8e11badf (12,971 in chips)
+Seat 3: 6eaaa129 (7,011 in chips)
+Seat 4: 46674a41 (33,370 in chips)
+Seat 5: 3a1c45af (24,987 in chips)
+Seat 6: 376529a0 (25,606 in chips)
+Seat 7: Hero (16,178 in chips)
+Seat 8: 4b3e5e0b (16,198 in chips)
+Hero: posts the ante 60
+376529a0: posts the ante 60
+96ac8d6c: posts the ante 60
+8e11badf: posts the ante 60
+6eaaa129: posts the ante 60
+46674a41: posts the ante 60
+4b3e5e0b: posts the ante 60
+3a1c45af: posts the ante 60
+Hero: posts small blind 200
+4b3e5e0b: posts big blind 400
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 8e11badf 
+Dealt to 6eaaa129 
+Dealt to 46674a41 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [3c Ts]
+Dealt to 4b3e5e0b 
+96ac8d6c: folds
+8e11badf: folds
+6eaaa129: folds
+46674a41: folds
+3a1c45af: folds
+376529a0: raises 800 to 1,200
+Hero: folds
+4b3e5e0b: calls 800
+*** FLOP *** [6s 9s Js]
+4b3e5e0b: checks
+376529a0: bets 1,200
+4b3e5e0b: folds
+Uncalled bet (1,200) returned to 376529a0
+*** SHOWDOWN ***
+376529a0 collected 3,080 from pot
+*** SUMMARY ***
+Total pot 3,080 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [6s 9s Js]
+Seat 1: 96ac8d6c folded before Flop
+Seat 2: 8e11badf folded before Flop
+Seat 3: 6eaaa129 folded before Flop
+Seat 4: 46674a41 folded before Flop
+Seat 5: 3a1c45af folded before Flop
+Seat 6: 376529a0 (button) won (3,080)
+Seat 7: Hero (small blind) folded before Flop
+Seat 8: 4b3e5e0b (big blind) folded on the Flop
+
+
+Poker Hand #TM5962722606: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level7(200/400(60)) - 2026/05/17 10:27:59
+Table '75' 8-max Seat #5 is the button
+Seat 1: 96ac8d6c (16,540 in chips)
+Seat 2: 8e11badf (10,000 in chips)
+Seat 3: 6eaaa129 (7,071 in chips)
+Seat 4: 46674a41 (33,430 in chips)
+Seat 5: 3a1c45af (25,047 in chips)
+Seat 6: 376529a0 (27,417 in chips)
+Seat 7: Hero (17,038 in chips)
+Seat 8: 4b3e5e0b (16,258 in chips)
+Hero: posts the ante 60
+96ac8d6c: posts the ante 60
+376529a0: posts the ante 60
+8e11badf: posts the ante 60
+6eaaa129: posts the ante 60
+46674a41: posts the ante 60
+4b3e5e0b: posts the ante 60
+3a1c45af: posts the ante 60
+376529a0: posts small blind 200
+Hero: posts big blind 400
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 8e11badf 
+Dealt to 6eaaa129 
+Dealt to 46674a41 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [4s As]
+Dealt to 4b3e5e0b 
+4b3e5e0b: folds
+96ac8d6c: folds
+8e11badf: raises 400 to 800
+6eaaa129: folds
+46674a41: folds
+3a1c45af: folds
+376529a0: calls 600
+Hero: calls 400
+*** FLOP *** [9s 4d 7c]
+376529a0: checks
+Hero: checks
+8e11badf: bets 951
+376529a0: calls 951
+Hero: folds
+*** TURN *** [9s 4d 7c] [Td]
+376529a0: checks
+8e11badf: checks
+*** RIVER *** [9s 4d 7c Td] [Qd]
+376529a0: checks
+8e11badf: checks
+376529a0: shows [8d Ac] (Ace high)
+8e11badf: shows [7h 8h] (a pair of Sevens)
+*** SHOWDOWN ***
+8e11badf collected 4,782 from pot
+*** SUMMARY ***
+Total pot 4,782 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [9s 4d 7c Td Qd]
+Seat 1: 96ac8d6c folded before Flop
+Seat 2: 8e11badf showed [7h 8h] and won (4,782) with a pair of Sevens
+Seat 3: 6eaaa129 folded before Flop
+Seat 4: 46674a41 folded before Flop
+Seat 5: 3a1c45af (button) folded before Flop
+Seat 6: 376529a0 (small blind) showed [8d Ac] and lost with Ace high
+Seat 7: Hero (big blind) folded on the Flop
+Seat 8: 4b3e5e0b folded before Flop
+
+
+Poker Hand #TM5962722601: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level7(200/400(60)) - 2026/05/17 10:27:25
+Table '75' 8-max Seat #3 is the button
+Seat 1: 96ac8d6c (16,600 in chips)
+Seat 3: 6eaaa129 (7,131 in chips)
+Seat 5: 3a1c45af (25,307 in chips)
+Seat 6: 376529a0 (27,877 in chips)
+Seat 7: Hero (16,138 in chips)
+Seat 8: 4b3e5e0b (16,318 in chips)
+Hero: posts the ante 60
+96ac8d6c: posts the ante 60
+376529a0: posts the ante 60
+6eaaa129: posts the ante 60
+4b3e5e0b: posts the ante 60
+3a1c45af: posts the ante 60
+3a1c45af: posts small blind 200
+376529a0: posts big blind 400
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 6eaaa129 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [5c 5d]
+Dealt to 4b3e5e0b 
+Hero: raises 400 to 800
+4b3e5e0b: folds
+96ac8d6c: folds
+6eaaa129: folds
+3a1c45af: folds
+376529a0: folds
+Uncalled bet (400) returned to Hero
+*** SHOWDOWN ***
+Hero collected 1,360 from pot
+*** SUMMARY ***
+Total pot 1,360 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: 96ac8d6c folded before Flop
+Seat 3: 6eaaa129 (button) folded before Flop
+Seat 5: 3a1c45af (small blind) folded before Flop
+Seat 6: 376529a0 (big blind) folded before Flop
+Seat 7: Hero collected (1,360)
+Seat 8: 4b3e5e0b folded before Flop
+
+
+Poker Hand #TM5962722591: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level7(200/400(60)) - 2026/05/17 10:26:11
+Table '75' 8-max Seat #2 is the button
+Seat 1: 96ac8d6c (16,660 in chips)
+Seat 2: 8fb7bc2d (6,355 in chips)
+Seat 3: 6eaaa129 (7,391 in chips)
+Seat 4: f603be77 (6,895 in chips)
+Seat 5: 3a1c45af (11,557 in chips)
+Seat 6: 376529a0 (27,937 in chips)
+Seat 7: Hero (16,198 in chips)
+Seat 8: 4b3e5e0b (16,378 in chips)
+Hero: posts the ante 60
+96ac8d6c: posts the ante 60
+376529a0: posts the ante 60
+6eaaa129: posts the ante 60
+8fb7bc2d: posts the ante 60
+4b3e5e0b: posts the ante 60
+f603be77: posts the ante 60
+3a1c45af: posts the ante 60
+6eaaa129: posts small blind 200
+f603be77: posts big blind 400
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 8fb7bc2d 
+Dealt to 6eaaa129 
+Dealt to f603be77 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [Td 8c]
+Dealt to 4b3e5e0b 
+3a1c45af: raises 400 to 800
+376529a0: folds
+Hero: folds
+4b3e5e0b: folds
+96ac8d6c: folds
+8fb7bc2d: raises 5,495 to 6,295 and is all-in
+6eaaa129: folds
+f603be77: raises 540 to 6,835 and is all-in
+3a1c45af: calls 6,035
+f603be77: shows [As 6s]
+3a1c45af: shows [8s Ad]
+8fb7bc2d: shows [Ac 5h]
+*** FLOP *** [9d Ts Qh]
+*** TURN *** [9d Ts Qh] [Jh]
+*** RIVER *** [9d Ts Qh Jh] [6d]
+*** SHOWDOWN ***
+3a1c45af collected 19,565 from pot
+3a1c45af collected 1,080 from pot
+*** SUMMARY ***
+Total pot 20,645 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [9d Ts Qh Jh 6d]
+Seat 1: 96ac8d6c folded before Flop
+Seat 2: 8fb7bc2d (button) showed [Ac 5h] and lost with Ace high
+Seat 3: 6eaaa129 (small blind) folded before Flop
+Seat 4: f603be77 (big blind) showed [As 6s] and lost with a pair of Sixes
+Seat 5: 3a1c45af showed [8s Ad] and won (20,645) with a straight, Queen to Eight
+Seat 6: 376529a0 folded before Flop
+Seat 7: Hero folded before Flop
+Seat 8: 4b3e5e0b folded before Flop
+
+
+Poker Hand #TM5962722581: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level7(200/400(60)) - 2026/05/17 10:25:19
+Table '75' 8-max Seat #1 is the button
+Seat 1: 96ac8d6c (16,720 in chips)
+Seat 2: 8fb7bc2d (7,215 in chips)
+Seat 3: 6eaaa129 (8,251 in chips)
+Seat 4: f603be77 (6,955 in chips)
+Seat 5: 3a1c45af (11,617 in chips)
+Seat 6: 376529a0 (27,997 in chips)
+Seat 7: Hero (13,378 in chips)
+Seat 8: 4b3e5e0b (17,238 in chips)
+Hero: posts the ante 60
+96ac8d6c: posts the ante 60
+376529a0: posts the ante 60
+6eaaa129: posts the ante 60
+8fb7bc2d: posts the ante 60
+4b3e5e0b: posts the ante 60
+f603be77: posts the ante 60
+3a1c45af: posts the ante 60
+8fb7bc2d: posts small blind 200
+6eaaa129: posts big blind 400
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 8fb7bc2d 
+Dealt to 6eaaa129 
+Dealt to f603be77 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [Kh Jd]
+Dealt to 4b3e5e0b 
+f603be77: folds
+3a1c45af: folds
+376529a0: folds
+Hero: raises 400 to 800
+4b3e5e0b: calls 800
+96ac8d6c: folds
+8fb7bc2d: calls 600
+6eaaa129: calls 400
+*** FLOP *** [8c Ts 3d]
+8fb7bc2d: checks
+6eaaa129: checks
+Hero: bets 1,400
+4b3e5e0b: folds
+8fb7bc2d: folds
+6eaaa129: folds
+Uncalled bet (1,400) returned to Hero
+*** SHOWDOWN ***
+Hero collected 3,680 from pot
+*** SUMMARY ***
+Total pot 3,680 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [8c Ts 3d]
+Seat 1: 96ac8d6c (button) folded before Flop
+Seat 2: 8fb7bc2d (small blind) folded on the Flop
+Seat 3: 6eaaa129 (big blind) folded on the Flop
+Seat 4: f603be77 folded before Flop
+Seat 5: 3a1c45af folded before Flop
+Seat 6: 376529a0 folded before Flop
+Seat 7: Hero won (3,680)
+Seat 8: 4b3e5e0b folded on the Flop
+
+
+Poker Hand #TM5962722570: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level6(150/300(45)) - 2026/05/17 10:24:10
+Table '75' 8-max Seat #8 is the button
+Seat 1: 96ac8d6c (16,915 in chips)
+Seat 2: 8fb7bc2d (9,015 in chips)
+Seat 3: 6eaaa129 (8,296 in chips)
+Seat 4: f603be77 (7,000 in chips)
+Seat 5: 3a1c45af (12,262 in chips)
+Seat 6: 376529a0 (28,042 in chips)
+Seat 7: Hero (13,423 in chips)
+Seat 8: 4b3e5e0b (14,418 in chips)
+Hero: posts the ante 45
+376529a0: posts the ante 45
+96ac8d6c: posts the ante 45
+6eaaa129: posts the ante 45
+8fb7bc2d: posts the ante 45
+4b3e5e0b: posts the ante 45
+f603be77: posts the ante 45
+3a1c45af: posts the ante 45
+96ac8d6c: posts small blind 150
+8fb7bc2d: posts big blind 300
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 8fb7bc2d 
+Dealt to 6eaaa129 
+Dealt to f603be77 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [8c Jd]
+Dealt to 4b3e5e0b 
+6eaaa129: folds
+f603be77: folds
+3a1c45af: raises 300 to 600
+376529a0: folds
+Hero: folds
+4b3e5e0b: calls 600
+96ac8d6c: folds
+8fb7bc2d: calls 300
+*** FLOP *** [3c Kh Ac]
+8fb7bc2d: checks
+3a1c45af: checks
+4b3e5e0b: bets 1,155
+8fb7bc2d: calls 1,155
+3a1c45af: folds
+*** TURN *** [3c Kh Ac] [4s]
+8fb7bc2d: checks
+4b3e5e0b: bets 3,465
+8fb7bc2d: folds
+Uncalled bet (3,465) returned to 4b3e5e0b
+*** SHOWDOWN ***
+4b3e5e0b collected 4,620 from pot
+*** SUMMARY ***
+Total pot 4,620 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [3c Kh Ac 4s]
+Seat 1: 96ac8d6c (small blind) folded before Flop
+Seat 2: 8fb7bc2d (big blind) folded on the Turn
+Seat 3: 6eaaa129 folded before Flop
+Seat 4: f603be77 folded before Flop
+Seat 5: 3a1c45af folded on the Flop
+Seat 6: 376529a0 folded before Flop
+Seat 7: Hero folded before Flop
+Seat 8: 4b3e5e0b (button) won (4,620)
+
+
+Poker Hand #TM5962722564: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level6(150/300(45)) - 2026/05/17 10:23:42
+Table '75' 8-max Seat #7 is the button
+Seat 1: 96ac8d6c (17,560 in chips)
+Seat 2: 8fb7bc2d (9,060 in chips)
+Seat 3: 6eaaa129 (8,341 in chips)
+Seat 4: f603be77 (7,045 in chips)
+Seat 5: 3a1c45af (12,307 in chips)
+Seat 6: 376529a0 (26,977 in chips)
+Seat 7: Hero (13,468 in chips)
+Seat 8: 4b3e5e0b (14,613 in chips)
+Hero: posts the ante 45
+376529a0: posts the ante 45
+96ac8d6c: posts the ante 45
+6eaaa129: posts the ante 45
+8fb7bc2d: posts the ante 45
+4b3e5e0b: posts the ante 45
+f603be77: posts the ante 45
+3a1c45af: posts the ante 45
+4b3e5e0b: posts small blind 150
+96ac8d6c: posts big blind 300
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 8fb7bc2d 
+Dealt to 6eaaa129 
+Dealt to f603be77 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [9h Qc]
+Dealt to 4b3e5e0b 
+8fb7bc2d: folds
+6eaaa129: folds
+f603be77: folds
+3a1c45af: folds
+376529a0: raises 300 to 600
+Hero: folds
+4b3e5e0b: folds
+96ac8d6c: calls 300
+*** FLOP *** [8h Ah Td]
+96ac8d6c: checks
+376529a0: bets 300
+96ac8d6c: folds
+Uncalled bet (300) returned to 376529a0
+*** SHOWDOWN ***
+376529a0 collected 1,710 from pot
+*** SUMMARY ***
+Total pot 1,710 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [8h Ah Td]
+Seat 1: 96ac8d6c (big blind) folded on the Flop
+Seat 2: 8fb7bc2d folded before Flop
+Seat 3: 6eaaa129 folded before Flop
+Seat 4: f603be77 folded before Flop
+Seat 5: 3a1c45af folded before Flop
+Seat 6: 376529a0 won (1,710)
+Seat 7: Hero (button) folded before Flop
+Seat 8: 4b3e5e0b (small blind) folded before Flop
+
+
+Poker Hand #TM5962722558: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level6(150/300(45)) - 2026/05/17 10:22:40
+Table '75' 8-max Seat #6 is the button
+Seat 1: 96ac8d6c (17,605 in chips)
+Seat 2: 8fb7bc2d (9,105 in chips)
+Seat 3: 6eaaa129 (7,981 in chips)
+Seat 4: f603be77 (6,685 in chips)
+Seat 5: 3a1c45af (12,352 in chips)
+Seat 6: 376529a0 (27,022 in chips)
+Seat 7: Hero (13,663 in chips)
+Seat 8: 4b3e5e0b (14,958 in chips)
+Hero: posts the ante 45
+376529a0: posts the ante 45
+96ac8d6c: posts the ante 45
+6eaaa129: posts the ante 45
+8fb7bc2d: posts the ante 45
+4b3e5e0b: posts the ante 45
+f603be77: posts the ante 45
+3a1c45af: posts the ante 45
+Hero: posts small blind 150
+4b3e5e0b: posts big blind 300
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 8fb7bc2d 
+Dealt to 6eaaa129 
+Dealt to f603be77 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [9s 6h]
+Dealt to 4b3e5e0b 
+96ac8d6c: folds
+8fb7bc2d: folds
+6eaaa129: raises 330 to 630
+f603be77: raises 1,530 to 2,160
+3a1c45af: folds
+376529a0: folds
+Hero: folds
+4b3e5e0b: folds
+6eaaa129: raises 5,776 to 7,936 and is all-in
+f603be77: calls 4,480 and is all-in
+Uncalled bet (1,296) returned to 6eaaa129
+6eaaa129: shows [2h 2d]
+f603be77: shows [Kd Jc]
+*** FLOP *** [Jh 8s Tc]
+*** TURN *** [Jh 8s Tc] [7c]
+*** RIVER *** [Jh 8s Tc 7c] [9c]
+*** SHOWDOWN ***
+f603be77 collected 7,045 from pot
+6eaaa129 collected 7,045 from pot
+*** SUMMARY ***
+Total pot 14,090 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Jh 8s Tc 7c 9c]
+Seat 1: 96ac8d6c folded before Flop
+Seat 2: 8fb7bc2d folded before Flop
+Seat 3: 6eaaa129 showed [2h 2d] and won (7,045) with a straight, Jack to Seven
+Seat 4: f603be77 showed [Kd Jc] and won (7,045) with a straight, Jack to Seven
+Seat 5: 3a1c45af folded before Flop
+Seat 6: 376529a0 (button) folded before Flop
+Seat 7: Hero (small blind) folded before Flop
+Seat 8: 4b3e5e0b (big blind) folded before Flop
+
+
+Poker Hand #TM5962722546: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level6(150/300(45)) - 2026/05/17 10:21:32
+Table '75' 8-max Seat #5 is the button
+Seat 1: 96ac8d6c (17,650 in chips)
+Seat 2: 8fb7bc2d (9,150 in chips)
+Seat 3: 6eaaa129 (8,026 in chips)
+Seat 4: f603be77 (7,030 in chips)
+Seat 5: 3a1c45af (12,397 in chips)
+Seat 6: 376529a0 (28,567 in chips)
+Seat 7: Hero (11,248 in chips)
+Seat 8: 4b3e5e0b (15,303 in chips)
+Hero: posts the ante 45
+96ac8d6c: posts the ante 45
+376529a0: posts the ante 45
+6eaaa129: posts the ante 45
+8fb7bc2d: posts the ante 45
+4b3e5e0b: posts the ante 45
+f603be77: posts the ante 45
+3a1c45af: posts the ante 45
+376529a0: posts small blind 150
+Hero: posts big blind 300
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 8fb7bc2d 
+Dealt to 6eaaa129 
+Dealt to f603be77 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [5s 2h]
+Dealt to 4b3e5e0b 
+4b3e5e0b: calls 300
+96ac8d6c: folds
+8fb7bc2d: folds
+6eaaa129: folds
+f603be77: calls 300
+3a1c45af: folds
+376529a0: calls 150
+Hero: checks
+*** FLOP *** [2s 3s 5c]
+376529a0: checks
+Hero: checks
+4b3e5e0b: checks
+f603be77: checks
+*** TURN *** [2s 3s 5c] [Jc]
+376529a0: bets 300
+Hero: calls 300
+4b3e5e0b: folds
+f603be77: folds
+*** RIVER *** [2s 3s 5c Jc] [5h]
+376529a0: checks
+Hero: bets 900
+376529a0: calls 900
+Hero: shows [5s 2h] (a full house, Fives full of Twos)
+376529a0: shows [8c 2c] (two pair, Fives and Twos)
+*** SHOWDOWN ***
+Hero collected 3,960 from pot
+*** SUMMARY ***
+Total pot 3,960 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [2s 3s 5c Jc 5h]
+Seat 1: 96ac8d6c folded before Flop
+Seat 2: 8fb7bc2d folded before Flop
+Seat 3: 6eaaa129 folded before Flop
+Seat 4: f603be77 folded on the Turn
+Seat 5: 3a1c45af (button) folded before Flop
+Seat 6: 376529a0 (small blind) showed [8c 2c] and lost with two pair, Fives and Twos
+Seat 7: Hero (big blind) showed [5s 2h] and won (3,960) with a full house, Fives full of Twos
+Seat 8: 4b3e5e0b folded on the Turn
+
+
+Poker Hand #TM5962722538: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level6(150/300(45)) - 2026/05/17 10:20:43
+Table '75' 8-max Seat #4 is the button
+Seat 1: 96ac8d6c (17,695 in chips)
+Seat 2: 8fb7bc2d (9,195 in chips)
+Seat 3: 6eaaa129 (8,071 in chips)
+Seat 4: f603be77 (5,905 in chips)
+Seat 5: 3a1c45af (12,592 in chips)
+Seat 6: 376529a0 (29,272 in chips)
+Seat 7: Hero (11,293 in chips)
+Seat 8: 4b3e5e0b (15,348 in chips)
+Hero: posts the ante 45
+96ac8d6c: posts the ante 45
+376529a0: posts the ante 45
+6eaaa129: posts the ante 45
+8fb7bc2d: posts the ante 45
+4b3e5e0b: posts the ante 45
+f603be77: posts the ante 45
+3a1c45af: posts the ante 45
+3a1c45af: posts small blind 150
+376529a0: posts big blind 300
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 8fb7bc2d 
+Dealt to 6eaaa129 
+Dealt to f603be77 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [4c 9d]
+Dealt to 4b3e5e0b 
+Hero: folds
+4b3e5e0b: folds
+96ac8d6c: folds
+8fb7bc2d: folds
+6eaaa129: folds
+f603be77: raises 360 to 660
+3a1c45af: folds
+376529a0: calls 360
+*** FLOP *** [6c Ah As]
+376529a0: checks
+f603be77: bets 604
+376529a0: folds
+Uncalled bet (604) returned to f603be77
+*** SHOWDOWN ***
+f603be77 collected 1,830 from pot
+*** SUMMARY ***
+Total pot 1,830 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [6c Ah As]
+Seat 1: 96ac8d6c folded before Flop
+Seat 2: 8fb7bc2d folded before Flop
+Seat 3: 6eaaa129 folded before Flop
+Seat 4: f603be77 (button) won (1,830)
+Seat 5: 3a1c45af (small blind) folded before Flop
+Seat 6: 376529a0 (big blind) folded on the Flop
+Seat 7: Hero folded before Flop
+Seat 8: 4b3e5e0b folded before Flop
+
+
+Poker Hand #TM5962722529: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level6(150/300(45)) - 2026/05/17 10:19:45
+Table '75' 8-max Seat #3 is the button
+Seat 1: 96ac8d6c (17,740 in chips)
+Seat 2: 8fb7bc2d (9,240 in chips)
+Seat 3: 6eaaa129 (8,116 in chips)
+Seat 4: f603be77 (6,550 in chips)
+Seat 5: 3a1c45af (12,937 in chips)
+Seat 6: 376529a0 (29,317 in chips)
+Seat 7: Hero (8,248 in chips)
+Seat 8: 4b3e5e0b (17,223 in chips)
+Hero: posts the ante 45
+96ac8d6c: posts the ante 45
+376529a0: posts the ante 45
+6eaaa129: posts the ante 45
+8fb7bc2d: posts the ante 45
+4b3e5e0b: posts the ante 45
+f603be77: posts the ante 45
+3a1c45af: posts the ante 45
+f603be77: posts small blind 150
+3a1c45af: posts big blind 300
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 8fb7bc2d 
+Dealt to 6eaaa129 
+Dealt to f603be77 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [Jh As]
+Dealt to 4b3e5e0b 
+376529a0: folds
+Hero: raises 300 to 600
+4b3e5e0b: calls 600
+96ac8d6c: folds
+8fb7bc2d: folds
+6eaaa129: folds
+f603be77: calls 450
+3a1c45af: folds
+*** FLOP *** [2s Ts 7s]
+f603be77: checks
+Hero: checks
+4b3e5e0b: checks
+*** TURN *** [2s Ts 7s] [4h]
+f603be77: checks
+Hero: checks
+4b3e5e0b: bets 1,230
+f603be77: folds
+Hero: raises 2,370 to 3,600
+4b3e5e0b: folds
+Uncalled bet (2,370) returned to Hero
+*** SHOWDOWN ***
+Hero collected 4,920 from pot
+*** SUMMARY ***
+Total pot 4,920 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [2s Ts 7s 4h]
+Seat 1: 96ac8d6c folded before Flop
+Seat 2: 8fb7bc2d folded before Flop
+Seat 3: 6eaaa129 (button) folded before Flop
+Seat 4: f603be77 (small blind) folded on the Turn
+Seat 5: 3a1c45af (big blind) folded before Flop
+Seat 6: 376529a0 folded before Flop
+Seat 7: Hero won (4,920)
+Seat 8: 4b3e5e0b folded on the Turn
+
+
+Poker Hand #TM5962722524: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level6(150/300(45)) - 2026/05/17 10:19:10
+Table '75' 8-max Seat #2 is the button
+Seat 1: 96ac8d6c (17,785 in chips)
+Seat 2: 8fb7bc2d (9,285 in chips)
+Seat 3: 6eaaa129 (7,501 in chips)
+Seat 4: f603be77 (6,895 in chips)
+Seat 5: 3a1c45af (12,982 in chips)
+Seat 6: 376529a0 (29,362 in chips)
+Seat 7: Hero (8,293 in chips)
+Seat 8: 4b3e5e0b (17,268 in chips)
+Hero: posts the ante 45
+96ac8d6c: posts the ante 45
+376529a0: posts the ante 45
+6eaaa129: posts the ante 45
+8fb7bc2d: posts the ante 45
+4b3e5e0b: posts the ante 45
+f603be77: posts the ante 45
+3a1c45af: posts the ante 45
+6eaaa129: posts small blind 150
+f603be77: posts big blind 300
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 8fb7bc2d 
+Dealt to 6eaaa129 
+Dealt to f603be77 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [Qs 9c]
+Dealt to 4b3e5e0b 
+3a1c45af: folds
+376529a0: folds
+Hero: folds
+4b3e5e0b: folds
+96ac8d6c: folds
+8fb7bc2d: folds
+6eaaa129: raises 7,156 to 7,456 and is all-in
+f603be77: folds
+Uncalled bet (7,156) returned to 6eaaa129
+*** SHOWDOWN ***
+6eaaa129 collected 960 from pot
+*** SUMMARY ***
+Total pot 960 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: 96ac8d6c folded before Flop
+Seat 2: 8fb7bc2d (button) folded before Flop
+Seat 3: 6eaaa129 (small blind) collected (960)
+Seat 4: f603be77 (big blind) folded before Flop
+Seat 5: 3a1c45af folded before Flop
+Seat 6: 376529a0 folded before Flop
+Seat 7: Hero folded before Flop
+Seat 8: 4b3e5e0b folded before Flop
+
+
+Poker Hand #TM5962722513: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level6(150/300(45)) - 2026/05/17 10:17:56
+Table '75' 8-max Seat #1 is the button
+Seat 1: 96ac8d6c (17,830 in chips)
+Seat 2: 8fb7bc2d (9,480 in chips)
+Seat 3: 6eaaa129 (6,436 in chips)
+Seat 4: f603be77 (6,940 in chips)
+Seat 5: 3a1c45af (13,027 in chips)
+Seat 6: 376529a0 (30,007 in chips)
+Seat 7: Hero (8,338 in chips)
+Seat 8: 4b3e5e0b (17,313 in chips)
+Hero: posts the ante 45
+96ac8d6c: posts the ante 45
+376529a0: posts the ante 45
+6eaaa129: posts the ante 45
+8fb7bc2d: posts the ante 45
+4b3e5e0b: posts the ante 45
+f603be77: posts the ante 45
+3a1c45af: posts the ante 45
+8fb7bc2d: posts small blind 150
+6eaaa129: posts big blind 300
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 8fb7bc2d 
+Dealt to 6eaaa129 
+Dealt to f603be77 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [Qh 7s]
+Dealt to 4b3e5e0b 
+f603be77: folds
+3a1c45af: folds
+376529a0: raises 300 to 600
+Hero: folds
+4b3e5e0b: folds
+96ac8d6c: folds
+8fb7bc2d: folds
+6eaaa129: calls 300
+*** FLOP *** [Th Qs 8c]
+6eaaa129: checks
+376529a0: checks
+*** TURN *** [Th Qs 8c] [6c]
+6eaaa129: checks
+376529a0: checks
+*** RIVER *** [Th Qs 8c 6c] [Jc]
+6eaaa129: checks
+376529a0: checks
+6eaaa129: shows [5h 6h] (a pair of Sixes)
+376529a0: shows [2d As] (Ace high)
+*** SHOWDOWN ***
+6eaaa129 collected 1,710 from pot
+*** SUMMARY ***
+Total pot 1,710 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Th Qs 8c 6c Jc]
+Seat 1: 96ac8d6c (button) folded before Flop
+Seat 2: 8fb7bc2d (small blind) folded before Flop
+Seat 3: 6eaaa129 (big blind) showed [5h 6h] and won (1,710) with a pair of Sixes
+Seat 4: f603be77 folded before Flop
+Seat 5: 3a1c45af folded before Flop
+Seat 6: 376529a0 showed [2d As] and lost with Ace high
+Seat 7: Hero folded before Flop
+Seat 8: 4b3e5e0b folded before Flop
+
+
+Poker Hand #TM5962722504: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level6(150/300(45)) - 2026/05/17 10:16:53
+Table '75' 8-max Seat #8 is the button
+Seat 1: 96ac8d6c (8,630 in chips)
+Seat 2: 8fb7bc2d (9,825 in chips)
+Seat 3: 6eaaa129 (6,481 in chips)
+Seat 4: f603be77 (15,570 in chips)
+Seat 5: 3a1c45af (13,072 in chips)
+Seat 6: 376529a0 (30,052 in chips)
+Seat 7: Hero (8,383 in chips)
+Seat 8: 4b3e5e0b (17,358 in chips)
+Hero: posts the ante 45
+376529a0: posts the ante 45
+96ac8d6c: posts the ante 45
+6eaaa129: posts the ante 45
+8fb7bc2d: posts the ante 45
+4b3e5e0b: posts the ante 45
+f603be77: posts the ante 45
+3a1c45af: posts the ante 45
+96ac8d6c: posts small blind 150
+8fb7bc2d: posts big blind 300
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 8fb7bc2d 
+Dealt to 6eaaa129 
+Dealt to f603be77 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [9h 4h]
+Dealt to 4b3e5e0b 
+6eaaa129: folds
+f603be77: raises 360 to 660
+3a1c45af: folds
+376529a0: folds
+Hero: folds
+4b3e5e0b: folds
+96ac8d6c: raises 1,485 to 2,145
+8fb7bc2d: folds
+f603be77: raises 13,380 to 15,525 and is all-in
+96ac8d6c: calls 6,440 and is all-in
+Uncalled bet (6,940) returned to f603be77
+f603be77: shows [Ac Qd]
+96ac8d6c: shows [Qs Qh]
+*** FLOP *** [7h 5s 9s]
+*** TURN *** [7h 5s 9s] [2c]
+*** RIVER *** [7h 5s 9s 2c] [9d]
+*** SHOWDOWN ***
+96ac8d6c collected 17,830 from pot
+*** SUMMARY ***
+Total pot 17,830 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [7h 5s 9s 2c 9d]
+Seat 1: 96ac8d6c (small blind) showed [Qs Qh] and won (17,830) with two pair, Queens and Nines
+Seat 2: 8fb7bc2d (big blind) folded before Flop
+Seat 3: 6eaaa129 folded before Flop
+Seat 4: f603be77 showed [Ac Qd] and lost with a pair of Nines
+Seat 5: 3a1c45af folded before Flop
+Seat 6: 376529a0 folded before Flop
+Seat 7: Hero folded before Flop
+Seat 8: 4b3e5e0b (button) folded before Flop
+
+
+Poker Hand #TM5962722495: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level5(125/250(35)) - 2026/05/17 10:15:49
+Table '75' 8-max Seat #7 is the button
+Seat 1: 96ac8d6c (9,540 in chips)
+Seat 2: 8fb7bc2d (9,860 in chips)
+Seat 3: 6eaaa129 (6,516 in chips)
+Seat 4: f603be77 (15,605 in chips)
+Seat 5: 3a1c45af (13,107 in chips)
+Seat 6: 376529a0 (30,087 in chips)
+Seat 7: Hero (7,138 in chips)
+Seat 8: 4b3e5e0b (17,518 in chips)
+Hero: posts the ante 35
+376529a0: posts the ante 35
+96ac8d6c: posts the ante 35
+6eaaa129: posts the ante 35
+8fb7bc2d: posts the ante 35
+4b3e5e0b: posts the ante 35
+f603be77: posts the ante 35
+3a1c45af: posts the ante 35
+4b3e5e0b: posts small blind 125
+96ac8d6c: posts big blind 250
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 8fb7bc2d 
+Dealt to 6eaaa129 
+Dealt to f603be77 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [9d Jc]
+Dealt to 4b3e5e0b 
+8fb7bc2d: folds
+6eaaa129: folds
+f603be77: folds
+3a1c45af: folds
+376529a0: folds
+Hero: raises 250 to 500
+4b3e5e0b: folds
+96ac8d6c: calls 250
+*** FLOP *** [Ac 6d 7h]
+96ac8d6c: checks
+Hero: checks
+*** TURN *** [Ac 6d 7h] [Jd]
+96ac8d6c: checks
+Hero: bets 375
+96ac8d6c: calls 375
+*** RIVER *** [Ac 6d 7h Jd] [6h]
+96ac8d6c: checks
+Hero: checks
+96ac8d6c: shows [Qd 7d] (two pair, Sevens and Sixes)
+Hero: shows [9d Jc] (two pair, Jacks and Sixes)
+*** SHOWDOWN ***
+Hero collected 2,155 from pot
+*** SUMMARY ***
+Total pot 2,155 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Ac 6d 7h Jd 6h]
+Seat 1: 96ac8d6c (big blind) showed [Qd 7d] and lost with two pair, Sevens and Sixes
+Seat 2: 8fb7bc2d folded before Flop
+Seat 3: 6eaaa129 folded before Flop
+Seat 4: f603be77 folded before Flop
+Seat 5: 3a1c45af folded before Flop
+Seat 6: 376529a0 folded before Flop
+Seat 7: Hero (button) showed [9d Jc] and won (2,155) with two pair, Jacks and Sixes
+Seat 8: 4b3e5e0b (small blind) folded before Flop
+
+
+Poker Hand #TM5962722488: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level5(125/250(35)) - 2026/05/17 10:14:58
+Table '75' 8-max Seat #6 is the button
+Seat 1: 96ac8d6c (9,575 in chips)
+Seat 2: 8fb7bc2d (9,895 in chips)
+Seat 3: 6eaaa129 (6,551 in chips)
+Seat 4: f603be77 (15,640 in chips)
+Seat 5: 3a1c45af (13,642 in chips)
+Seat 6: 376529a0 (31,575 in chips)
+Seat 7: Hero (7,298 in chips)
+Seat 8: 4b3e5e0b (15,195 in chips)
+Hero: posts the ante 35
+376529a0: posts the ante 35
+96ac8d6c: posts the ante 35
+6eaaa129: posts the ante 35
+8fb7bc2d: posts the ante 35
+4b3e5e0b: posts the ante 35
+f603be77: posts the ante 35
+3a1c45af: posts the ante 35
+Hero: posts small blind 125
+4b3e5e0b: posts big blind 250
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 8fb7bc2d 
+Dealt to 6eaaa129 
+Dealt to f603be77 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [4c 6h]
+Dealt to 4b3e5e0b 
+96ac8d6c: folds
+8fb7bc2d: folds
+6eaaa129: folds
+f603be77: folds
+3a1c45af: raises 250 to 500
+376529a0: calls 500
+Hero: folds
+4b3e5e0b: calls 250
+*** FLOP *** [3h Tc 2d]
+4b3e5e0b: bets 953
+3a1c45af: folds
+376529a0: calls 953
+*** TURN *** [3h Tc 2d] [Kh]
+4b3e5e0b: bets 2,859
+376529a0: folds
+Uncalled bet (2,859) returned to 4b3e5e0b
+*** SHOWDOWN ***
+4b3e5e0b collected 3,811 from pot
+*** SUMMARY ***
+Total pot 3,811 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [3h Tc 2d Kh]
+Seat 1: 96ac8d6c folded before Flop
+Seat 2: 8fb7bc2d folded before Flop
+Seat 3: 6eaaa129 folded before Flop
+Seat 4: f603be77 folded before Flop
+Seat 5: 3a1c45af folded on the Flop
+Seat 6: 376529a0 (button) folded on the Turn
+Seat 7: Hero (small blind) folded before Flop
+Seat 8: 4b3e5e0b (big blind) won (3,811)
+
+
+Poker Hand #TM5962722481: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level5(125/250(35)) - 2026/05/17 10:13:57
+Table '75' 8-max Seat #5 is the button
+Seat 1: 96ac8d6c (9,610 in chips)
+Seat 2: 8fb7bc2d (9,930 in chips)
+Seat 3: 6eaaa129 (7,361 in chips)
+Seat 4: f603be77 (15,675 in chips)
+Seat 5: 3a1c45af (13,677 in chips)
+Seat 6: 376529a0 (30,305 in chips)
+Seat 7: Hero (7,583 in chips)
+Seat 8: 4b3e5e0b (15,230 in chips)
+Hero: posts the ante 35
+96ac8d6c: posts the ante 35
+376529a0: posts the ante 35
+6eaaa129: posts the ante 35
+8fb7bc2d: posts the ante 35
+4b3e5e0b: posts the ante 35
+f603be77: posts the ante 35
+3a1c45af: posts the ante 35
+376529a0: posts small blind 125
+Hero: posts big blind 250
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 8fb7bc2d 
+Dealt to 6eaaa129 
+Dealt to f603be77 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [5h 2d]
+Dealt to 4b3e5e0b 
+4b3e5e0b: folds
+96ac8d6c: folds
+8fb7bc2d: folds
+6eaaa129: raises 275 to 525
+f603be77: folds
+3a1c45af: folds
+376529a0: calls 400
+Hero: folds
+*** FLOP *** [Ad 8s Ks]
+376529a0: checks
+6eaaa129: checks
+*** TURN *** [Ad 8s Ks] [6c]
+376529a0: bets 250
+6eaaa129: calls 250
+*** RIVER *** [Ad 8s Ks 6c] [6d]
+376529a0: bets 750
+6eaaa129: folds
+Uncalled bet (750) returned to 376529a0
+*** SHOWDOWN ***
+376529a0 collected 2,080 from pot
+*** SUMMARY ***
+Total pot 2,080 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Ad 8s Ks 6c 6d]
+Seat 1: 96ac8d6c folded before Flop
+Seat 2: 8fb7bc2d folded before Flop
+Seat 3: 6eaaa129 folded on the River
+Seat 4: f603be77 folded before Flop
+Seat 5: 3a1c45af (button) folded before Flop
+Seat 6: 376529a0 (small blind) won (2,080)
+Seat 7: Hero (big blind) folded before Flop
+Seat 8: 4b3e5e0b folded before Flop
+
+
+Poker Hand #TM5962722476: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level5(125/250(35)) - 2026/05/17 10:13:27
+Table '75' 8-max Seat #4 is the button
+Seat 1: 96ac8d6c (9,645 in chips)
+Seat 2: 8fb7bc2d (9,965 in chips)
+Seat 3: 6eaaa129 (7,396 in chips)
+Seat 4: f603be77 (15,710 in chips)
+Seat 5: 3a1c45af (13,182 in chips)
+Seat 6: 376529a0 (30,590 in chips)
+Seat 7: Hero (7,618 in chips)
+Seat 8: 4b3e5e0b (15,265 in chips)
+Hero: posts the ante 35
+96ac8d6c: posts the ante 35
+376529a0: posts the ante 35
+6eaaa129: posts the ante 35
+8fb7bc2d: posts the ante 35
+4b3e5e0b: posts the ante 35
+f603be77: posts the ante 35
+3a1c45af: posts the ante 35
+3a1c45af: posts small blind 125
+376529a0: posts big blind 250
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 8fb7bc2d 
+Dealt to 6eaaa129 
+Dealt to f603be77 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [5d Jc]
+Dealt to 4b3e5e0b 
+Hero: folds
+4b3e5e0b: folds
+96ac8d6c: folds
+8fb7bc2d: folds
+6eaaa129: folds
+f603be77: folds
+3a1c45af: raises 250 to 500
+376529a0: folds
+Uncalled bet (250) returned to 3a1c45af
+*** SHOWDOWN ***
+3a1c45af collected 780 from pot
+*** SUMMARY ***
+Total pot 780 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: 96ac8d6c folded before Flop
+Seat 2: 8fb7bc2d folded before Flop
+Seat 3: 6eaaa129 folded before Flop
+Seat 4: f603be77 (button) folded before Flop
+Seat 5: 3a1c45af (small blind) collected (780)
+Seat 6: 376529a0 (big blind) folded before Flop
+Seat 7: Hero folded before Flop
+Seat 8: 4b3e5e0b folded before Flop
+
+
+Poker Hand #TM5962722473: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level5(125/250(35)) - 2026/05/17 10:13:07
+Table '75' 8-max Seat #3 is the button
+Seat 1: 96ac8d6c (9,680 in chips)
+Seat 2: 8fb7bc2d (10,000 in chips)
+Seat 3: 6eaaa129 (7,431 in chips)
+Seat 4: f603be77 (15,870 in chips)
+Seat 5: 3a1c45af (12,812 in chips)
+Seat 6: 376529a0 (30,625 in chips)
+Seat 7: Hero (7,653 in chips)
+Seat 8: 4b3e5e0b (15,300 in chips)
+Hero: posts the ante 35
+96ac8d6c: posts the ante 35
+376529a0: posts the ante 35
+6eaaa129: posts the ante 35
+8fb7bc2d: posts the ante 35
+4b3e5e0b: posts the ante 35
+f603be77: posts the ante 35
+3a1c45af: posts the ante 35
+f603be77: posts small blind 125
+3a1c45af: posts big blind 250
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 8fb7bc2d 
+Dealt to 6eaaa129 
+Dealt to f603be77 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [4c Tc]
+Dealt to 4b3e5e0b 
+376529a0: folds
+Hero: folds
+4b3e5e0b: folds
+96ac8d6c: folds
+8fb7bc2d: folds
+6eaaa129: folds
+f603be77: folds
+Uncalled bet (125) returned to 3a1c45af
+*** SHOWDOWN ***
+3a1c45af collected 530 from pot
+*** SUMMARY ***
+Total pot 530 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: 96ac8d6c folded before Flop
+Seat 2: 8fb7bc2d folded before Flop
+Seat 3: 6eaaa129 (button) folded before Flop
+Seat 4: f603be77 (small blind) folded before Flop
+Seat 5: 3a1c45af (big blind) collected (530)
+Seat 6: 376529a0 folded before Flop
+Seat 7: Hero folded before Flop
+Seat 8: 4b3e5e0b folded before Flop
+
+
+Poker Hand #TM5962722468: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level5(125/250(35)) - 2026/05/17 10:12:31
+Table '75' 8-max Seat #1 is the button
+Seat 1: 96ac8d6c (9,715 in chips)
+Seat 3: 6eaaa129 (7,591 in chips)
+Seat 4: f603be77 (15,285 in chips)
+Seat 5: 3a1c45af (12,847 in chips)
+Seat 6: 376529a0 (30,910 in chips)
+Seat 7: Hero (7,688 in chips)
+Seat 8: 4b3e5e0b (15,335 in chips)
+Hero: posts the ante 35
+96ac8d6c: posts the ante 35
+376529a0: posts the ante 35
+6eaaa129: posts the ante 35
+4b3e5e0b: posts the ante 35
+f603be77: posts the ante 35
+3a1c45af: posts the ante 35
+6eaaa129: posts small blind 125
+f603be77: posts big blind 250
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 6eaaa129 
+Dealt to f603be77 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [8d 2s]
+Dealt to 4b3e5e0b 
+3a1c45af: folds
+376529a0: calls 250
+Hero: folds
+4b3e5e0b: folds
+96ac8d6c: folds
+6eaaa129: folds
+f603be77: checks
+*** FLOP *** [7s 5s 4s]
+f603be77: checks
+376529a0: checks
+*** TURN *** [7s 5s 4s] [4h]
+f603be77: bets 250
+376529a0: folds
+Uncalled bet (250) returned to f603be77
+*** SHOWDOWN ***
+f603be77 collected 870 from pot
+*** SUMMARY ***
+Total pot 870 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [7s 5s 4s 4h]
+Seat 1: 96ac8d6c (button) folded before Flop
+Seat 3: 6eaaa129 (small blind) folded before Flop
+Seat 4: f603be77 (big blind) won (870)
+Seat 5: 3a1c45af folded before Flop
+Seat 6: 376529a0 folded on the Turn
+Seat 7: Hero folded before Flop
+Seat 8: 4b3e5e0b folded before Flop
+
+
+Poker Hand #TM5962722462: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level5(125/250(35)) - 2026/05/17 10:11:51
+Table '75' 8-max Seat #8 is the button
+Seat 1: 96ac8d6c (10,000 in chips)
+Seat 3: 6eaaa129 (7,876 in chips)
+Seat 4: f603be77 (15,320 in chips)
+Seat 5: 3a1c45af (12,882 in chips)
+Seat 6: 376529a0 (30,200 in chips)
+Seat 7: Hero (7,723 in chips)
+Seat 8: 4b3e5e0b (15,370 in chips)
+Hero: posts the ante 35
+376529a0: posts the ante 35
+96ac8d6c: posts the ante 35
+6eaaa129: posts the ante 35
+4b3e5e0b: posts the ante 35
+f603be77: posts the ante 35
+3a1c45af: posts the ante 35
+96ac8d6c: posts small blind 125
+6eaaa129: posts big blind 250
+*** HOLE CARDS ***
+Dealt to 96ac8d6c 
+Dealt to 6eaaa129 
+Dealt to f603be77 
+Dealt to 3a1c45af 
+Dealt to 376529a0 
+Dealt to Hero [Qs 7h]
+Dealt to 4b3e5e0b 
+f603be77: folds
+3a1c45af: folds
+376529a0: calls 250
+Hero: folds
+4b3e5e0b: folds
+96ac8d6c: calls 125
+6eaaa129: checks
+*** FLOP *** [6s 6h 4s]
+96ac8d6c: checks
+6eaaa129: checks
+376529a0: checks
+*** TURN *** [6s 6h 4s] [Th]
+96ac8d6c: checks
+6eaaa129: checks
+376529a0: checks
+*** RIVER *** [6s 6h 4s Th] [5h]
+96ac8d6c: checks
+6eaaa129: checks
+376529a0: bets 250
+96ac8d6c: folds
+6eaaa129: folds
+Uncalled bet (250) returned to 376529a0
+*** SHOWDOWN ***
+376529a0 collected 995 from pot
+*** SUMMARY ***
+Total pot 995 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [6s 6h 4s Th 5h]
+Seat 1: 96ac8d6c (small blind) folded on the River
+Seat 3: 6eaaa129 (big blind) folded on the River
+Seat 4: f603be77 folded before Flop
+Seat 5: 3a1c45af folded before Flop
+Seat 6: 376529a0 won (995)
+Seat 7: Hero folded before Flop
+Seat 8: 4b3e5e0b (button) folded before Flop
+
+
+Poker Hand #TM5962533977: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level5(125/250(35)) - 2026/05/17 10:11:05
+Table '21' 8-max Seat #2 is the button
+Seat 1: 2d3ec33e (10,000 in chips)
+Seat 2: 1d64f98d (11,048 in chips)
+Seat 3: 1c0a26f5 (20,152 in chips)
+Seat 4: 4f9c431e (30,188 in chips)
+Seat 5: 9cdc49bf (9,965 in chips)
+Seat 6: 7611de8c (8,130 in chips)
+Seat 7: d75e2967 (12,696 in chips)
+Seat 8: Hero (7,758 in chips)
+9cdc49bf: posts the ante 35
+1c0a26f5: posts the ante 35
+Hero: posts the ante 35
+d75e2967: posts the ante 35
+2d3ec33e: posts the ante 35
+1d64f98d: posts the ante 35
+7611de8c: posts the ante 35
+4f9c431e: posts the ante 35
+1c0a26f5: posts small blind 125
+4f9c431e: posts big blind 250
+*** HOLE CARDS ***
+Dealt to 2d3ec33e 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to 9cdc49bf 
+Dealt to 7611de8c 
+Dealt to d75e2967 
+Dealt to Hero [5h 6s]
+9cdc49bf: folds
+7611de8c: raises 250 to 500
+d75e2967: folds
+Hero: folds
+2d3ec33e: folds
+1d64f98d: folds
+1c0a26f5: folds
+4f9c431e: calls 250
+*** FLOP *** [8h 5c Jd]
+4f9c431e: checks
+7611de8c: bets 562
+4f9c431e: calls 562
+*** TURN *** [8h 5c Jd] [4c]
+4f9c431e: checks
+7611de8c: bets 1,012
+4f9c431e: folds
+Uncalled bet (1,012) returned to 7611de8c
+*** SHOWDOWN ***
+7611de8c collected 2,529 from pot
+*** SUMMARY ***
+Total pot 2,529 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [8h 5c Jd 4c]
+Seat 1: 2d3ec33e folded before Flop
+Seat 2: 1d64f98d (button) folded before Flop
+Seat 3: 1c0a26f5 (small blind) folded before Flop
+Seat 4: 4f9c431e (big blind) folded on the Turn
+Seat 5: 9cdc49bf folded before Flop
+Seat 6: 7611de8c won (2,529)
+Seat 7: d75e2967 folded before Flop
+Seat 8: Hero folded before Flop
+
+
+Poker Hand #TM5962533972: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level5(125/250(35)) - 2026/05/17 10:10:07
+Table '21' 8-max Seat #8 is the button
+Seat 1: 7d6e2e2d (3,315 in chips)
+Seat 2: 1d64f98d (7,523 in chips)
+Seat 3: 1c0a26f5 (20,187 in chips)
+Seat 4: 4f9c431e (30,223 in chips)
+Seat 5: 9cdc49bf (10,000 in chips)
+Seat 6: 7611de8c (8,165 in chips)
+Seat 7: d75e2967 (12,731 in chips)
+Seat 8: Hero (7,793 in chips)
+9cdc49bf: posts the ante 35
+1c0a26f5: posts the ante 35
+Hero: posts the ante 35
+d75e2967: posts the ante 35
+7d6e2e2d: posts the ante 35
+1d64f98d: posts the ante 35
+7611de8c: posts the ante 35
+4f9c431e: posts the ante 35
+7d6e2e2d: posts small blind 125
+1d64f98d: posts big blind 250
+*** HOLE CARDS ***
+Dealt to 7d6e2e2d 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to 9cdc49bf 
+Dealt to 7611de8c 
+Dealt to d75e2967 
+Dealt to Hero [7c 2d]
+1c0a26f5: folds
+4f9c431e: folds
+9cdc49bf: folds
+7611de8c: folds
+d75e2967: folds
+Hero: folds
+7d6e2e2d: raises 3,030 to 3,280 and is all-in
+1d64f98d: calls 3,030
+7d6e2e2d: shows [8h Ac]
+1d64f98d: shows [Ad Qh]
+*** FLOP *** [Th 3c 7d]
+*** TURN *** [Th 3c 7d] [3h]
+*** RIVER *** [Th 3c 7d 3h] [2s]
+*** SHOWDOWN ***
+1d64f98d collected 6,840 from pot
+*** SUMMARY ***
+Total pot 6,840 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Th 3c 7d 3h 2s]
+Seat 1: 7d6e2e2d (small blind) showed [8h Ac] and lost with a pair of Threes
+Seat 2: 1d64f98d (big blind) showed [Ad Qh] and won (6,840) with a pair of Threes
+Seat 3: 1c0a26f5 folded before Flop
+Seat 4: 4f9c431e folded before Flop
+Seat 5: 9cdc49bf folded before Flop
+Seat 6: 7611de8c folded before Flop
+Seat 7: d75e2967 folded before Flop
+Seat 8: Hero (button) folded before Flop
+
+
+Poker Hand #TM5962533966: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level5(125/250(35)) - 2026/05/17 10:09:40
+Table '21' 8-max Seat #7 is the button
+Seat 1: 7d6e2e2d (3,600 in chips)
+Seat 2: 1d64f98d (7,558 in chips)
+Seat 3: 1c0a26f5 (20,222 in chips)
+Seat 4: 4f9c431e (30,258 in chips)
+Seat 6: 7611de8c (8,200 in chips)
+Seat 7: d75e2967 (12,146 in chips)
+Seat 8: Hero (7,953 in chips)
+1c0a26f5: posts the ante 35
+Hero: posts the ante 35
+d75e2967: posts the ante 35
+7d6e2e2d: posts the ante 35
+1d64f98d: posts the ante 35
+7611de8c: posts the ante 35
+4f9c431e: posts the ante 35
+Hero: posts small blind 125
+7d6e2e2d: posts big blind 250
+*** HOLE CARDS ***
+Dealt to 7d6e2e2d 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to 7611de8c 
+Dealt to d75e2967 
+Dealt to Hero [4s Kh]
+1d64f98d: folds
+1c0a26f5: folds
+4f9c431e: folds
+7611de8c: folds
+d75e2967: raises 375 to 625
+Hero: folds
+7d6e2e2d: folds
+Uncalled bet (375) returned to d75e2967
+*** SHOWDOWN ***
+d75e2967 collected 870 from pot
+*** SUMMARY ***
+Total pot 870 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: 7d6e2e2d (big blind) folded before Flop
+Seat 2: 1d64f98d folded before Flop
+Seat 3: 1c0a26f5 folded before Flop
+Seat 4: 4f9c431e folded before Flop
+Seat 6: 7611de8c folded before Flop
+Seat 7: d75e2967 (button) collected (870)
+Seat 8: Hero (small blind) folded before Flop
+
+
+Poker Hand #TM5962533959: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level4(100/200(30)) - 2026/05/17 10:08:40
+Table '21' 8-max Seat #6 is the button
+Seat 1: 7d6e2e2d (11,350 in chips)
+Seat 2: 1d64f98d (7,588 in chips)
+Seat 3: 1c0a26f5 (7,750 in chips)
+Seat 4: 4f9c431e (30,288 in chips)
+Seat 5: 19b79a60 (4,272 in chips)
+Seat 6: 7611de8c (8,230 in chips)
+Seat 7: d75e2967 (12,276 in chips)
+Seat 8: Hero (8,183 in chips)
+1c0a26f5: posts the ante 30
+Hero: posts the ante 30
+d75e2967: posts the ante 30
+7d6e2e2d: posts the ante 30
+19b79a60: posts the ante 30
+1d64f98d: posts the ante 30
+7611de8c: posts the ante 30
+4f9c431e: posts the ante 30
+d75e2967: posts small blind 100
+Hero: posts big blind 200
+*** HOLE CARDS ***
+Dealt to 7d6e2e2d 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to 19b79a60 
+Dealt to 7611de8c 
+Dealt to d75e2967 
+Dealt to Hero [Qc 2s]
+7d6e2e2d: raises 200 to 400
+1d64f98d: folds
+1c0a26f5: calls 400
+4f9c431e: folds
+19b79a60: raises 3,842 to 4,242 and is all-in
+7611de8c: folds
+d75e2967: folds
+Hero: folds
+7d6e2e2d: raises 7,078 to 11,320 and is all-in
+1c0a26f5: calls 7,320 and is all-in
+Uncalled bet (3,600) returned to 7d6e2e2d
+7d6e2e2d: shows [7h 7c]
+1c0a26f5: shows [Js Ks]
+19b79a60: shows [9s 8d]
+*** FLOP *** [Jd 4s 6c]
+*** TURN *** [Jd 4s 6c] [Qd]
+*** RIVER *** [Jd 4s 6c Qd] [5s]
+*** SHOWDOWN ***
+1c0a26f5 collected 13,266 from pot
+1c0a26f5 collected 6,956 from pot
+*** SUMMARY ***
+Total pot 20,222 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Jd 4s 6c Qd 5s]
+Seat 1: 7d6e2e2d showed [7h 7c] and lost with a pair of Sevens
+Seat 2: 1d64f98d folded before Flop
+Seat 3: 1c0a26f5 showed [Js Ks] and won (20,222) with a pair of Jacks
+Seat 4: 4f9c431e folded before Flop
+Seat 5: 19b79a60 showed [9s 8d] and lost with Queen high
+Seat 6: 7611de8c (button) folded before Flop
+Seat 7: d75e2967 (small blind) folded before Flop
+Seat 8: Hero (big blind) folded before Flop
+
+
+Poker Hand #TM5962533948: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level4(100/200(30)) - 2026/05/17 10:07:16
+Table '21' 8-max Seat #5 is the button
+Seat 1: 7d6e2e2d (11,380 in chips)
+Seat 2: 1d64f98d (7,618 in chips)
+Seat 3: 1c0a26f5 (7,780 in chips)
+Seat 4: 4f9c431e (14,904 in chips)
+Seat 5: 19b79a60 (19,176 in chips)
+Seat 6: 7611de8c (8,360 in chips)
+Seat 7: d75e2967 (12,506 in chips)
+Seat 8: Hero (8,213 in chips)
+1c0a26f5: posts the ante 30
+Hero: posts the ante 30
+d75e2967: posts the ante 30
+7d6e2e2d: posts the ante 30
+19b79a60: posts the ante 30
+1d64f98d: posts the ante 30
+7611de8c: posts the ante 30
+4f9c431e: posts the ante 30
+7611de8c: posts small blind 100
+d75e2967: posts big blind 200
+*** HOLE CARDS ***
+Dealt to 7d6e2e2d 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to 19b79a60 
+Dealt to 7611de8c 
+Dealt to d75e2967 
+Dealt to Hero [3s 4h]
+Hero: folds
+7d6e2e2d: folds
+1d64f98d: folds
+1c0a26f5: folds
+4f9c431e: raises 200 to 400
+19b79a60: raises 1,005 to 1,405
+7611de8c: folds
+d75e2967: folds
+4f9c431e: calls 1,005
+*** FLOP *** [4c 9d Qs]
+4f9c431e: checks
+19b79a60: bets 1,675
+4f9c431e: calls 1,675
+*** TURN *** [4c 9d Qs] [7h]
+4f9c431e: checks
+19b79a60: bets 2,211
+4f9c431e: calls 2,211
+*** RIVER *** [4c 9d Qs 7h] [Ts]
+4f9c431e: checks
+19b79a60: bets 11,122
+4f9c431e: calls 9,583 and is all-in
+Uncalled bet (1,539) returned to 19b79a60
+19b79a60: shows [As 8h] (Ace high)
+4f9c431e: shows [7s 6s] (a pair of Sevens)
+*** SHOWDOWN ***
+4f9c431e collected 30,288 from pot
+*** SUMMARY ***
+Total pot 30,288 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [4c 9d Qs 7h Ts]
+Seat 1: 7d6e2e2d folded before Flop
+Seat 2: 1d64f98d folded before Flop
+Seat 3: 1c0a26f5 folded before Flop
+Seat 4: 4f9c431e showed [7s 6s] and won (30,288) with a pair of Sevens
+Seat 5: 19b79a60 (button) showed [As 8h] and lost with Ace high
+Seat 6: 7611de8c (small blind) folded before Flop
+Seat 7: d75e2967 (big blind) folded before Flop
+Seat 8: Hero folded before Flop
+
+
+Poker Hand #TM5962533943: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level4(100/200(30)) - 2026/05/17 10:06:39
+Table '21' 8-max Seat #4 is the button
+Seat 1: 7d6e2e2d (11,610 in chips)
+Seat 2: 1d64f98d (6,908 in chips)
+Seat 3: 1c0a26f5 (7,810 in chips)
+Seat 4: 4f9c431e (14,934 in chips)
+Seat 5: 19b79a60 (19,306 in chips)
+Seat 6: 7611de8c (8,590 in chips)
+Seat 7: d75e2967 (12,536 in chips)
+Seat 8: Hero (8,243 in chips)
+1c0a26f5: posts the ante 30
+Hero: posts the ante 30
+d75e2967: posts the ante 30
+7d6e2e2d: posts the ante 30
+1d64f98d: posts the ante 30
+19b79a60: posts the ante 30
+7611de8c: posts the ante 30
+4f9c431e: posts the ante 30
+19b79a60: posts small blind 100
+7611de8c: posts big blind 200
+*** HOLE CARDS ***
+Dealt to 7d6e2e2d 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to 19b79a60 
+Dealt to 7611de8c 
+Dealt to d75e2967 
+Dealt to Hero [2h 9d]
+d75e2967: folds
+Hero: folds
+7d6e2e2d: calls 200
+1d64f98d: raises 621 to 821
+1c0a26f5: folds
+4f9c431e: folds
+19b79a60: folds
+7611de8c: folds
+7d6e2e2d: folds
+Uncalled bet (621) returned to 1d64f98d
+*** SHOWDOWN ***
+1d64f98d collected 940 from pot
+*** SUMMARY ***
+Total pot 940 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: 7d6e2e2d folded before Flop
+Seat 2: 1d64f98d collected (940)
+Seat 3: 1c0a26f5 folded before Flop
+Seat 4: 4f9c431e (button) folded before Flop
+Seat 5: 19b79a60 (small blind) folded before Flop
+Seat 6: 7611de8c (big blind) folded before Flop
+Seat 7: d75e2967 folded before Flop
+Seat 8: Hero folded before Flop
+
+
+Poker Hand #TM5962533938: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level4(100/200(30)) - 2026/05/17 10:06:00
+Table '21' 8-max Seat #3 is the button
+Seat 1: 7d6e2e2d (11,640 in chips)
+Seat 2: 1d64f98d (6,938 in chips)
+Seat 3: 1c0a26f5 (8,240 in chips)
+Seat 4: 4f9c431e (14,124 in chips)
+Seat 5: 19b79a60 (19,536 in chips)
+Seat 6: 7611de8c (8,620 in chips)
+Seat 7: d75e2967 (12,566 in chips)
+Seat 8: Hero (8,273 in chips)
+1c0a26f5: posts the ante 30
+Hero: posts the ante 30
+d75e2967: posts the ante 30
+7d6e2e2d: posts the ante 30
+1d64f98d: posts the ante 30
+19b79a60: posts the ante 30
+7611de8c: posts the ante 30
+4f9c431e: posts the ante 30
+4f9c431e: posts small blind 100
+19b79a60: posts big blind 200
+*** HOLE CARDS ***
+Dealt to 7d6e2e2d 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to 19b79a60 
+Dealt to 7611de8c 
+Dealt to d75e2967 
+Dealt to Hero [4h Ad]
+7611de8c: folds
+d75e2967: folds
+Hero: folds
+7d6e2e2d: folds
+1d64f98d: folds
+1c0a26f5: raises 200 to 400
+4f9c431e: raises 800 to 1,200
+19b79a60: folds
+1c0a26f5: folds
+Uncalled bet (800) returned to 4f9c431e
+*** SHOWDOWN ***
+4f9c431e collected 1,240 from pot
+*** SUMMARY ***
+Total pot 1,240 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: 7d6e2e2d folded before Flop
+Seat 2: 1d64f98d folded before Flop
+Seat 3: 1c0a26f5 (button) folded before Flop
+Seat 4: 4f9c431e (small blind) collected (1,240)
+Seat 5: 19b79a60 (big blind) folded before Flop
+Seat 6: 7611de8c folded before Flop
+Seat 7: d75e2967 folded before Flop
+Seat 8: Hero folded before Flop
+
+
+Poker Hand #TM5962533933: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level4(100/200(30)) - 2026/05/17 10:05:28
+Table '21' 8-max Seat #2 is the button
+Seat 1: 7d6e2e2d (11,670 in chips)
+Seat 2: 1d64f98d (6,968 in chips)
+Seat 3: 1c0a26f5 (8,370 in chips)
+Seat 4: 4f9c431e (13,814 in chips)
+Seat 5: 19b79a60 (19,566 in chips)
+Seat 6: 7611de8c (8,650 in chips)
+Seat 7: d75e2967 (12,596 in chips)
+Seat 8: Hero (8,303 in chips)
+1c0a26f5: posts the ante 30
+Hero: posts the ante 30
+d75e2967: posts the ante 30
+7d6e2e2d: posts the ante 30
+1d64f98d: posts the ante 30
+19b79a60: posts the ante 30
+7611de8c: posts the ante 30
+4f9c431e: posts the ante 30
+1c0a26f5: posts small blind 100
+4f9c431e: posts big blind 200
+*** HOLE CARDS ***
+Dealt to 7d6e2e2d 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to 19b79a60 
+Dealt to 7611de8c 
+Dealt to d75e2967 
+Dealt to Hero [8d 9c]
+19b79a60: folds
+7611de8c: folds
+d75e2967: folds
+Hero: folds
+7d6e2e2d: folds
+1d64f98d: folds
+1c0a26f5: folds
+Uncalled bet (100) returned to 4f9c431e
+*** SHOWDOWN ***
+4f9c431e collected 440 from pot
+*** SUMMARY ***
+Total pot 440 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: 7d6e2e2d folded before Flop
+Seat 2: 1d64f98d (button) folded before Flop
+Seat 3: 1c0a26f5 (small blind) folded before Flop
+Seat 4: 4f9c431e (big blind) collected (440)
+Seat 5: 19b79a60 folded before Flop
+Seat 6: 7611de8c folded before Flop
+Seat 7: d75e2967 folded before Flop
+Seat 8: Hero folded before Flop
+
+
+Poker Hand #TM5962533927: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level4(100/200(30)) - 2026/05/17 10:04:36
+Table '21' 8-max Seat #1 is the button
+Seat 1: 7d6e2e2d (11,700 in chips)
+Seat 2: 1d64f98d (7,398 in chips)
+Seat 3: 1c0a26f5 (7,360 in chips)
+Seat 4: 4f9c431e (13,844 in chips)
+Seat 5: 19b79a60 (19,596 in chips)
+Seat 6: 7611de8c (8,680 in chips)
+Seat 7: d75e2967 (12,626 in chips)
+Seat 8: Hero (8,733 in chips)
+1c0a26f5: posts the ante 30
+Hero: posts the ante 30
+d75e2967: posts the ante 30
+7d6e2e2d: posts the ante 30
+19b79a60: posts the ante 30
+1d64f98d: posts the ante 30
+7611de8c: posts the ante 30
+4f9c431e: posts the ante 30
+1d64f98d: posts small blind 100
+1c0a26f5: posts big blind 200
+*** HOLE CARDS ***
+Dealt to 7d6e2e2d 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to 19b79a60 
+Dealt to 7611de8c 
+Dealt to d75e2967 
+Dealt to Hero [8h Qh]
+4f9c431e: folds
+19b79a60: folds
+7611de8c: folds
+d75e2967: folds
+Hero: raises 200 to 400
+7d6e2e2d: folds
+1d64f98d: calls 300
+1c0a26f5: raises 2,000 to 2,400
+Hero: folds
+1d64f98d: folds
+Uncalled bet (2,000) returned to 1c0a26f5
+*** SHOWDOWN ***
+1c0a26f5 collected 1,440 from pot
+*** SUMMARY ***
+Total pot 1,440 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: 7d6e2e2d (button) folded before Flop
+Seat 2: 1d64f98d (small blind) folded before Flop
+Seat 3: 1c0a26f5 (big blind) collected (1,440)
+Seat 4: 4f9c431e folded before Flop
+Seat 5: 19b79a60 folded before Flop
+Seat 6: 7611de8c folded before Flop
+Seat 7: d75e2967 folded before Flop
+Seat 8: Hero folded before Flop
+
+
+Poker Hand #TM5962533919: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level4(100/200(30)) - 2026/05/17 10:03:42
+Table '21' 8-max Seat #8 is the button
+Seat 1: 7d6e2e2d (12,130 in chips)
+Seat 2: 1d64f98d (3,409 in chips)
+Seat 3: 1c0a26f5 (10,769 in chips)
+Seat 4: 4f9c431e (13,874 in chips)
+Seat 5: 19b79a60 (19,626 in chips)
+Seat 6: 7611de8c (8,710 in chips)
+Seat 7: d75e2967 (12,656 in chips)
+Seat 8: Hero (8,763 in chips)
+1c0a26f5: posts the ante 30
+Hero: posts the ante 30
+d75e2967: posts the ante 30
+7d6e2e2d: posts the ante 30
+19b79a60: posts the ante 30
+1d64f98d: posts the ante 30
+7611de8c: posts the ante 30
+4f9c431e: posts the ante 30
+7d6e2e2d: posts small blind 100
+1d64f98d: posts big blind 200
+*** HOLE CARDS ***
+Dealt to 7d6e2e2d 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to 19b79a60 
+Dealt to 7611de8c 
+Dealt to d75e2967 
+Dealt to Hero [3c 8d]
+1c0a26f5: raises 200 to 400
+4f9c431e: folds
+19b79a60: folds
+7611de8c: folds
+d75e2967: folds
+Hero: folds
+7d6e2e2d: calls 300
+1d64f98d: raises 2,979 to 3,379 and is all-in
+1c0a26f5: raises 7,360 to 10,739 and is all-in
+7d6e2e2d: folds
+Uncalled bet (7,360) returned to 1c0a26f5
+1c0a26f5: shows [As 2s]
+1d64f98d: shows [6h 6d]
+*** FLOP *** [Ks Jc 2c]
+*** TURN *** [Ks Jc 2c] [Qc]
+*** RIVER *** [Ks Jc 2c Qc] [7d]
+*** SHOWDOWN ***
+1d64f98d collected 7,398 from pot
+*** SUMMARY ***
+Total pot 7,398 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Ks Jc 2c Qc 7d]
+Seat 1: 7d6e2e2d (small blind) folded before Flop
+Seat 2: 1d64f98d (big blind) showed [6h 6d] and won (7,398) with a pair of Sixes
+Seat 3: 1c0a26f5 showed [As 2s] and lost with a pair of Twos
+Seat 4: 4f9c431e folded before Flop
+Seat 5: 19b79a60 folded before Flop
+Seat 6: 7611de8c folded before Flop
+Seat 7: d75e2967 folded before Flop
+Seat 8: Hero (button) folded before Flop
+
+
+Poker Hand #TM5962533901: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level4(100/200(30)) - 2026/05/17 10:01:43
+Table '21' 8-max Seat #7 is the button
+Seat 1: 7d6e2e2d (10,000 in chips)
+Seat 2: 1d64f98d (3,439 in chips)
+Seat 3: 1c0a26f5 (10,799 in chips)
+Seat 4: 4f9c431e (13,904 in chips)
+Seat 5: 19b79a60 (20,696 in chips)
+Seat 6: 7611de8c (9,180 in chips)
+Seat 7: d75e2967 (12,686 in chips)
+Seat 8: Hero (9,233 in chips)
+1c0a26f5: posts the ante 30
+Hero: posts the ante 30
+d75e2967: posts the ante 30
+7d6e2e2d: posts the ante 30
+19b79a60: posts the ante 30
+1d64f98d: posts the ante 30
+7611de8c: posts the ante 30
+4f9c431e: posts the ante 30
+Hero: posts small blind 100
+7d6e2e2d: posts big blind 200
+*** HOLE CARDS ***
+Dealt to 7d6e2e2d 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to 19b79a60 
+Dealt to 7611de8c 
+Dealt to d75e2967 
+Dealt to Hero [4h 4c]
+1d64f98d: folds
+1c0a26f5: folds
+4f9c431e: folds
+19b79a60: raises 240 to 440
+7611de8c: calls 440
+d75e2967: folds
+Hero: calls 340
+7d6e2e2d: calls 240
+*** FLOP *** [Qh Jc 2h]
+Hero: checks
+7d6e2e2d: checks
+19b79a60: bets 600
+7611de8c: folds
+Hero: folds
+7d6e2e2d: raises 1,600 to 2,200
+19b79a60: folds
+Uncalled bet (1,600) returned to 7d6e2e2d
+*** SHOWDOWN ***
+7d6e2e2d collected 3,200 from pot
+*** SUMMARY ***
+Total pot 3,200 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Qh Jc 2h]
+Seat 1: 7d6e2e2d (big blind) won (3,200)
+Seat 2: 1d64f98d folded before Flop
+Seat 3: 1c0a26f5 folded before Flop
+Seat 4: 4f9c431e folded before Flop
+Seat 5: 19b79a60 folded on the Flop
+Seat 6: 7611de8c folded on the Flop
+Seat 7: d75e2967 (button) folded before Flop
+Seat 8: Hero (small blind) folded on the Flop
+
+
+Poker Hand #TM5962533895: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level4(100/200(30)) - 2026/05/17 09:54:37
+Table '21' 8-max Seat #6 is the button
+Seat 1: bec10570 (9,331 in chips)
+Seat 2: 1d64f98d (3,869 in chips)
+Seat 3: 1c0a26f5 (10,829 in chips)
+Seat 4: 4f9c431e (14,934 in chips)
+Seat 5: 19b79a60 (20,726 in chips)
+Seat 6: 7611de8c (9,210 in chips)
+Seat 7: d75e2967 (12,816 in chips)
+Seat 8: Hero (7,523 in chips)
+1c0a26f5: posts the ante 30
+Hero: posts the ante 30
+d75e2967: posts the ante 30
+19b79a60: posts the ante 30
+1d64f98d: posts the ante 30
+7611de8c: posts the ante 30
+4f9c431e: posts the ante 30
+bec10570: posts the ante 30
+d75e2967: posts small blind 100
+Hero: posts big blind 200
+*** HOLE CARDS ***
+Dealt to bec10570 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to 19b79a60 
+Dealt to 7611de8c 
+Dealt to d75e2967 
+Dealt to Hero [Qs 6c]
+bec10570: folds
+1d64f98d: raises 200 to 400
+1c0a26f5: folds
+4f9c431e: calls 400
+19b79a60: folds
+7611de8c: folds
+d75e2967: folds
+Hero: calls 200
+*** FLOP *** [2d Ah Jc]
+Hero: checks
+1d64f98d: checks
+4f9c431e: checks
+*** TURN *** [2d Ah Jc] [Qh]
+Hero: checks
+1d64f98d: checks
+4f9c431e: checks
+*** RIVER *** [2d Ah Jc Qh] [3h]
+Hero: bets 600
+1d64f98d: folds
+4f9c431e: calls 600
+Hero: shows [Qs 6c] (a pair of Queens)
+4f9c431e: shows [5c 5h] (a pair of Fives)
+*** SHOWDOWN ***
+Hero collected 2,740 from pot
+*** SUMMARY ***
+Total pot 2,740 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [2d Ah Jc Qh 3h]
+Seat 1: bec10570 folded before Flop
+Seat 2: 1d64f98d folded on the River
+Seat 3: 1c0a26f5 folded before Flop
+Seat 4: 4f9c431e showed [5c 5h] and lost with a pair of Fives
+Seat 5: 19b79a60 folded before Flop
+Seat 6: 7611de8c (button) folded before Flop
+Seat 7: d75e2967 (small blind) folded before Flop
+Seat 8: Hero (big blind) showed [Qs 6c] and won (2,740) with a pair of Queens
+
+
+Poker Hand #TM5962533890: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level4(100/200(30)) - 2026/05/17 09:54:06
+Table '21' 8-max Seat #5 is the button
+Seat 1: bec10570 (9,361 in chips)
+Seat 2: 1d64f98d (3,899 in chips)
+Seat 3: 1c0a26f5 (10,859 in chips)
+Seat 4: 4f9c431e (14,964 in chips)
+Seat 5: 19b79a60 (20,756 in chips)
+Seat 6: 7611de8c (9,340 in chips)
+Seat 7: d75e2967 (12,506 in chips)
+Seat 8: Hero (7,553 in chips)
+1c0a26f5: posts the ante 30
+Hero: posts the ante 30
+d75e2967: posts the ante 30
+19b79a60: posts the ante 30
+1d64f98d: posts the ante 30
+7611de8c: posts the ante 30
+4f9c431e: posts the ante 30
+bec10570: posts the ante 30
+7611de8c: posts small blind 100
+d75e2967: posts big blind 200
+*** HOLE CARDS ***
+Dealt to bec10570 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to 19b79a60 
+Dealt to 7611de8c 
+Dealt to d75e2967 
+Dealt to Hero [Jc 3d]
+Hero: folds
+bec10570: folds
+1d64f98d: folds
+1c0a26f5: folds
+4f9c431e: folds
+19b79a60: folds
+7611de8c: folds
+Uncalled bet (100) returned to d75e2967
+*** SHOWDOWN ***
+d75e2967 collected 440 from pot
+*** SUMMARY ***
+Total pot 440 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: bec10570 folded before Flop
+Seat 2: 1d64f98d folded before Flop
+Seat 3: 1c0a26f5 folded before Flop
+Seat 4: 4f9c431e folded before Flop
+Seat 5: 19b79a60 (button) folded before Flop
+Seat 6: 7611de8c (small blind) folded before Flop
+Seat 7: d75e2967 (big blind) collected (440)
+Seat 8: Hero folded before Flop
+
+
+Poker Hand #TM5962533885: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level3(75/150(20)) - 2026/05/17 09:53:33
+Table '21' 8-max Seat #4 is the button
+Seat 1: bec10570 (9,381 in chips)
+Seat 2: 1d64f98d (3,919 in chips)
+Seat 3: 1c0a26f5 (11,179 in chips)
+Seat 4: 4f9c431e (14,984 in chips)
+Seat 5: 19b79a60 (20,166 in chips)
+Seat 6: 7611de8c (9,510 in chips)
+Seat 7: d75e2967 (12,526 in chips)
+Seat 8: Hero (7,573 in chips)
+1c0a26f5: posts the ante 20
+Hero: posts the ante 20
+d75e2967: posts the ante 20
+1d64f98d: posts the ante 20
+19b79a60: posts the ante 20
+7611de8c: posts the ante 20
+4f9c431e: posts the ante 20
+bec10570: posts the ante 20
+19b79a60: posts small blind 75
+7611de8c: posts big blind 150
+*** HOLE CARDS ***
+Dealt to bec10570 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to 19b79a60 
+Dealt to 7611de8c 
+Dealt to d75e2967 
+Dealt to Hero [8d 3s]
+d75e2967: folds
+Hero: folds
+bec10570: folds
+1d64f98d: folds
+1c0a26f5: raises 150 to 300
+4f9c431e: folds
+19b79a60: raises 683 to 983
+7611de8c: folds
+1c0a26f5: folds
+Uncalled bet (683) returned to 19b79a60
+*** SHOWDOWN ***
+19b79a60 collected 910 from pot
+*** SUMMARY ***
+Total pot 910 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: bec10570 folded before Flop
+Seat 2: 1d64f98d folded before Flop
+Seat 3: 1c0a26f5 folded before Flop
+Seat 4: 4f9c431e (button) folded before Flop
+Seat 5: 19b79a60 (small blind) collected (910)
+Seat 6: 7611de8c (big blind) folded before Flop
+Seat 7: d75e2967 folded before Flop
+Seat 8: Hero folded before Flop
+
+
+Poker Hand #TM5962533880: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level3(75/150(20)) - 2026/05/17 09:52:43
+Table '21' 8-max Seat #3 is the button
+Seat 1: bec10570 (9,401 in chips)
+Seat 2: 1d64f98d (3,939 in chips)
+Seat 3: 1c0a26f5 (11,199 in chips)
+Seat 4: 4f9c431e (13,794 in chips)
+Seat 5: 19b79a60 (20,336 in chips)
+Seat 6: 7611de8c (9,980 in chips)
+Seat 7: d75e2967 (12,996 in chips)
+Seat 8: Hero (7,593 in chips)
+1c0a26f5: posts the ante 20
+Hero: posts the ante 20
+d75e2967: posts the ante 20
+1d64f98d: posts the ante 20
+19b79a60: posts the ante 20
+7611de8c: posts the ante 20
+bec10570: posts the ante 20
+4f9c431e: posts the ante 20
+4f9c431e: posts small blind 75
+19b79a60: posts big blind 150
+*** HOLE CARDS ***
+Dealt to bec10570 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to 19b79a60 
+Dealt to 7611de8c 
+Dealt to d75e2967 
+Dealt to Hero [3d Th]
+7611de8c: raises 300 to 450
+d75e2967: calls 450
+Hero: folds
+bec10570: folds
+1d64f98d: folds
+1c0a26f5: folds
+4f9c431e: calls 375
+19b79a60: folds
+*** FLOP *** [2d 2c 8c]
+4f9c431e: checks
+7611de8c: checks
+d75e2967: checks
+*** TURN *** [2d 2c 8c] [2h]
+4f9c431e: bets 3,000
+7611de8c: folds
+d75e2967: folds
+Uncalled bet (3,000) returned to 4f9c431e
+*** SHOWDOWN ***
+4f9c431e collected 1,660 from pot
+*** SUMMARY ***
+Total pot 1,660 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [2d 2c 8c 2h]
+Seat 1: bec10570 folded before Flop
+Seat 2: 1d64f98d folded before Flop
+Seat 3: 1c0a26f5 (button) folded before Flop
+Seat 4: 4f9c431e (small blind) won (1,660)
+Seat 5: 19b79a60 (big blind) folded before Flop
+Seat 6: 7611de8c folded on the Turn
+Seat 7: d75e2967 folded on the Turn
+Seat 8: Hero folded before Flop
+
+
+Poker Hand #TM5962533878: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level3(75/150(20)) - 2026/05/17 09:52:28
+Table '21' 8-max Seat #2 is the button
+Seat 1: bec10570 (9,421 in chips)
+Seat 2: 1d64f98d (3,959 in chips)
+Seat 3: 1c0a26f5 (11,294 in chips)
+Seat 4: 4f9c431e (13,579 in chips)
+Seat 5: 19b79a60 (20,356 in chips)
+Seat 6: 7611de8c (10,000 in chips)
+Seat 7: d75e2967 (13,016 in chips)
+Seat 8: Hero (7,613 in chips)
+1c0a26f5: posts the ante 20
+Hero: posts the ante 20
+d75e2967: posts the ante 20
+1d64f98d: posts the ante 20
+19b79a60: posts the ante 20
+7611de8c: posts the ante 20
+bec10570: posts the ante 20
+4f9c431e: posts the ante 20
+1c0a26f5: posts small blind 75
+4f9c431e: posts big blind 150
+*** HOLE CARDS ***
+Dealt to bec10570 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to 19b79a60 
+Dealt to 7611de8c 
+Dealt to d75e2967 
+Dealt to Hero [6d 8c]
+19b79a60: folds
+7611de8c: folds
+d75e2967: folds
+Hero: folds
+bec10570: folds
+1d64f98d: folds
+1c0a26f5: folds
+Uncalled bet (75) returned to 4f9c431e
+*** SHOWDOWN ***
+4f9c431e collected 310 from pot
+*** SUMMARY ***
+Total pot 310 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: bec10570 folded before Flop
+Seat 2: 1d64f98d (button) folded before Flop
+Seat 3: 1c0a26f5 (small blind) folded before Flop
+Seat 4: 4f9c431e (big blind) collected (310)
+Seat 5: 19b79a60 folded before Flop
+Seat 6: 7611de8c folded before Flop
+Seat 7: d75e2967 folded before Flop
+Seat 8: Hero folded before Flop
+
+
+Poker Hand #TM5962533871: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level3(75/150(20)) - 2026/05/17 09:51:34
+Table '21' 8-max Seat #1 is the button
+Seat 1: bec10570 (9,441 in chips)
+Seat 2: 1d64f98d (7,090 in chips)
+Seat 3: 1c0a26f5 (11,464 in chips)
+Seat 4: 4f9c431e (13,599 in chips)
+Seat 5: 19b79a60 (20,376 in chips)
+Seat 7: d75e2967 (9,635 in chips)
+Seat 8: Hero (7,633 in chips)
+1c0a26f5: posts the ante 20
+Hero: posts the ante 20
+d75e2967: posts the ante 20
+19b79a60: posts the ante 20
+1d64f98d: posts the ante 20
+bec10570: posts the ante 20
+4f9c431e: posts the ante 20
+1d64f98d: posts small blind 75
+1c0a26f5: posts big blind 150
+*** HOLE CARDS ***
+Dealt to bec10570 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to 19b79a60 
+Dealt to d75e2967 
+Dealt to Hero [Kc 6s]
+4f9c431e: folds
+19b79a60: folds
+d75e2967: raises 195 to 345
+Hero: folds
+bec10570: folds
+1d64f98d: calls 270
+1c0a26f5: folds
+*** FLOP *** [2s Th Ad]
+1d64f98d: checks
+d75e2967: bets 324
+1d64f98d: calls 324
+*** TURN *** [2s Th Ad] [Ac]
+1d64f98d: checks
+d75e2967: bets 814
+1d64f98d: calls 814
+*** RIVER *** [2s Th Ad Ac] [7h]
+1d64f98d: checks
+d75e2967: bets 1,628
+1d64f98d: calls 1,628
+d75e2967: shows [8c Ah] (three of a kind, Aces)
+1d64f98d: shows [6c Tc] (two pair, Aces and Tens)
+*** SHOWDOWN ***
+d75e2967 collected 6,512 from pot
+*** SUMMARY ***
+Total pot 6,512 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [2s Th Ad Ac 7h]
+Seat 1: bec10570 (button) folded before Flop
+Seat 2: 1d64f98d (small blind) showed [6c Tc] and lost with two pair, Aces and Tens
+Seat 3: 1c0a26f5 (big blind) folded before Flop
+Seat 4: 4f9c431e folded before Flop
+Seat 5: 19b79a60 folded before Flop
+Seat 7: d75e2967 showed [8c Ah] and won (6,512) with three of a kind, Aces
+Seat 8: Hero folded before Flop
+
+
+Poker Hand #TM5962533867: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level3(75/150(20)) - 2026/05/17 09:50:54
+Table '21' 8-max Seat #8 is the button
+Seat 1: bec10570 (9,536 in chips)
+Seat 2: 1d64f98d (7,260 in chips)
+Seat 3: 1c0a26f5 (11,484 in chips)
+Seat 4: 4f9c431e (13,619 in chips)
+Seat 5: 19b79a60 (20,396 in chips)
+Seat 7: d75e2967 (10,000 in chips)
+Seat 8: Hero (6,943 in chips)
+1c0a26f5: posts the ante 20
+Hero: posts the ante 20
+d75e2967: posts the ante 20
+19b79a60: posts the ante 20
+1d64f98d: posts the ante 20
+4f9c431e: posts the ante 20
+bec10570: posts the ante 20
+bec10570: posts small blind 75
+1d64f98d: posts big blind 150
+*** HOLE CARDS ***
+Dealt to bec10570 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to 19b79a60 
+Dealt to d75e2967 
+Dealt to Hero [Jh Ad]
+1c0a26f5: folds
+4f9c431e: folds
+19b79a60: folds
+d75e2967: raises 195 to 345
+Hero: raises 630 to 975
+bec10570: folds
+1d64f98d: folds
+d75e2967: folds
+Uncalled bet (630) returned to Hero
+*** SHOWDOWN ***
+Hero collected 1,055 from pot
+*** SUMMARY ***
+Total pot 1,055 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: bec10570 (small blind) folded before Flop
+Seat 2: 1d64f98d (big blind) folded before Flop
+Seat 3: 1c0a26f5 folded before Flop
+Seat 4: 4f9c431e folded before Flop
+Seat 5: 19b79a60 folded before Flop
+Seat 7: d75e2967 folded before Flop
+Seat 8: Hero (button) collected (1,055)
+
+
+Poker Hand #TM5962533862: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level3(75/150(20)) - 2026/05/17 09:50:09
+Table '21' 8-max Seat #6 is the button
+Seat 1: bec10570 (9,706 in chips)
+Seat 2: 1d64f98d (10,305 in chips)
+Seat 3: 1c0a26f5 (11,504 in chips)
+Seat 4: 4f9c431e (10,249 in chips)
+Seat 5: 19b79a60 (20,416 in chips)
+Seat 6: a2ec5e2 (30,852 in chips)
+Seat 8: Hero (7,038 in chips)
+1c0a26f5: posts the ante 20
+Hero: posts the ante 20
+a2ec5e2: posts the ante 20
+19b79a60: posts the ante 20
+1d64f98d: posts the ante 20
+4f9c431e: posts the ante 20
+bec10570: posts the ante 20
+Hero: posts small blind 75
+bec10570: posts big blind 150
+*** HOLE CARDS ***
+Dealt to bec10570 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to 19b79a60 
+Dealt to a2ec5e2 
+Dealt to Hero [2s 2d]
+1d64f98d: raises 150 to 300
+1c0a26f5: folds
+4f9c431e: raises 483 to 783
+19b79a60: folds
+a2ec5e2: folds
+Hero: folds
+bec10570: folds
+1d64f98d: calls 483
+*** FLOP *** [Kc Ac 8s]
+1d64f98d: checks
+4f9c431e: bets 638
+1d64f98d: calls 638
+*** TURN *** [Kc Ac 8s] [8h]
+1d64f98d: checks
+4f9c431e: bets 1,604
+1d64f98d: calls 1,604
+*** RIVER *** [Kc Ac 8s 8h] [8d]
+1d64f98d: checks
+4f9c431e: checks
+1d64f98d: shows [Qs Tc] (three of a kind, Eights)
+4f9c431e: shows [9h 9c] (a full house, Eights full of Nines)
+*** SHOWDOWN ***
+4f9c431e collected 6,415 from pot
+*** SUMMARY ***
+Total pot 6,415 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Kc Ac 8s 8h 8d]
+Seat 1: bec10570 (big blind) folded before Flop
+Seat 2: 1d64f98d showed [Qs Tc] and lost with three of a kind, Eights
+Seat 3: 1c0a26f5 folded before Flop
+Seat 4: 4f9c431e showed [9h 9c] and won (6,415) with a full house, Eights full of Nines
+Seat 5: 19b79a60 folded before Flop
+Seat 6: a2ec5e2 (button) folded before Flop
+Seat 8: Hero (small blind) folded before Flop
+
+
+Poker Hand #TM5962533858: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level3(75/150(20)) - 2026/05/17 09:49:43
+Table '21' 8-max Seat #4 is the button
+Seat 1: bec10570 (9,726 in chips)
+Seat 2: 1d64f98d (9,980 in chips)
+Seat 3: 1c0a26f5 (11,524 in chips)
+Seat 4: 4f9c431e (10,269 in chips)
+Seat 6: a2ec5e2 (30,947 in chips)
+Seat 8: Hero (7,208 in chips)
+1c0a26f5: posts the ante 20
+Hero: posts the ante 20
+a2ec5e2: posts the ante 20
+1d64f98d: posts the ante 20
+4f9c431e: posts the ante 20
+bec10570: posts the ante 20
+a2ec5e2: posts small blind 75
+Hero: posts big blind 150
+*** HOLE CARDS ***
+Dealt to bec10570 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to a2ec5e2 
+Dealt to Hero [6d Jd]
+bec10570: folds
+1d64f98d: raises 375 to 525
+1c0a26f5: folds
+4f9c431e: folds
+a2ec5e2: folds
+Hero: folds
+Uncalled bet (375) returned to 1d64f98d
+*** SHOWDOWN ***
+1d64f98d collected 495 from pot
+*** SUMMARY ***
+Total pot 495 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: bec10570 folded before Flop
+Seat 2: 1d64f98d collected (495)
+Seat 3: 1c0a26f5 folded before Flop
+Seat 4: 4f9c431e (button) folded before Flop
+Seat 6: a2ec5e2 (small blind) folded before Flop
+Seat 8: Hero (big blind) folded before Flop
+
+
+Poker Hand #TM5962533850: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level3(75/150(20)) - 2026/05/17 09:48:35
+Table '21' 8-max Seat #3 is the button
+Seat 1: bec10570 (9,746 in chips)
+Seat 2: 1d64f98d (10,000 in chips)
+Seat 3: 1c0a26f5 (11,544 in chips)
+Seat 4: 4f9c431e (8,341 in chips)
+Seat 6: a2ec5e2 (32,475 in chips)
+Seat 7: 2ddcfcdc (9,457 in chips)
+Seat 8: Hero (7,528 in chips)
+1c0a26f5: posts the ante 20
+Hero: posts the ante 20
+2ddcfcdc: posts the ante 20
+a2ec5e2: posts the ante 20
+1d64f98d: posts the ante 20
+bec10570: posts the ante 20
+4f9c431e: posts the ante 20
+4f9c431e: posts small blind 75
+a2ec5e2: posts big blind 150
+*** HOLE CARDS ***
+Dealt to bec10570 
+Dealt to 1d64f98d 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to a2ec5e2 
+Dealt to 2ddcfcdc 
+Dealt to Hero [2c Ac]
+2ddcfcdc: folds
+Hero: raises 150 to 300
+bec10570: folds
+1d64f98d: folds
+1c0a26f5: folds
+4f9c431e: calls 225
+a2ec5e2: calls 150
+*** FLOP *** [3h 3c 3d]
+4f9c431e: checks
+a2ec5e2: checks
+Hero: checks
+*** TURN *** [3h 3c 3d] [8d]
+4f9c431e: checks
+a2ec5e2: bets 344
+Hero: folds
+4f9c431e: calls 344
+*** RIVER *** [3h 3c 3d 8d] [Qh]
+4f9c431e: checks
+a2ec5e2: bets 864
+4f9c431e: raises 1,383 to 2,247
+a2ec5e2: folds
+Uncalled bet (1,383) returned to 4f9c431e
+*** SHOWDOWN ***
+4f9c431e collected 3,456 from pot
+*** SUMMARY ***
+Total pot 3,456 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [3h 3c 3d 8d Qh]
+Seat 1: bec10570 folded before Flop
+Seat 2: 1d64f98d folded before Flop
+Seat 3: 1c0a26f5 (button) folded before Flop
+Seat 4: 4f9c431e (small blind) won (3,456)
+Seat 6: a2ec5e2 (big blind) folded on the River
+Seat 7: 2ddcfcdc folded before Flop
+Seat 8: Hero folded on the Turn
+
+
+Poker Hand #TM5962533841: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level3(75/150(20)) - 2026/05/17 09:46:55
+Table '21' 8-max Seat #1 is the button
+Seat 1: bec10570 (9,766 in chips)
+Seat 3: 1c0a26f5 (11,639 in chips)
+Seat 4: 4f9c431e (19,822 in chips)
+Seat 5: c032255b (8,083 in chips)
+Seat 6: a2ec5e2 (11,481 in chips)
+Seat 7: 2ddcfcdc (10,752 in chips)
+Seat 8: Hero (7,548 in chips)
+c032255b: posts the ante 20
+1c0a26f5: posts the ante 20
+Hero: posts the ante 20
+2ddcfcdc: posts the ante 20
+a2ec5e2: posts the ante 20
+bec10570: posts the ante 20
+4f9c431e: posts the ante 20
+1c0a26f5: posts small blind 75
+4f9c431e: posts big blind 150
+*** HOLE CARDS ***
+Dealt to bec10570 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to c032255b 
+Dealt to a2ec5e2 
+Dealt to 2ddcfcdc 
+Dealt to Hero [8c Th]
+c032255b: raises 150 to 300
+a2ec5e2: calls 300
+2ddcfcdc: calls 300
+Hero: folds
+bec10570: folds
+1c0a26f5: folds
+4f9c431e: raises 975 to 1,275
+c032255b: calls 975
+a2ec5e2: calls 975
+2ddcfcdc: calls 975
+*** FLOP *** [Js 2h 5c]
+4f9c431e: bets 2,126
+c032255b: calls 2,126
+a2ec5e2: calls 2,126
+2ddcfcdc: folds
+*** TURN *** [Js 2h 5c] [6d]
+4f9c431e: bets 16,401 and is all-in
+c032255b: calls 4,662 and is all-in
+a2ec5e2: calls 8,060 and is all-in
+Uncalled bet (8,341) returned to 4f9c431e
+4f9c431e: shows [Qd Kh] (King high)
+c032255b: shows [7s 7d] (a pair of Sevens)
+a2ec5e2: shows [2s 2c] (three of a kind, Twos)
+*** RIVER *** [Js 2h 5c 6d] [3s]
+2ddcfcdc: shows [4d] (a straight, Six to Two)
+*** SHOWDOWN ***
+a2ec5e2 collected 25,679 from pot
+a2ec5e2 collected 6,796 from pot
+*** SUMMARY ***
+Total pot 32,475 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Js 2h 5c 6d 3s]
+Seat 1: bec10570 (button) folded before Flop
+Seat 3: 1c0a26f5 (small blind) folded before Flop
+Seat 4: 4f9c431e (big blind) showed [Qd Kh] and lost with King high
+Seat 5: c032255b showed [7s 7d] and lost with a pair of Sevens
+Seat 6: a2ec5e2 showed [2s 2c] and won (32,475) with three of a kind, Twos
+Seat 7: 2ddcfcdc folded on the Flop
+Seat 8: Hero folded before Flop
+
+
+Poker Hand #TM5962533832: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level2(60/120(18)) - 2026/05/17 09:45:32
+Table '21' 8-max Seat #8 is the button
+Seat 1: bec10570 (9,844 in chips)
+Seat 3: 1c0a26f5 (11,777 in chips)
+Seat 4: 4f9c431e (20,080 in chips)
+Seat 5: c032255b (8,101 in chips)
+Seat 6: a2ec5e2 (11,499 in chips)
+Seat 7: 2ddcfcdc (11,947 in chips)
+Seat 8: Hero (5,843 in chips)
+c032255b: posts the ante 18
+1c0a26f5: posts the ante 18
+Hero: posts the ante 18
+2ddcfcdc: posts the ante 18
+a2ec5e2: posts the ante 18
+4f9c431e: posts the ante 18
+bec10570: posts the ante 18
+bec10570: posts small blind 60
+1c0a26f5: posts big blind 120
+*** HOLE CARDS ***
+Dealt to bec10570 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to c032255b 
+Dealt to a2ec5e2 
+Dealt to 2ddcfcdc 
+Dealt to Hero [5s 4s]
+4f9c431e: raises 120 to 240
+c032255b: folds
+a2ec5e2: folds
+2ddcfcdc: calls 240
+Hero: calls 240
+bec10570: folds
+1c0a26f5: folds
+*** FLOP *** [6s 7s 4d]
+4f9c431e: checks
+2ddcfcdc: checks
+Hero: bets 360
+4f9c431e: folds
+2ddcfcdc: calls 360
+*** TURN *** [6s 7s 4d] [Ah]
+2ddcfcdc: checks
+Hero: checks
+*** RIVER *** [6s 7s 4d Ah] [8h]
+2ddcfcdc: bets 577
+Hero: raises 1,343 to 1,920
+2ddcfcdc: folds
+Uncalled bet (1,343) returned to Hero
+*** SHOWDOWN ***
+Hero collected 2,900 from pot
+*** SUMMARY ***
+Total pot 2,900 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [6s 7s 4d Ah 8h]
+Seat 1: bec10570 (small blind) folded before Flop
+Seat 3: 1c0a26f5 (big blind) folded before Flop
+Seat 4: 4f9c431e folded on the Flop
+Seat 5: c032255b folded before Flop
+Seat 6: a2ec5e2 folded before Flop
+Seat 7: 2ddcfcdc folded on the River
+Seat 8: Hero (button) won (2,900)
+
+
+Poker Hand #TM5962533829: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level2(60/120(18)) - 2026/05/17 09:44:45
+Table '21' 8-max Seat #7 is the button
+Seat 1: bec10570 (9,982 in chips)
+Seat 2: 1f665354 (11,562 in chips)
+Seat 3: 1c0a26f5 (11,795 in chips)
+Seat 4: 4f9c431e (20,098 in chips)
+Seat 5: c032255b (9,163 in chips)
+Seat 6: a2ec5e2 (11,517 in chips)
+Seat 7: 2ddcfcdc (10,597 in chips)
+Seat 8: Hero (5,921 in chips)
+c032255b: posts the ante 18
+1c0a26f5: posts the ante 18
+Hero: posts the ante 18
+2ddcfcdc: posts the ante 18
+a2ec5e2: posts the ante 18
+4f9c431e: posts the ante 18
+1f665354: posts the ante 18
+bec10570: posts the ante 18
+Hero: posts small blind 60
+bec10570: posts big blind 120
+*** HOLE CARDS ***
+Dealt to bec10570 
+Dealt to 1f665354 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to c032255b 
+Dealt to a2ec5e2 
+Dealt to 2ddcfcdc 
+Dealt to Hero [5d 6h]
+1f665354: folds
+1c0a26f5: folds
+4f9c431e: folds
+c032255b: raises 120 to 240
+a2ec5e2: folds
+2ddcfcdc: raises 804 to 1,044
+Hero: folds
+bec10570: folds
+c032255b: calls 804
+*** FLOP *** [Js Ts 4s]
+c032255b: checks
+2ddcfcdc: bets 9,535 and is all-in
+c032255b: folds
+Uncalled bet (9,535) returned to 2ddcfcdc
+*** SHOWDOWN ***
+2ddcfcdc collected 2,412 from pot
+*** SUMMARY ***
+Total pot 2,412 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Js Ts 4s]
+Seat 1: bec10570 (big blind) folded before Flop
+Seat 2: 1f665354 folded before Flop
+Seat 3: 1c0a26f5 folded before Flop
+Seat 4: 4f9c431e folded before Flop
+Seat 5: c032255b folded on the Flop
+Seat 6: a2ec5e2 folded before Flop
+Seat 7: 2ddcfcdc (button) won (2,412)
+Seat 8: Hero (small blind) folded before Flop
+
+
+Poker Hand #TM5962533824: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level2(60/120(18)) - 2026/05/17 09:43:38
+Table '21' 8-max Seat #6 is the button
+Seat 1: bec10570 (10,000 in chips)
+Seat 2: 1f665354 (12,125 in chips)
+Seat 3: 1c0a26f5 (10,824 in chips)
+Seat 4: 4f9c431e (20,116 in chips)
+Seat 5: c032255b (9,181 in chips)
+Seat 6: a2ec5e2 (11,535 in chips)
+Seat 7: 2ddcfcdc (10,675 in chips)
+Seat 8: Hero (6,179 in chips)
+c032255b: posts the ante 18
+1c0a26f5: posts the ante 18
+Hero: posts the ante 18
+2ddcfcdc: posts the ante 18
+a2ec5e2: posts the ante 18
+4f9c431e: posts the ante 18
+1f665354: posts the ante 18
+bec10570: posts the ante 18
+2ddcfcdc: posts small blind 60
+Hero: posts big blind 120
+*** HOLE CARDS ***
+Dealt to bec10570 
+Dealt to 1f665354 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to c032255b 
+Dealt to a2ec5e2 
+Dealt to 2ddcfcdc 
+Dealt to Hero [Jh Td]
+bec10570: folds
+1f665354: raises 120 to 240
+1c0a26f5: calls 240
+4f9c431e: folds
+c032255b: folds
+a2ec5e2: folds
+2ddcfcdc: folds
+Hero: calls 120
+*** FLOP *** [6h 9d Ks]
+Hero: checks
+1f665354: bets 305
+1c0a26f5: calls 305
+Hero: folds
+*** TURN *** [6h 9d Ks] [Ts]
+1f665354: checks
+1c0a26f5: bets 660
+1f665354: folds
+Uncalled bet (660) returned to 1c0a26f5
+*** SHOWDOWN ***
+1c0a26f5 collected 1,534 from pot
+*** SUMMARY ***
+Total pot 1,534 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [6h 9d Ks Ts]
+Seat 1: bec10570 folded before Flop
+Seat 2: 1f665354 folded on the Turn
+Seat 3: 1c0a26f5 won (1,534)
+Seat 4: 4f9c431e folded before Flop
+Seat 5: c032255b folded before Flop
+Seat 6: a2ec5e2 (button) folded before Flop
+Seat 7: 2ddcfcdc (small blind) folded before Flop
+Seat 8: Hero (big blind) folded on the Flop
+
+
+Poker Hand #TM5962533820: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level2(60/120(18)) - 2026/05/17 09:43:07
+Table '21' 8-max Seat #5 is the button
+Seat 2: 1f665354 (11,717 in chips)
+Seat 3: 1c0a26f5 (10,842 in chips)
+Seat 4: 4f9c431e (20,134 in chips)
+Seat 5: c032255b (9,199 in chips)
+Seat 6: a2ec5e2 (11,613 in chips)
+Seat 7: 2ddcfcdc (10,933 in chips)
+Seat 8: Hero (6,197 in chips)
+c032255b: posts the ante 18
+1c0a26f5: posts the ante 18
+Hero: posts the ante 18
+2ddcfcdc: posts the ante 18
+a2ec5e2: posts the ante 18
+4f9c431e: posts the ante 18
+1f665354: posts the ante 18
+a2ec5e2: posts small blind 60
+2ddcfcdc: posts big blind 120
+*** HOLE CARDS ***
+Dealt to 1f665354 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to c032255b 
+Dealt to a2ec5e2 
+Dealt to 2ddcfcdc 
+Dealt to Hero [7d 3h]
+Hero: folds
+1f665354: raises 120 to 240
+1c0a26f5: folds
+4f9c431e: folds
+c032255b: folds
+a2ec5e2: folds
+2ddcfcdc: calls 120
+*** FLOP *** [As 2c 7h]
+2ddcfcdc: checks
+1f665354: bets 220
+2ddcfcdc: folds
+Uncalled bet (220) returned to 1f665354
+*** SHOWDOWN ***
+1f665354 collected 666 from pot
+*** SUMMARY ***
+Total pot 666 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [As 2c 7h]
+Seat 2: 1f665354 won (666)
+Seat 3: 1c0a26f5 folded before Flop
+Seat 4: 4f9c431e folded before Flop
+Seat 5: c032255b (button) folded before Flop
+Seat 6: a2ec5e2 (small blind) folded before Flop
+Seat 7: 2ddcfcdc (big blind) folded on the Flop
+Seat 8: Hero folded before Flop
+
+
+Poker Hand #TM5962533815: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level2(60/120(18)) - 2026/05/17 09:42:17
+Table '21' 8-max Seat #4 is the button
+Seat 1: 3bf81fcb (8,768 in chips)
+Seat 2: 1f665354 (11,735 in chips)
+Seat 3: 1c0a26f5 (10,860 in chips)
+Seat 4: 4f9c431e (10,574 in chips)
+Seat 5: c032255b (9,781 in chips)
+Seat 6: a2ec5e2 (11,751 in chips)
+Seat 7: 2ddcfcdc (10,951 in chips)
+Seat 8: Hero (6,215 in chips)
+1c0a26f5: posts the ante 18
+c032255b: posts the ante 18
+Hero: posts the ante 18
+2ddcfcdc: posts the ante 18
+3bf81fcb: posts the ante 18
+a2ec5e2: posts the ante 18
+4f9c431e: posts the ante 18
+1f665354: posts the ante 18
+c032255b: posts small blind 60
+a2ec5e2: posts big blind 120
+*** HOLE CARDS ***
+Dealt to 3bf81fcb 
+Dealt to 1f665354 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to c032255b 
+Dealt to a2ec5e2 
+Dealt to 2ddcfcdc 
+Dealt to Hero [Kd 9c]
+2ddcfcdc: folds
+Hero: folds
+3bf81fcb: raises 444 to 564
+1f665354: folds
+1c0a26f5: folds
+4f9c431e: calls 564
+c032255b: calls 504
+a2ec5e2: folds
+*** FLOP *** [Jh Tc Qc]
+c032255b: checks
+3bf81fcb: bets 1,956
+4f9c431e: calls 1,956
+c032255b: folds
+*** TURN *** [Jh Tc Qc] [4h]
+3bf81fcb: bets 1,937
+4f9c431e: calls 1,937
+*** RIVER *** [Jh Tc Qc 4h] [Td]
+3bf81fcb: bets 4,293 and is all-in
+4f9c431e: calls 4,293
+3bf81fcb: shows [Ks 7s] (a pair of Tens)
+4f9c431e: shows [Ts 9s] (three of a kind, Tens)
+*** SHOWDOWN ***
+4f9c431e collected 18,328 from pot
+*** SUMMARY ***
+Total pot 18,328 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Jh Tc Qc 4h Td]
+Seat 1: 3bf81fcb showed [Ks 7s] and lost with a pair of Tens
+Seat 2: 1f665354 folded before Flop
+Seat 3: 1c0a26f5 folded before Flop
+Seat 4: 4f9c431e (button) showed [Ts 9s] and won (18,328) with three of a kind, Tens
+Seat 5: c032255b (small blind) folded on the Flop
+Seat 6: a2ec5e2 (big blind) folded before Flop
+Seat 7: 2ddcfcdc folded before Flop
+Seat 8: Hero folded before Flop
+
+
+Poker Hand #TM5962533811: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level2(60/120(18)) - 2026/05/17 09:41:28
+Table '21' 8-max Seat #3 is the button
+Seat 1: 3bf81fcb (10,394 in chips)
+Seat 2: 1f665354 (9,821 in chips)
+Seat 3: 1c0a26f5 (10,878 in chips)
+Seat 4: 4f9c431e (10,652 in chips)
+Seat 5: c032255b (9,919 in chips)
+Seat 6: a2ec5e2 (11,769 in chips)
+Seat 7: 2ddcfcdc (10,969 in chips)
+Seat 8: Hero (6,233 in chips)
+1c0a26f5: posts the ante 18
+c032255b: posts the ante 18
+Hero: posts the ante 18
+2ddcfcdc: posts the ante 18
+3bf81fcb: posts the ante 18
+a2ec5e2: posts the ante 18
+1f665354: posts the ante 18
+4f9c431e: posts the ante 18
+4f9c431e: posts small blind 60
+c032255b: posts big blind 120
+*** HOLE CARDS ***
+Dealt to 3bf81fcb 
+Dealt to 1f665354 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to c032255b 
+Dealt to a2ec5e2 
+Dealt to 2ddcfcdc 
+Dealt to Hero [8h 6d]
+a2ec5e2: folds
+2ddcfcdc: folds
+Hero: folds
+3bf81fcb: raises 444 to 564
+1f665354: raises 1,044 to 1,608
+1c0a26f5: folds
+4f9c431e: folds
+c032255b: folds
+3bf81fcb: calls 1,044
+*** FLOP *** [Ad 7c Qh]
+3bf81fcb: checks
+1f665354: bets 1,169
+3bf81fcb: folds
+Uncalled bet (1,169) returned to 1f665354
+*** SHOWDOWN ***
+1f665354 collected 3,540 from pot
+*** SUMMARY ***
+Total pot 3,540 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Ad 7c Qh]
+Seat 1: 3bf81fcb folded on the Flop
+Seat 2: 1f665354 won (3,540)
+Seat 3: 1c0a26f5 (button) folded before Flop
+Seat 4: 4f9c431e (small blind) folded before Flop
+Seat 5: c032255b (big blind) folded before Flop
+Seat 6: a2ec5e2 folded before Flop
+Seat 7: 2ddcfcdc folded before Flop
+Seat 8: Hero folded before Flop
+
+
+Poker Hand #TM5962533803: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level2(60/120(18)) - 2026/05/17 09:40:31
+Table '21' 8-max Seat #2 is the button
+Seat 1: 3bf81fcb (10,412 in chips)
+Seat 2: 1f665354 (9,839 in chips)
+Seat 3: 1c0a26f5 (10,956 in chips)
+Seat 4: 4f9c431e (10,000 in chips)
+Seat 5: c032255b (9,937 in chips)
+Seat 6: a2ec5e2 (11,787 in chips)
+Seat 7: 2ddcfcdc (10,987 in chips)
+Seat 8: Hero (6,717 in chips)
+c032255b: posts the ante 18
+1c0a26f5: posts the ante 18
+Hero: posts the ante 18
+2ddcfcdc: posts the ante 18
+3bf81fcb: posts the ante 18
+a2ec5e2: posts the ante 18
+1f665354: posts the ante 18
+4f9c431e: posts the ante 18
+1c0a26f5: posts small blind 60
+4f9c431e: posts big blind 120
+*** HOLE CARDS ***
+Dealt to 3bf81fcb 
+Dealt to 1f665354 
+Dealt to 1c0a26f5 
+Dealt to 4f9c431e 
+Dealt to c032255b 
+Dealt to a2ec5e2 
+Dealt to 2ddcfcdc 
+Dealt to Hero [9s As]
+c032255b: folds
+a2ec5e2: folds
+2ddcfcdc: folds
+Hero: raises 120 to 240
+3bf81fcb: folds
+1f665354: folds
+1c0a26f5: folds
+4f9c431e: calls 120
+*** FLOP *** [5d 3c 2d]
+4f9c431e: bets 226
+Hero: calls 226
+*** TURN *** [5d 3c 2d] [2h]
+4f9c431e: bets 900
+Hero: folds
+Uncalled bet (900) returned to 4f9c431e
+*** SHOWDOWN ***
+4f9c431e collected 1,136 from pot
+*** SUMMARY ***
+Total pot 1,136 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [5d 3c 2d 2h]
+Seat 1: 3bf81fcb folded before Flop
+Seat 2: 1f665354 (button) folded before Flop
+Seat 3: 1c0a26f5 (small blind) folded before Flop
+Seat 4: 4f9c431e (big blind) won (1,136)
+Seat 5: c032255b folded before Flop
+Seat 6: a2ec5e2 folded before Flop
+Seat 7: 2ddcfcdc folded before Flop
+Seat 8: Hero folded on the Turn
+
+
+Poker Hand #TM5962533798: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level2(60/120(18)) - 2026/05/17 09:39:52
+Table '21' 8-max Seat #1 is the button
+Seat 1: 3bf81fcb (10,550 in chips)
+Seat 2: 1f665354 (9,917 in chips)
+Seat 3: 1c0a26f5 (10,650 in chips)
+Seat 4: 2260fa62 (10,555 in chips)
+Seat 5: c032255b (9,955 in chips)
+Seat 6: a2ec5e2 (11,805 in chips)
+Seat 7: 2ddcfcdc (11,005 in chips)
+Seat 8: Hero (6,735 in chips)
+c032255b: posts the ante 18
+1c0a26f5: posts the ante 18
+Hero: posts the ante 18
+2ddcfcdc: posts the ante 18
+3bf81fcb: posts the ante 18
+a2ec5e2: posts the ante 18
+2260fa62: posts the ante 18
+1f665354: posts the ante 18
+1f665354: posts small blind 60
+1c0a26f5: posts big blind 120
+*** HOLE CARDS ***
+Dealt to 3bf81fcb 
+Dealt to 1f665354 
+Dealt to 1c0a26f5 
+Dealt to 2260fa62 
+Dealt to c032255b 
+Dealt to a2ec5e2 
+Dealt to 2ddcfcdc 
+Dealt to Hero [7s 9h]
+2260fa62: folds
+c032255b: folds
+a2ec5e2: folds
+2ddcfcdc: folds
+Hero: folds
+3bf81fcb: calls 120
+1f665354: folds
+1c0a26f5: checks
+*** FLOP *** [8h Jc 8d]
+1c0a26f5: checks
+3bf81fcb: checks
+*** TURN *** [8h Jc 8d] [2s]
+1c0a26f5: bets 180
+3bf81fcb: folds
+Uncalled bet (180) returned to 1c0a26f5
+*** SHOWDOWN ***
+1c0a26f5 collected 444 from pot
+*** SUMMARY ***
+Total pot 444 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [8h Jc 8d 2s]
+Seat 1: 3bf81fcb (button) folded on the Turn
+Seat 2: 1f665354 (small blind) folded before Flop
+Seat 3: 1c0a26f5 (big blind) won (444)
+Seat 4: 2260fa62 folded before Flop
+Seat 5: c032255b folded before Flop
+Seat 6: a2ec5e2 folded before Flop
+Seat 7: 2ddcfcdc folded before Flop
+Seat 8: Hero folded before Flop
+
+
+Poker Hand #TM5962533783: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level1(50/100(15)) - 2026/05/17 09:37:48
+Table '21' 8-max Seat #8 is the button
+Seat 1: 3bf81fcb (10,815 in chips)
+Seat 2: 1f665354 (10,032 in chips)
+Seat 3: 1c0a26f5 (10,665 in chips)
+Seat 4: 2260fa62 (10,820 in chips)
+Seat 5: c032255b (9,970 in chips)
+Seat 6: a2ec5e2 (8,410 in chips)
+Seat 7: 2ddcfcdc (11,020 in chips)
+Seat 8: Hero (9,440 in chips)
+c032255b: posts the ante 15
+1c0a26f5: posts the ante 15
+Hero: posts the ante 15
+2ddcfcdc: posts the ante 15
+3bf81fcb: posts the ante 15
+a2ec5e2: posts the ante 15
+2260fa62: posts the ante 15
+1f665354: posts the ante 15
+3bf81fcb: posts small blind 50
+1f665354: posts big blind 100
+*** HOLE CARDS ***
+Dealt to 3bf81fcb 
+Dealt to 1f665354 
+Dealt to 1c0a26f5 
+Dealt to 2260fa62 
+Dealt to c032255b 
+Dealt to a2ec5e2 
+Dealt to 2ddcfcdc 
+Dealt to Hero [7c Tc]
+1c0a26f5: folds
+2260fa62: raises 150 to 250
+c032255b: folds
+a2ec5e2: calls 250
+2ddcfcdc: folds
+Hero: calls 250
+3bf81fcb: calls 200
+1f665354: folds
+*** FLOP *** [7h 9c 5h]
+3bf81fcb: checks
+2260fa62: checks
+a2ec5e2: bets 610
+Hero: calls 610
+3bf81fcb: folds
+2260fa62: folds
+*** TURN *** [7h 9c 5h] [Qc]
+a2ec5e2: bets 1,830
+Hero: calls 1,830
+*** RIVER *** [7h 9c 5h Qc] [8h]
+a2ec5e2: bets 5,705 and is all-in
+Hero: folds
+Uncalled bet (5,705) returned to a2ec5e2
+*** SHOWDOWN ***
+a2ec5e2 collected 6,100 from pot
+*** SUMMARY ***
+Total pot 6,100 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [7h 9c 5h Qc 8h]
+Seat 1: 3bf81fcb (small blind) folded on the Flop
+Seat 2: 1f665354 (big blind) folded before Flop
+Seat 3: 1c0a26f5 folded before Flop
+Seat 4: 2260fa62 folded on the Flop
+Seat 5: c032255b folded before Flop
+Seat 6: a2ec5e2 won (6,100)
+Seat 7: 2ddcfcdc folded before Flop
+Seat 8: Hero (button) folded on the River
+
+
+Poker Hand #TM5962533774: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level1(50/100(15)) - 2026/05/17 09:36:47
+Table '21' 8-max Seat #7 is the button
+Seat 1: 3bf81fcb (9,740 in chips)
+Seat 2: 1f665354 (10,047 in chips)
+Seat 3: 1c0a26f5 (10,680 in chips)
+Seat 4: 2260fa62 (11,755 in chips)
+Seat 5: c032255b (9,985 in chips)
+Seat 6: a2ec5e2 (8,425 in chips)
+Seat 7: 2ddcfcdc (11,035 in chips)
+Seat 8: Hero (9,505 in chips)
+c032255b: posts the ante 15
+1c0a26f5: posts the ante 15
+Hero: posts the ante 15
+2ddcfcdc: posts the ante 15
+3bf81fcb: posts the ante 15
+a2ec5e2: posts the ante 15
+2260fa62: posts the ante 15
+1f665354: posts the ante 15
+Hero: posts small blind 50
+3bf81fcb: posts big blind 100
+*** HOLE CARDS ***
+Dealt to 3bf81fcb 
+Dealt to 1f665354 
+Dealt to 1c0a26f5 
+Dealt to 2260fa62 
+Dealt to c032255b 
+Dealt to a2ec5e2 
+Dealt to 2ddcfcdc 
+Dealt to Hero [7c Kh]
+1f665354: folds
+1c0a26f5: folds
+2260fa62: raises 150 to 250
+c032255b: folds
+a2ec5e2: folds
+2ddcfcdc: folds
+Hero: folds
+3bf81fcb: calls 150
+*** FLOP *** [4c Ts 8h]
+3bf81fcb: checks
+2260fa62: checks
+*** TURN *** [4c Ts 8h] [7h]
+3bf81fcb: bets 670
+2260fa62: calls 670
+*** RIVER *** [4c Ts 8h 7h] [6s]
+3bf81fcb: bets 4,800
+2260fa62: folds
+Uncalled bet (4,800) returned to 3bf81fcb
+*** SHOWDOWN ***
+3bf81fcb collected 2,010 from pot
+*** SUMMARY ***
+Total pot 2,010 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [4c Ts 8h 7h 6s]
+Seat 1: 3bf81fcb (big blind) won (2,010)
+Seat 2: 1f665354 folded before Flop
+Seat 3: 1c0a26f5 folded before Flop
+Seat 4: 2260fa62 folded on the River
+Seat 5: c032255b folded before Flop
+Seat 6: a2ec5e2 folded before Flop
+Seat 7: 2ddcfcdc (button) folded before Flop
+Seat 8: Hero (small blind) folded before Flop
+
+
+Poker Hand #TM5962533763: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level1(50/100(15)) - 2026/05/17 09:35:22
+Table '21' 8-max Seat #6 is the button
+Seat 1: 3bf81fcb (9,755 in chips)
+Seat 2: 1f665354 (10,262 in chips)
+Seat 3: 1c0a26f5 (10,695 in chips)
+Seat 4: 2260fa62 (12,430 in chips)
+Seat 5: c032255b (10,000 in chips)
+Seat 6: a2ec5e2 (8,440 in chips)
+Seat 7: 2ddcfcdc (9,410 in chips)
+Seat 8: Hero (10,180 in chips)
+c032255b: posts the ante 15
+1c0a26f5: posts the ante 15
+Hero: posts the ante 15
+2ddcfcdc: posts the ante 15
+3bf81fcb: posts the ante 15
+a2ec5e2: posts the ante 15
+2260fa62: posts the ante 15
+1f665354: posts the ante 15
+2ddcfcdc: posts small blind 50
+Hero: posts big blind 100
+*** HOLE CARDS ***
+Dealt to 3bf81fcb 
+Dealt to 1f665354 
+Dealt to 1c0a26f5 
+Dealt to 2260fa62 
+Dealt to c032255b 
+Dealt to a2ec5e2 
+Dealt to 2ddcfcdc 
+Dealt to Hero [6s Qh]
+3bf81fcb: folds
+1f665354: raises 100 to 200
+1c0a26f5: folds
+2260fa62: calls 200
+c032255b: folds
+a2ec5e2: folds
+2ddcfcdc: calls 150
+Hero: calls 100
+*** FLOP *** [9h 3h 6c]
+2ddcfcdc: checks
+Hero: checks
+1f665354: checks
+2260fa62: checks
+*** TURN *** [9h 3h 6c] [3s]
+2ddcfcdc: bets 460
+Hero: calls 460
+1f665354: folds
+2260fa62: calls 460
+*** RIVER *** [9h 3h 6c 3s] [Ts]
+2ddcfcdc: checks
+Hero: checks
+2260fa62: checks
+2ddcfcdc: shows [9c 8d] (two pair, Nines and Threes)
+Hero: shows [6s Qh] (two pair, Sixes and Threes)
+2260fa62: shows [4h 4d] (two pair, Fours and Threes)
+*** SHOWDOWN ***
+2ddcfcdc collected 2,300 from pot
+*** SUMMARY ***
+Total pot 2,300 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [9h 3h 6c 3s Ts]
+Seat 1: 3bf81fcb folded before Flop
+Seat 2: 1f665354 folded on the Turn
+Seat 3: 1c0a26f5 folded before Flop
+Seat 4: 2260fa62 showed [4h 4d] and lost with two pair, Fours and Threes
+Seat 5: c032255b folded before Flop
+Seat 6: a2ec5e2 (button) folded before Flop
+Seat 7: 2ddcfcdc (small blind) showed [9c 8d] and won (2,300) with two pair, Nines and Threes
+Seat 8: Hero (big blind) showed [6s Qh] and lost with two pair, Sixes and Threes
+
+
+Poker Hand #TM5962533760: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level1(50/100(15)) - 2026/05/17 09:34:52
+Table '21' 8-max Seat #4 is the button
+Seat 1: 3bf81fcb (10,225 in chips)
+Seat 2: 1f665354 (10,277 in chips)
+Seat 3: 1c0a26f5 (10,000 in chips)
+Seat 4: 2260fa62 (12,445 in chips)
+Seat 6: a2ec5e2 (8,505 in chips)
+Seat 7: 2ddcfcdc (9,525 in chips)
+Seat 8: Hero (10,195 in chips)
+1c0a26f5: posts the ante 15
+Hero: posts the ante 15
+2ddcfcdc: posts the ante 15
+3bf81fcb: posts the ante 15
+a2ec5e2: posts the ante 15
+2260fa62: posts the ante 15
+1f665354: posts the ante 15
+a2ec5e2: posts small blind 50
+2ddcfcdc: posts big blind 100
+*** HOLE CARDS ***
+Dealt to 3bf81fcb 
+Dealt to 1f665354 
+Dealt to 1c0a26f5 
+Dealt to 2260fa62 
+Dealt to a2ec5e2 
+Dealt to 2ddcfcdc 
+Dealt to Hero [9h Tc]
+Hero: folds
+3bf81fcb: raises 355 to 455
+1f665354: folds
+1c0a26f5: raises 9,530 to 9,985 and is all-in
+2260fa62: folds
+a2ec5e2: folds
+2ddcfcdc: folds
+3bf81fcb: folds
+Uncalled bet (9,530) returned to 1c0a26f5
+*** SHOWDOWN ***
+1c0a26f5 collected 1,165 from pot
+*** SUMMARY ***
+Total pot 1,165 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: 3bf81fcb folded before Flop
+Seat 2: 1f665354 folded before Flop
+Seat 3: 1c0a26f5 collected (1,165)
+Seat 4: 2260fa62 (button) folded before Flop
+Seat 6: a2ec5e2 (small blind) folded before Flop
+Seat 7: 2ddcfcdc (big blind) folded before Flop
+Seat 8: Hero folded before Flop
+
+
+Poker Hand #TM5962533758: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level1(50/100(15)) - 2026/05/17 09:34:33
+Table '21' 8-max Seat #2 is the button
+Seat 1: 3bf81fcb (10,000 in chips)
+Seat 2: 1f665354 (10,292 in chips)
+Seat 4: 2260fa62 (12,510 in chips)
+Seat 6: a2ec5e2 (8,620 in chips)
+Seat 7: 2ddcfcdc (9,540 in chips)
+Seat 8: Hero (10,210 in chips)
+Hero: posts the ante 15
+2ddcfcdc: posts the ante 15
+3bf81fcb: posts the ante 15
+a2ec5e2: posts the ante 15
+2260fa62: posts the ante 15
+1f665354: posts the ante 15
+2260fa62: posts small blind 50
+a2ec5e2: posts big blind 100
+*** HOLE CARDS ***
+Dealt to 3bf81fcb 
+Dealt to 1f665354 
+Dealt to 2260fa62 
+Dealt to a2ec5e2 
+Dealt to 2ddcfcdc 
+Dealt to Hero [2h 3h]
+2ddcfcdc: folds
+Hero: folds
+3bf81fcb: raises 340 to 440
+1f665354: folds
+2260fa62: folds
+a2ec5e2: folds
+Uncalled bet (340) returned to 3bf81fcb
+*** SHOWDOWN ***
+3bf81fcb collected 340 from pot
+*** SUMMARY ***
+Total pot 340 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Seat 1: 3bf81fcb collected (340)
+Seat 2: 1f665354 (button) folded before Flop
+Seat 4: 2260fa62 (small blind) folded before Flop
+Seat 6: a2ec5e2 (big blind) folded before Flop
+Seat 7: 2ddcfcdc folded before Flop
+Seat 8: Hero folded before Flop
+
+
+Poker Hand #TM5962533752: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level1(50/100(15)) - 2026/05/17 09:33:45
+Table '21' 8-max Seat #8 is the button
+Seat 2: 1f665354 (9,855 in chips)
+Seat 4: 2260fa62 (12,887 in chips)
+Seat 5: d4507815 (8,918 in chips)
+Seat 6: a2ec5e2 (8,635 in chips)
+Seat 7: 2ddcfcdc (9,555 in chips)
+Seat 8: Hero (10,225 in chips)
+Hero: posts the ante 15
+2ddcfcdc: posts the ante 15
+a2ec5e2: posts the ante 15
+d4507815: posts the ante 15
+2260fa62: posts the ante 15
+1f665354: posts the ante 15
+1f665354: posts small blind 50
+2260fa62: posts big blind 100
+*** HOLE CARDS ***
+Dealt to 1f665354 
+Dealt to 2260fa62 
+Dealt to d4507815 
+Dealt to a2ec5e2 
+Dealt to 2ddcfcdc 
+Dealt to Hero [8d 5h]
+d4507815: folds
+a2ec5e2: folds
+2ddcfcdc: folds
+Hero: folds
+1f665354: calls 50
+2260fa62: checks
+*** FLOP *** [Kh Js 6h]
+1f665354: bets 100
+2260fa62: calls 100
+*** TURN *** [Kh Js 6h] [Qs]
+1f665354: bets 162
+2260fa62: calls 162
+*** RIVER *** [Kh Js 6h Qs] [Kc]
+1f665354: bets 611
+2260fa62: folds
+Uncalled bet (611) returned to 1f665354
+*** SHOWDOWN ***
+1f665354 collected 814 from pot
+*** SUMMARY ***
+Total pot 814 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Kh Js 6h Qs Kc]
+Seat 2: 1f665354 (small blind) won (814)
+Seat 4: 2260fa62 (big blind) folded on the River
+Seat 5: d4507815 folded before Flop
+Seat 6: a2ec5e2 folded before Flop
+Seat 7: 2ddcfcdc folded before Flop
+Seat 8: Hero (button) folded before Flop
+
+
+Poker Hand #TM5962533745: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level1(50/100(15)) - 2026/05/17 09:32:35
+Table '21' 8-max Seat #7 is the button
+Seat 2: 1f665354 (9,970 in chips)
+Seat 3: 64b758cb (9,970 in chips)
+Seat 4: 2260fa62 (10,690 in chips)
+Seat 5: d4507815 (10,690 in chips)
+Seat 6: a2ec5e2 (8,650 in chips)
+Seat 7: 2ddcfcdc (9,570 in chips)
+Seat 8: Hero (10,490 in chips)
+Hero: posts the ante 15
+2ddcfcdc: posts the ante 15
+a2ec5e2: posts the ante 15
+d4507815: posts the ante 15
+2260fa62: posts the ante 15
+64b758cb: posts the ante 15
+1f665354: posts the ante 15
+Hero: posts small blind 50
+1f665354: posts big blind 100
+*** HOLE CARDS ***
+Dealt to 1f665354 
+Dealt to 64b758cb 
+Dealt to 2260fa62 
+Dealt to d4507815 
+Dealt to a2ec5e2 
+Dealt to 2ddcfcdc 
+Dealt to Hero [7h 6h]
+64b758cb: folds
+2260fa62: raises 150 to 250
+d4507815: calls 250
+a2ec5e2: folds
+2ddcfcdc: folds
+Hero: calls 200
+1f665354: folds
+*** FLOP *** [2s Jd 9c]
+Hero: checks
+2260fa62: checks
+d4507815: checks
+*** TURN *** [2s Jd 9c] [Ks]
+Hero: checks
+2260fa62: checks
+d4507815: bets 316
+Hero: folds
+2260fa62: calls 316
+*** RIVER *** [2s Jd 9c Ks] [9d]
+2260fa62: checks
+d4507815: bets 1,191
+2260fa62: calls 1,191
+d4507815: shows [As 7d] (a pair of Nines)
+2260fa62: shows [3d Kd] (two pair, Kings and Nines)
+*** SHOWDOWN ***
+2260fa62 collected 3,969 from pot
+*** SUMMARY ***
+Total pot 3,969 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [2s Jd 9c Ks 9d]
+Seat 2: 1f665354 (big blind) folded before Flop
+Seat 3: 64b758cb folded before Flop
+Seat 4: 2260fa62 showed [3d Kd] and won (3,969) with two pair, Kings and Nines
+Seat 5: d4507815 showed [As 7d] and lost with a pair of Nines
+Seat 6: a2ec5e2 folded before Flop
+Seat 7: 2ddcfcdc (button) folded before Flop
+Seat 8: Hero (small blind) folded on the Turn
+
+
+Poker Hand #TM5962533740: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level1(50/100(15)) - 2026/05/17 09:31:42
+Table '21' 8-max Seat #6 is the button
+Seat 1: 8b49d095 (9,985 in chips)
+Seat 2: 1f665354 (9,985 in chips)
+Seat 3: 64b758cb (9,985 in chips)
+Seat 4: 2260fa62 (10,705 in chips)
+Seat 5: d4507815 (9,985 in chips)
+Seat 6: a2ec5e2 (8,865 in chips)
+Seat 7: 2ddcfcdc (9,785 in chips)
+Seat 8: Hero (10,705 in chips)
+Hero: posts the ante 15
+8b49d095: posts the ante 15
+2ddcfcdc: posts the ante 15
+a2ec5e2: posts the ante 15
+d4507815: posts the ante 15
+2260fa62: posts the ante 15
+64b758cb: posts the ante 15
+1f665354: posts the ante 15
+2ddcfcdc: posts small blind 50
+Hero: posts big blind 100
+*** HOLE CARDS ***
+Dealt to 8b49d095 
+Dealt to 1f665354 
+Dealt to 64b758cb 
+Dealt to 2260fa62 
+Dealt to d4507815 
+Dealt to a2ec5e2 
+Dealt to 2ddcfcdc 
+Dealt to Hero [Jc Td]
+8b49d095: folds
+1f665354: folds
+64b758cb: folds
+2260fa62: folds
+d4507815: raises 100 to 200
+a2ec5e2: calls 200
+2ddcfcdc: calls 150
+Hero: calls 100
+*** FLOP *** [Qs 2h 3s]
+2ddcfcdc: checks
+Hero: checks
+d4507815: bets 304
+a2ec5e2: folds
+2ddcfcdc: folds
+Hero: folds
+Uncalled bet (304) returned to d4507815
+*** SHOWDOWN ***
+d4507815 collected 920 from pot
+*** SUMMARY ***
+Total pot 920 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Qs 2h 3s]
+Seat 1: 8b49d095 folded before Flop
+Seat 2: 1f665354 folded before Flop
+Seat 3: 64b758cb folded before Flop
+Seat 4: 2260fa62 folded before Flop
+Seat 5: d4507815 won (920)
+Seat 6: a2ec5e2 (button) folded on the Flop
+Seat 7: 2ddcfcdc (small blind) folded on the Flop
+Seat 8: Hero (big blind) folded on the Flop
+
+
+Poker Hand #TM5962533731: Tournament #283967248, Bounty Hunters Turbo Special $2.50 Hold'em No Limit - Level1(50/100(15)) - 2026/05/17 09:30:02
+Table '21' 8-max Seat #5 is the button
+Seat 1: 8b49d095 (10,000 in chips)
+Seat 2: 1f665354 (10,000 in chips)
+Seat 3: 64b758cb (10,000 in chips)
+Seat 4: 2260fa62 (10,000 in chips)
+Seat 5: d4507815 (10,000 in chips)
+Seat 6: a2ec5e2 (10,000 in chips)
+Seat 7: 2ddcfcdc (10,000 in chips)
+Seat 8: Hero (10,000 in chips)
+Hero: posts the ante 15
+8b49d095: posts the ante 15
+2ddcfcdc: posts the ante 15
+a2ec5e2: posts the ante 15
+d4507815: posts the ante 15
+2260fa62: posts the ante 15
+64b758cb: posts the ante 15
+1f665354: posts the ante 15
+a2ec5e2: posts small blind 50
+2ddcfcdc: posts big blind 100
+*** HOLE CARDS ***
+Dealt to 8b49d095 
+Dealt to 1f665354 
+Dealt to 64b758cb 
+Dealt to 2260fa62 
+Dealt to d4507815 
+Dealt to a2ec5e2 
+Dealt to 2ddcfcdc 
+Dealt to Hero [Ac 8c]
+Hero: raises 100 to 200
+8b49d095: folds
+1f665354: folds
+64b758cb: folds
+2260fa62: calls 200
+d4507815: folds
+a2ec5e2: calls 150
+2ddcfcdc: calls 100
+*** FLOP *** [Td 6d 7h]
+a2ec5e2: checks
+2ddcfcdc: checks
+Hero: checks
+2260fa62: checks
+*** TURN *** [Td 6d 7h] [Ah]
+a2ec5e2: checks
+2ddcfcdc: checks
+Hero: checks
+2260fa62: bets 920
+a2ec5e2: calls 920
+2ddcfcdc: folds
+Hero: calls 920
+*** RIVER *** [Td 6d 7h Ah] [Jc]
+a2ec5e2: checks
+Hero: bets 800
+2260fa62: calls 800
+a2ec5e2: folds
+Hero: shows [Ac 8c] (a pair of Aces)
+2260fa62: shows [As 8d] (a pair of Aces)
+*** SHOWDOWN ***
+2260fa62 collected 2,640 from pot
+Hero collected 2,640 from pot
+*** SUMMARY ***
+Total pot 5,280 | Rake 0 | Jackpot 0 | Bingo 0 | Fortune 0 | Tax 0
+Board [Td 6d 7h Ah Jc]
+Seat 1: 8b49d095 folded before Flop
+Seat 2: 1f665354 folded before Flop
+Seat 3: 64b758cb folded before Flop
+Seat 4: 2260fa62 showed [As 8d] and won (2,640) with a pair of Aces
+Seat 5: d4507815 (button) folded before Flop
+Seat 6: a2ec5e2 (small blind) folded on the River
+Seat 7: 2ddcfcdc (big blind) folded on the Turn
+Seat 8: Hero showed [Ac 8c] and won (2,640) with a pair of Aces
+
+
